@@ -1,31 +1,34 @@
 {
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "fix/campaign-guide-referral-conditions-202612",
-  "base_main_sha": "84a2773e42e1a978714876f6c84e59e253756c95",
-  "source_sha": "35657fb7716089f3f6cd642e68753758c700182b",
-  "target_page": "articles/campaign-guide/index.html (http://localhost:8765/articles/campaign-guide/ で撮影)",
+  "pr": "https://github.com/yu-gin-19/yu-gin-19.github.io/pull/41",
+  "source_sha": "fd17a2cceed4634ebb38fd3c8c2e4d3b61c4c3ff",
+  "previous_source_sha": "35657fb7716089f3f6cd642e68753758c700182b（旧画像は削除し全サイズ再撮影）",
+  "target_page": "articles/campaign-guide/index.html（http://localhost:8765/articles/campaign-guide/ で撮影）",
   "viewports": [
     "375x812",
     "768x1024",
     "1200x900"
   ],
   "device_scale_factor": 1,
-  "captured_at": "2026-12-05 (UTC, Playwright Chromium headless)",
+  "captured_at": "2026-12-05（UTC、Playwright Chromium headless）",
   "capture_conditions": [
     "SOURCE_SHAの作業ツリーをpython http.serverで配信",
-    "GA4/GTMへの通信はPlaywrightのrouteで遮断（本番GA4へテスト送信なし）",
+    "GA4/GTMへの通信はPlaywrightのrouteで遮断（本番GA4へのテスト送信なし）",
     "FAQはすべて展開した状態で撮影",
     "部分画像はページ全体撮影からの切り出し（固定ヘッダーの重なりを避けるため）"
   ],
   "images": {
-    ".review-artifacts/campaign-guide-referral-conditions-202612/01-opening-1200.png": "冒頭（情報確認日・リード・結論）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/01-opening-375.png": "冒頭（情報確認日・リード・結論）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/01-opening-1200.png": "冒頭（情報確認日・リード：データタイプの通話条件・特典額の扱い／結論）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/01-opening-375.png": "冒頭（情報確認日・リード：データタイプの通話条件・特典額の扱い／結論）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/01b-points-offer-1200.png": "ポイントカード・注記・紹介CTA周辺（14,000/13,000の対象範囲）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/01b-points-offer-375.png": "ポイントカード・注記・紹介CTA周辺（14,000/13,000の対象範囲）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/02-target-login-1200.png": "対象者チェック・申込後ログイン条件",
     ".review-artifacts/campaign-guide-referral-conditions-202612/02-target-login-375.png": "対象者チェック・申込後ログイン条件",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/03-conditions-link-1200.png": "条件カード（ログイン・プラン・利用開始・Rakuten Link・ポイント）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/03-conditions-link-375.png": "条件カード（ログイン・プラン・利用開始・Rakuten Link・ポイント）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/04-table-plan-deadline-points-exclusions-1200.png": "条件表（プラン・期限・Link・対象外・併用・進呈内訳・有効期限・5回線・確認方法）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/04-table-plan-deadline-points-exclusions-375.png": "条件表（プラン・期限・Link・対象外・併用・進呈内訳・有効期限・5回線・確認方法）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/03-conditions-link-1200.png": "条件カード（紹介ログイン・プラン・利用開始・Rakuten Link・ポイント）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/03-conditions-link-375.png": "条件カード（紹介ログイン・プラン・利用開始・Rakuten Link・ポイント）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/04-table-plan-deadline-points-exclusions-1200.png": "条件表（ポイント区分・データタイプ・期限・Link・対象外・併用・進呈内訳・有効期限・5回線・確認方法）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/04-table-plan-deadline-points-exclusions-375.png": "条件表（ポイント区分・データタイプ・期限・Link・対象外・併用・進呈内訳・有効期限・5回線・確認方法）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/05-steps-1200.png": "申し込み手順（5ステップ）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/05-steps-375.png": "申し込み手順（5ステップ）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/06-faq-1200.png": "FAQ（6問、展開状態）",
@@ -37,11 +40,14 @@
     ".review-artifacts/campaign-guide-referral-conditions-202612/full-768.png": "ページ全体"
   },
   "verified": [
+    "指摘A：データタイプの通話条件不要をリード・ポイント注記・紹介CTA注記・POINT・条件カード・条件表・手順・FAQ1/3/4・まとめ・申込前チェック・末尾CTAに記載",
+    "指摘B：「対象の紹介リンクを経由して申し込む必要」を削除し、紹介ログイン（同一楽天ID、7日以内・証跡確認・8日以上は対象外）の説明に統一",
+    "指摘C：14,000/13,000をRakuten最強プラン・Rakuten最強U-NEXTの申し込みの場合と明記し、データタイプの特典額は断定しない",
     "横スクロールなし（3サイズとも document.scrollWidth <= innerWidth）",
-    "条件表は既存のスクロール用ラッパー内で横スクロール（375pxのみ、既存仕様・『横にスクロールできます』表示あり）",
+    "条件表は既存のスクロール用ラッパー内で横スクロール（375pxのみ、既存仕様）",
     "要素の重なりなし（目視）",
     "JSエラーなし",
-    "FAQ 6問すべて開閉可能",
+    "FAQ 6問とFAQPage JSON-LDが完全一致",
     "CTA 4件の属性がmainと完全一致"
   ],
   "notes": [

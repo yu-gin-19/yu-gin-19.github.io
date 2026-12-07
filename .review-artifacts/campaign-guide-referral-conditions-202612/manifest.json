@@ -2,57 +2,52 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "fix/campaign-guide-referral-conditions-202612",
   "pr": "https://github.com/yu-gin-19/yu-gin-19.github.io/pull/41",
-  "source_sha": "a3aba764eee44892bedbeb90c933dc80005e1ebb",
-  "previous_source_sha": "fd17a2cceed4634ebb38fd3c8c2e4d3b61c4c3ff（旧画像は削除し全サイズ再撮影）",
-  "target_page": "articles/campaign-guide/index.html（http://localhost:8765/articles/campaign-guide/ で撮影）",
-  "viewports": [
-    "375x812",
-    "768x1024",
-    "1200x900"
-  ],
-  "device_scale_factor": 1,
-  "captured_at": "2026-12-05（UTC、Playwright Chromium headless）",
+  "start_head_sha": "3f352c0794d5387ddc5a6c7899601651a5776df1",
+  "source_sha": "2ed2b9d79ea0364c435b18115de159dd99a0a93d",
+  "previous_source_sha": "a3aba764eee44892bedbeb90c933dc80005e1ebb（旧画像はすべて削除）",
+  "target_page": "articles/campaign-guide/index.html（http://127.0.0.1:8765/articles/campaign-guide/ で撮影）",
+  "captured_at": "2026-12-07（UTC、Playwright Chromium headless）",
+  "viewport": "375x812（指示によりPC・タブレットは撮影なし）",
+  "device_scale_factor": 2,
   "capture_conditions": [
     "SOURCE_SHAの作業ツリーをpython http.serverで配信",
-    "GA4/GTMへの通信はPlaywrightのrouteで遮断（本番GA4へのテスト送信なし）",
+    "GA4/GTMへの通信はPlaywrightのrouteで遮断（本番GA4へのテスト送信なし。コンソールのERR_FAILED 1件は遮断したGAリクエスト）",
     "FAQはすべて展開した状態で撮影",
-    "部分画像はページ全体撮影からの切り出し（固定ヘッダーの重なりを避けるため）"
+    "部分画像はページ全体撮影からの切り出し（固定ヘッダーの重なりを避けるため）",
+    "07・08のみ、表の全列を見せるため撮影時にラッパーのoverflowをvisibleにした（コードは変更していない）"
   ],
   "images": {
-    ".review-artifacts/campaign-guide-referral-conditions-202612/01-opening-1200.png": "冒頭（情報確認日・リード・結論）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/01-opening-375.png": "冒頭（情報確認日・リード・結論）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/01b-points-offer-1200.png": "ポイントカード注記・紹介CTA内の特典額（対象プラン明記）・直下の説明文・POINT（申込前ログインが原則）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/01b-points-offer-375.png": "ポイントカード注記・紹介CTA内の特典額（対象プラン明記）・直下の説明文・POINT（申込前ログインが原則）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/02-target-login-1200.png": "対象者チェック・申込後ログイン条件",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/02-target-login-375.png": "対象者チェック・申込後ログイン条件",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/03-conditions-link-1200.png": "条件カード（紹介ログイン・プラン・利用開始・Rakuten Link・進呈時期の対象プラン限定）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/03-conditions-link-375.png": "条件カード（紹介ログイン・プラン・利用開始・Rakuten Link・進呈時期の対象プラン限定）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/04-table-plan-deadline-points-exclusions-1200.png": "条件表（ポイント区分・期限・Link・対象外ケース（後ログイン整合・データタイプ通話不要）・併用・進呈内訳の対象プラン限定・有効期限・5回線・確認方法）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/04-table-plan-deadline-points-exclusions-375.png": "条件表（ポイント区分・期限・Link・対象外ケース（後ログイン整合・データタイプ通話不要）・併用・進呈内訳の対象プラン限定・有効期限・5回線・確認方法）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/05-steps-1200.png": "申し込み手順（5ステップ）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/05-steps-375.png": "申し込み手順（5ステップ）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/06-faq-1200.png": "FAQ（6問、展開状態）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/06-faq-375.png": "FAQ（6問、展開状態）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/07-summary-precheck-cta-1200.png": "まとめ・申込前チェック・末尾CTA",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/07-summary-precheck-cta-375.png": "まとめ・申込前チェック・末尾CTA",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/full-1200.png": "ページ全体",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/full-375.png": "ページ全体",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/full-768.png": "ページ全体"
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-01-full.png": "ページ全体",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-02-opening.png": "記事冒頭（情報確認日・H1・リード）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-03-conclusion.png": "結論ボックス",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-04-points-notes-cta.png": "特典額の表示・注意書き（ポイントカード・注記・紹介CTA・直下の説明文・POINT）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-05-condition-checklist.png": "キャンペーン条件チェックリスト（条件カード）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-06-conditions-table-as-displayed.png": "キャンペーン条件表（表示どおり。ラッパー内で横スクロール）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-07-conditions-table-full-width.png": "キャンペーン条件表（全幅。レビュー用に撮影時のみラッパーのoverflowをvisibleにして撮影）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-08-points-schedule-breakdown.png": "ポイント進呈時期・内訳（条件表の該当行、全幅）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-09-faq-expanded.png": "FAQ（6問すべて展開）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-10-summary-precheck-bottom-cta.png": "まとめ・申込前チェック・末尾の申込CTA",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-11-steps-step2-cta.png": "申し込み手順・手順2の申込CTA"
   },
-  "verified": [
-    "B-2：対象外ケースを「紹介ログインを行っていない場合、または申し込みから8日以上たってから紹介ログインした場合」に修正し7日以内の後ログインと整合／Link期限未達にデータタイプ不要を明記／POINT・FAQ4を申込前ログインが原則の表現に修正",
-    "C-2：紹介CTA内の特典額・直下の説明文・比較説明に対象プラン明記。進呈時期・内訳も同2プランに限定し、データタイプは特典額・進呈時期とも断定しない",
-    "D：meta description＝Article JSON-LD description（同一文）、og:descriptionも対象プランと条件を明記",
-    "横スクロールなし（3サイズとも）／条件表は375pxで既存ラッパー内のみ横スクロール",
-    "要素の重なりなし（目視）",
-    "JSエラーなし",
-    "FAQ 6問とFAQPage JSON-LDが完全一致",
-    "CTA 4件の属性がmainと完全一致"
+  "verification": {
+    "document_horizontal_scroll": "なし（scrollWidth <= 375）",
+    "conditions_table": "既存のスクロール用ラッパー内のみ横スクロール（ラッパー幅335px・表480px、既存仕様）",
+    "overlap": "なし（目視）",
+    "js_errors": "なし",
+    "faq_open": "6/6",
+    "cta_count": "4（hrefとdata-cta-*・onclickはmainと完全一致）",
+    "note_font_size": "ポイントカード下の注記14px（12pxから変更）、紹介CTA・末尾CTAの注記14px、情報確認日12px",
+    "faq_jsonld_match": true,
+    "meta_description_equals_article_description": true
+  },
+  "unconfirmed": [
+    "8,000ptの例外（指示A）：公開中の公式規約では打ち消し線（<del>）付きで、終了済みのキャンペーンコード1834とともに無効化されているため、記事には追加していない（判断待ち）",
+    "データタイプの特典額・進呈時期・内訳（公式規約に個別の記載なし）",
+    "紹介リンク（r10.to）の遷移先（環境のプロキシ制限で403）",
+    "楽天モバイル（ドコモ回線・au回線）からの移行の現在の受付状況と特典適用"
   ],
   "notes": [
     "日本語フォントはNoto Sans CJK（環境にインストール済み）で描画",
-    "375pxで「Rakuten最強U-NEXT」がハイフン位置で改行される箇所あり（可読性に問題なし）",
-    "紹介リンク（r10.to）の遷移先は環境のプロキシ制限で未確認",
     "このフォルダはレビュー専用。merge前にChatGPT側で削除すること"
   ]
 }

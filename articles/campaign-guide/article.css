@@ -35,6 +35,12 @@
   border: 1px solid var(--color-primary-light);
 }
 
+.info-date {
+  font-size: 12px;
+  color: #696969;
+  margin-bottom: 12px;
+}
+
 .article-title {
   font-size: clamp(24px, 4vw, 36px);
   font-weight: 900;

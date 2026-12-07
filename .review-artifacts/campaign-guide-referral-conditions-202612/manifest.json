@@ -2,9 +2,9 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "fix/campaign-guide-referral-conditions-202612",
   "pr": "https://github.com/yu-gin-19/yu-gin-19.github.io/pull/41",
-  "start_head_sha": "3f352c0794d5387ddc5a6c7899601651a5776df1",
-  "source_sha": "2ed2b9d79ea0364c435b18115de159dd99a0a93d",
-  "previous_source_sha": "a3aba764eee44892bedbeb90c933dc80005e1ebb（旧画像はすべて削除）",
+  "start_head_sha": "ef9527d58afb0239bec2e20d8ff419e54cfa17d4",
+  "source_sha": "c64835f14c3d32931f7ac5b3d0b1e6d05165d5f2",
+  "previous_source_sha": "2ed2b9d79ea0364c435b18115de159dd99a0a93d（旧画像はすべて削除）",
   "target_page": "articles/campaign-guide/index.html（http://127.0.0.1:8765/articles/campaign-guide/ で撮影）",
   "captured_at": "2026-12-07（UTC、Playwright Chromium headless）",
   "viewport": "375x812（指示によりPC・タブレットは撮影なし）",
@@ -18,8 +18,8 @@
   ],
   "images": {
     ".review-artifacts/campaign-guide-referral-conditions-202612/375-01-full.png": "ページ全体",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/375-02-opening.png": "記事冒頭（情報確認日・H1・リード）",
-    ".review-artifacts/campaign-guide-referral-conditions-202612/375-03-conclusion.png": "結論ボックス",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-02-opening.png": "記事冒頭（情報確認日・H1「乗り換え14,000pt・新規13,000pt」・短縮したリード）",
+    ".review-artifacts/campaign-guide-referral-conditions-202612/375-03-conclusion.png": "結論ボックス（新規の定義・データタイプ・原則として申し込み前にログイン）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/375-04-points-notes-cta.png": "特典額の表示・注意書き（ポイントカード・注記・紹介CTA・直下の説明文・POINT）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/375-05-condition-checklist.png": "キャンペーン条件チェックリスト（条件カード）",
     ".review-artifacts/campaign-guide-referral-conditions-202612/375-06-conditions-table-as-displayed.png": "キャンペーン条件表（表示どおり。ラッパー内で横スクロール）",
@@ -31,20 +31,22 @@
   },
   "verification": {
     "document_horizontal_scroll": "なし（scrollWidth <= 375）",
-    "conditions_table": "既存のスクロール用ラッパー内のみ横スクロール（ラッパー幅335px・表480px、既存仕様）",
+    "conditions_table": "既存のスクロール用ラッパー内のみ横スクロール（ラッパー335px・表480px、既存仕様）",
     "overlap": "なし（目視）",
     "js_errors": "なし",
     "faq_open": "6/6",
-    "cta_count": "4（hrefとdata-cta-*・onclickはmainと完全一致）",
-    "note_font_size": "ポイントカード下の注記14px（12pxから変更）、紹介CTA・末尾CTAの注記14px、情報確認日12px",
     "faq_jsonld_match": true,
-    "meta_description_equals_article_description": true
+    "meta_description_equals_article_description": true,
+    "title_og_title_headline_match": true,
+    "h1": "楽天モバイル 従業員紹介キャンペーン／乗り換え14,000pt・新規13,000pt",
+    "cta_count": "4（href・data-cta-*・onclickはmainと完全一致）",
+    "remaining_乗り換え以外_in_page": 0
   },
   "unconfirmed": [
-    "8,000ptの例外（指示A）：公開中の公式規約では打ち消し線（<del>）付きで、終了済みのキャンペーンコード1834とともに無効化されているため、記事には追加していない（判断待ち）",
     "データタイプの特典額・進呈時期・内訳（公式規約に個別の記載なし）",
+    "楽天モバイル（ドコモ回線・au回線）からの移行の受付状況と特典適用（公式規約に記載なし）",
     "紹介リンク（r10.to）の遷移先（環境のプロキシ制限で403）",
-    "楽天モバイル（ドコモ回線・au回線）からの移行の現在の受付状況と特典適用"
+    "OGP画像（ogp.png）の文言は未確認・未変更"
   ],
   "notes": [
     "日本語フォントはNoto Sans CJK（環境にインストール済み）で描画",

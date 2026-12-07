@@ -1019,3 +1019,62 @@
     padding: 14px 14px;
   }
 }
+
+
+/* キャンペーン冒頭：特典・手続き・期限。記事専用の情報設計 */
+.fv { margin: 14px 0 28px; }
+.fv * { box-sizing: border-box; }
+.fv-block { border: 1px solid #e6e6e6; border-radius: 10px; padding: 12px 14px; margin: 0 0 10px; background: #fff; }
+.fv-block__head { font-size: 13px; font-weight: 700; color: #444; margin: 0 0 8px; }
+.fv-cta { display: block; text-align: center; margin: 12px 0 4px; }
+.fv-cta-note { font-size: 12px; color: #666; line-height: 1.6; margin: 4px 0 0; }
+.pt-rows { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.pt-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 8px; background: #fff4fa; border: 1px solid var(--color-primary-light); }
+.pt-row__label { font-size: 14px; font-weight: 700; line-height: 1.4; color: #333; }
+.pt-row__label small { display: block; font-size: 14px; font-weight: 400; color: #555; }
+.pt-row__value { font-size: 24px; font-weight: 900; color: var(--color-primary-dark); white-space: nowrap; }
+.pt-row__value small { font-size: 13px; margin-left: 2px; }
+.flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; counter-reset: s; }
+.flow li { counter-increment: s; position: relative; font-size: 14px; line-height: 1.45; padding: 7px 8px 7px 30px; border-radius: 6px; background: #f7f7f7; }
+.flow li::before { content: counter(s); position: absolute; left: 7px; top: 7px; width: 18px; height: 18px; border-radius: 50%; background: #333; color: #fff; font-size: 12px; font-weight: 700; text-align: center; line-height: 18px; }
+.flow { grid-template-columns: repeat(4, 1fr); }
+.fv * { transition: none !important; }
+/* campaign-guide専用。既存の本文サイズ・共通モック・他記事を変更しない。 */
+.article-header:has(+ .cg-fv) { margin-bottom: 14px; }
+.cg-fv { margin-top: 0; }
+.cg-fv .fv-block__head { font-size: 14px; }
+.cg-plan { font-size: 14px; line-height: 1.5; margin-bottom: 8px; color: #333; }
+.cg-fv .pt-row__label > span { display: block; font-weight: 400; }
+.cg-fv .flow { grid-template-columns: 1fr 1fr; }
+.cg-fv .flow li { font-size: 14px; line-height: 1.5; }
+.cg-fv .flow strong { font-weight: 700; }
+.cg-small { font-size: 14px; line-height: 1.6; color: #333; margin: 8px 0 0; }
+.cg-deadline { font-size: 14px; line-height: 1.6; border-left: 3px solid var(--color-primary-dark); background: #fff4fa; padding: 8px 10px; margin-top: 10px; }
+.cg-deadline strong { font-weight: 800; }
+.cg-fv .cg-payout { width: 100%; min-width: 0; border-collapse: collapse; margin-top: 8px; font-size: 14px; line-height: 1.5; table-layout: fixed; }
+.cg-fv .cg-payout th, .cg-fv .cg-payout td { padding: 5px 2px; border: 0; border-bottom: 1px solid #e6e6e6; font-size: 14px; text-align: center; white-space: nowrap; }
+.cg-fv .cg-payout thead th { background: #f7f7f7; color: #333; font-weight: 700; }
+.cg-fv .cg-payout tbody th { font-weight: 400; background: #fff; }
+.cg-fv .cg-payout td { font-variant-numeric: tabular-nums; }
+.cg-exceptions { border-top: 1px solid #e6e6e6; padding-top: 2px; }
+.cg-condition-link a { color: var(--color-primary-dark); text-decoration: underline; }
+.cg-fv .fv-cta { min-height: 44px; }
+
+/* 共通ヘッダーと本文の文字サイズを維持し、記事冒頭の余白だけ整理する。 */
+.cg-redesign .article-wrap { padding-top: 20px; }
+.cg-redesign .breadcrumb { margin-bottom: 16px; }
+.cg-redesign .article-header .article-label { margin-bottom: 8px; }
+.cg-redesign .article-header .info-date { margin-bottom: 8px; }
+.cg-redesign .article-header .article-title { margin-bottom: 12px; }
+
+.cg-fv .fv-block { margin-bottom: 8px; }
+
+/* 実際の手続き順を矢印で追える縦フロー */
+.cg-fv .cg-flow { grid-template-columns: 1fr; gap: 22px; }
+.cg-fv .cg-flow li { min-height: 44px; padding: 10px 10px 10px 36px; border: 1px solid #e6e6e6; background: #f7f7f7; }
+.cg-fv .cg-flow li::before { top: 11px; left: 9px; }
+.cg-fv .cg-flow li:not(:last-child)::after { content: "↓"; position: absolute; left: 50%; bottom: -24px; transform: translateX(-50%); font-size: 19px; line-height: 22px; color: #555; font-weight: 700; }
+.cg-flow-sub { color: #555; }
+.cg-after-notes { margin-top: 24px; padding-top: 16px; border-top: 1px solid #e6e6e6; }
+.cg-after-notes .cg-after-title { font-size: 16px; line-height: 1.5; margin: 0 0 14px; font-weight: 700; }
+.cg-after-notes h3 { font-size: 14px; line-height: 1.6; margin: 14px 0 0; }

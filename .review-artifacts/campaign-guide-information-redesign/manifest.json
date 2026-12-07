@@ -1,0 +1,37 @@
+{
+  "repository": "yu-gin-19/yu-gin-19.github.io",
+  "branch": "design/campaign-guide-information-redesign",
+  "source_sha": "cf7bfabd28d576bd85b368ec5b2f4b02e88e9812",
+  "base_sha": "f9041d7163496ea08b19d3d8c577ceb6ca5d82f0",
+  "viewport": "375x812",
+  "capture": "2026-12-07 / Chromium headless / 2x PNGから375px幅WebPへ変換",
+  "images": [
+    "full-375.webp",
+    "opening-375.webp"
+  ],
+  "checks": {
+    "answer_bottom_px": 708.36,
+    "main_conditions_bottom_px": 1602.03,
+    "procedure_bottom_px": 1043.16,
+    "deadline_bottom_px": 1113.94,
+    "cta_bottom_px": 1671.53,
+    "document_width": 375,
+    "condition_font_min_px": 14,
+    "faq_count": 5,
+    "faq_jsonld_match": true,
+    "faq_opens_and_closes": true,
+    "js_errors": [],
+    "cta_attributes_unchanged": 4,
+    "condition_table_and_steps": "PR #41の原文と完全一致",
+    "validate_content_errors": 0,
+    "cta_gate_tests": "7/7",
+    "cta_dom_tests": "12/12"
+  },
+  "notes": [
+    "PC・タブレットの画像確認は運営者指示により省略",
+    "実機iPhoneの測定ではなく日本語代替フォントでの確認",
+    "外部通信を遮断して撮影。紹介リンクへのテストクリックなし",
+    "条件表は既存の横スクロール仕様を維持",
+    "当該レビュー画像とmanifestはマージ前に削除"
+  ]
+}

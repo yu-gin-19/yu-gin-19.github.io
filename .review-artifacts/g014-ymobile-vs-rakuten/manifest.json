@@ -1,0 +1,80 @@
+{
+  "repository": "yu-gin-19/yu-gin-19.github.io",
+  "branch": "claude/g014-ymobile-vs-rakuten",
+  "source_sha": "a12190d188bab705cff7bd6ad11f4fa9ef60f0ab",
+  "before_sha": "9ddf74f（main）",
+  "target_page": "articles/ymobile-vs-rakuten/index.html (https://yu-gin-19.github.io/articles/ymobile-vs-rakuten/)",
+  "viewport": "375x812（指示によりスマホのみ）。full以外はdeviceScaleFactor 2。固定ヘッダーを解除しない通常状態で撮影",
+  "images": [
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/before-375-full.png",
+      "desc": "変更前：ページ全体（main 9ddf74f、deviceScaleFactor 1）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/before-375-firstview.png",
+      "desc": "変更前：ファーストビュー"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/before-375-section6.png",
+      "desc": "変更前：⑥乗り換え前の確認と申込み"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/before-375-faq.png",
+      "desc": "変更前：よくある質問"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-full.png",
+      "desc": "変更後：ページ全体（deviceScaleFactor 1）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-firstview.png",
+      "desc": "変更後：ファーストビュー（新H1・2文のリード）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-summary.png",
+      "desc": "変更後：ケース別の結論（安くなりやすい／注意が必要）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-flow-top.png",
+      "desc": "変更後：冒頭の乗り換えの流れ（6ステップ）と⑥へのリンク"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-anchor-section6.png",
+      "desc": "変更後：冒頭リンクから⑥へアンカー遷移した状態（固定ヘッダーあり）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-step1.png",
+      "desc": "変更後：⑥STEP1（名義・端末残債・契約解除料・解約月の日割り）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-step4.png",
+      "desc": "変更後：⑥STEP4（紹介ログインの順序・MNPワンストップ・予約番号）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-step5.png",
+      "desc": "変更後：⑥STEP5（MNP転入・開通、自分で解約しない）"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-faq7-open.png",
+      "desc": "変更後：FAQ7（MNP予約番号は必要？）を展開"
+    },
+    {
+      "path": ".review-artifacts/g014-ymobile-vs-rakuten/after-375-cta.png",
+      "desc": "変更後：申込CTA（#apply-cta、文言・計測は変更なし）"
+    }
+  ],
+  "captured_at": "2026-12-14T11:41:43Z",
+  "checked_items": [
+    "横スクロールなし（scrollWidth 375）、JSエラーなし",
+    "アンカー遷移9件（ケース別の結論→calc-case-1/4/7、冒頭フロー・lead-summary・ヘッダーナビ→section-6、STEP4→apply-cta、STEP2→section-3、目次→section-7）で遷移先が固定ヘッダー下端88pxより下に表示",
+    "FAQ1〜9をすべて展開し、パネル高さ＝本文高さ・横スクロールなし",
+    "FAQ 9問とFAQPage JSON-LDが完全一致、title/descriptionとArticle JSON-LDが一致、datePublished 2026-09-26 不変",
+    "計測属性（onclick・data-cta-*）は変更前と完全一致（12件）",
+    "git diff --check OK、validate-content.mjs エラー0件"
+  ],
+  "notes": [
+    "アンカー遷移先の多くは見出しの上に約100pxの余白が出る（当該ページの既存CSS scroll-margin-top:100px と共通CSSの scroll-padding-top:96px が重なるため。変更前から同じ挙動で、隠れはしない）",
+    "フォントはfontconfigでNoto Sans CJK JPを指定（クラウド環境にHiragino Sansがないため、実機iPhoneとは改行位置が異なる場合がある）",
+    "GA4タグはクラウド環境のネットワーク制限で読み込まれない（表示には影響なし）"
+  ]
+}

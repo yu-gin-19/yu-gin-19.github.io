@@ -1005,3 +1005,40 @@
   top: 28px;
   bottom: 0;
 }
+
+.case-split__case {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.case-split__premise {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #666;
+}
+
+@media (max-width: 560px) {
+  .switch-flow--detail > li {
+    padding-left: 0;
+  }
+
+  .switch-flow--detail > li::after {
+    display: none;
+  }
+
+  .switch-flow--detail .switch-flow__head {
+    display: flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0 0 0 38px;
+  }
+
+  .switch-flow--detail .switch-flow__body {
+    padding: 10px 12px;
+  }
+
+  .switch-flow--detail .switch-flow__body ul {
+    padding-left: 1.1em;
+  }
+}

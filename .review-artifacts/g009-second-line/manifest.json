@@ -1,0 +1,29 @@
+{
+  "repository": "yu-gin-19/yu-gin-19.github.io",
+  "branch": "claude/amazing-keller-h9n6f7",
+  "source_sha": "7f7697ac723512739921d5849e7bdfc470f2a88e",
+  "target_page": "articles/second-line/index.html (https://yu-gin-19.github.io/articles/second-line/)",
+  "viewport": "375x812（指示によりスマホのみ。PC・タブレットは撮影対象外）",
+  "images": [
+    {"path": ".review-artifacts/g009-second-line/second-line-375-full.png", "desc": "ページ全体（deviceScaleFactor 1）"},
+    {"path": ".review-artifacts/g009-second-line/second-line-375-firstview.png", "desc": "ファーストビュー（新H1・情報確認日、deviceScaleFactor 2）"},
+    {"path": ".review-artifacts/g009-second-line/second-line-375-quick-answers.png", "desc": "追加した「先に結論」ボックス（拡大、deviceScaleFactor 2）"},
+    {"path": ".review-artifacts/g009-second-line/second-line-375-cautions.png", "desc": "追加した⑥デメリットと申し込み前の注意点＋campaign-guide導線（拡大、deviceScaleFactor 2）"},
+    {"path": ".review-artifacts/g009-second-line/second-line-375-faq.png", "desc": "⑧FAQ（追加したFAQ8を展開、deviceScaleFactor 2）"}
+  ],
+  "captured_at": "2026-12-14T08:47:44Z",
+  "checked_items": [
+    "横スクロールなし（scrollWidth 375）",
+    "FAQ 9問とFAQPage JSON-LDの質問・回答が完全一致（自作スクリプトで照合）",
+    "Article headline/descriptionとtitle/meta descriptionが一致、datePublished 2026-09-21 は不変",
+    "ページ内アンカー・内部リンクの参照先がすべて存在",
+    "既存のtrackCta・data-cta属性の削除0件、追加はcautions-campaign / cautions-recontractの2件",
+    "git diff --check OK、node scripts/validate-content.mjs エラー0件",
+    "JSエラーなし（GA4タグの読み込み失敗はクラウド環境のネットワーク制限によるもの）"
+  ],
+  "notes": [
+    "撮影時のみ固定ヘッダーをposition:staticにして要素の重なりを避けた（サイトのCSSは変更していない）",
+    "フォントはfontconfigでNoto Sans CJK JPを指定（Hiragino Sansはクラウド環境に存在しないため、実機のiPhone表示とは字形・改行位置が異なる場合がある）",
+    "FAQ8は展開状態、その他は折りたたみ状態で撮影"
+  ]
+}

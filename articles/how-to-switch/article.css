@@ -442,6 +442,16 @@
   color: #777;
 }
 
+/* STEP 1：予約番号が必要な場合の案内 */
+.step-notice {
+  background: #f7f7f7;
+  border-left: 4px solid #888;
+  border-radius: 0 8px 8px 0;
+  padding: 12px 14px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
 /* STEP 2：ワンストップ／予約番号の分岐 */
 .mnp-branch {
   display: grid;

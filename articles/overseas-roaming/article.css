@@ -411,6 +411,18 @@
   margin: 0;
 }
 
+/* 冒頭の要点（海外データ・超過後・料金の数え方）：既存の通話カードを流用 */
+.call-cards--summary {
+  margin: 0 0 20px;
+}
+
+@media (min-width: 768px) {
+  .call-cards--summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* ============================================
    チェック可能なチェックリスト（実チェックボックス）
    ============================================ */

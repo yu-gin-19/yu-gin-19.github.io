@@ -1,7 +1,8 @@
 {
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/focused-dijkstra-pe7h6b",
-  "source_sha": "161bdcde41d2ed70d14bbcef2275e4f8699fe266",
+  "pull_request": 46,
+  "source_sha": "1ad7fa43d1ce9f91b7bd0010aad86f9911db8fd4",
   "target_page": "https://yu-gin-19.github.io/articles/ahamo-vs-rakuten/ (articles/ahamo-vs-rakuten/index.html)",
   "viewports": [
     "375x812",
@@ -32,6 +33,12 @@
       "state": "after (SOURCE_SHA)",
       "viewport": "375x812",
       "part": "full"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-network.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "375x812",
+      "part": "network"
     },
     {
       "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-price-scrolled.png",
@@ -70,6 +77,12 @@
       "part": "full"
     },
     {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-network.png",
+      "state": "before (main 4e3c9a0)",
+      "viewport": "375x812",
+      "part": "network"
+    },
+    {
       "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-price-scrolled.png",
       "state": "before (main 4e3c9a0)",
       "viewport": "375x812",
@@ -82,18 +95,19 @@
       "part": "price"
     }
   ],
-  "captured_at": "2026-12-21T08:16:26Z (after images; before images captured earlier the same day from the main version of the page)",
+  "captured_at": "2026-12-21T08:25:06Z (all images re-captured after the PR #46 review fix; previous images removed)",
   "verified": [
-    "Top conclusion (usage-band summary) is readable at 375px",
-    "Price table: no page-level horizontal overflow at 375px (scrollWidth 375); the table itself scrolls horizontally (min-width 520px, existing design), so a scroll hint was added and a scrolled capture (price-scrolled) shows the ahamo column",
-    "'(無制限)' no longer breaks mid-word in table cells",
-    "FAQ: all 4 items expanded; matches FAQPage JSON-LD text exactly",
+    "Conclusion at 375px: 4 usage bands incl. '40GB超〜120GB: 楽天' and '120GB超: 単純比較できない'",
+    "Price table: 120GB超 row shows 'ahamo 最大1Mbpsに制限 / 単純比較不可' (see price-scrolled); no page-level horizontal overflow at 375px (scrollWidth 375)",
+    "Network section: Rakuten roaming separates the regular 2GB and the campaign 8GB, and separates 'no extra charge' from 'counted toward domestic plan data'",
+    "FAQ: all 4 items expanded; FAQ1 lists 3GB以下 1,078円(968円) and 3GB超〜20GB 2,178円(2,068円); FAQ4 rewritten; text matches FAQPage JSON-LD exactly",
     "768px and 1200px full-page captures"
   ],
   "notes": [
     "Font: Noto Sans CJK JP (installed in the cloud environment); no substitution",
     "Google Tag Manager is blocked in the cloud sandbox, so GA does not load in screenshots (no visual effect)",
-    "Full-page/clip captures at deviceScaleFactor 1; the sticky header is not overlaid on the section crops",
-    "Before images were rendered from a saved copy of the main version served from the same directory"
+    "Section crops come from the full-page render, so the sticky header is not overlaid",
+    "Before images were rendered from a saved copy of the main version (4e3c9a0) served from the same directory",
+    "The comparison tables keep the existing min-width 520px design and scroll horizontally at 375px (unchanged)"
   ]
 }

@@ -1,0 +1,99 @@
+{
+  "repository": "yu-gin-19/yu-gin-19.github.io",
+  "branch": "claude/focused-dijkstra-pe7h6b",
+  "source_sha": "161bdcde41d2ed70d14bbcef2275e4f8699fe266",
+  "target_page": "https://yu-gin-19.github.io/articles/ahamo-vs-rakuten/ (articles/ahamo-vs-rakuten/index.html)",
+  "viewports": [
+    "375x812",
+    "768x1024",
+    "1200x900"
+  ],
+  "images": [
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-1200x900-full.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "1200x900",
+      "part": "full"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-conclusion.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "375x812",
+      "part": "conclusion"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-faq.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "375x812",
+      "part": "faq"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-full.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "375x812",
+      "part": "full"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-price-scrolled.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "375x812",
+      "part": "price-scrolled"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-375x812-price.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "375x812",
+      "part": "price"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/after-768x1024-full.png",
+      "state": "after (SOURCE_SHA)",
+      "viewport": "768x1024",
+      "part": "full"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-conclusion.png",
+      "state": "before (main 4e3c9a0)",
+      "viewport": "375x812",
+      "part": "conclusion"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-faq.png",
+      "state": "before (main 4e3c9a0)",
+      "viewport": "375x812",
+      "part": "faq"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-full.png",
+      "state": "before (main 4e3c9a0)",
+      "viewport": "375x812",
+      "part": "full"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-price-scrolled.png",
+      "state": "before (main 4e3c9a0)",
+      "viewport": "375x812",
+      "part": "price-scrolled"
+    },
+    {
+      "path": ".review-artifacts/g057-g058-ahamo-price-correction/before-375x812-price.png",
+      "state": "before (main 4e3c9a0)",
+      "viewport": "375x812",
+      "part": "price"
+    }
+  ],
+  "captured_at": "2026-12-21T08:16:26Z (after images; before images captured earlier the same day from the main version of the page)",
+  "verified": [
+    "Top conclusion (usage-band summary) is readable at 375px",
+    "Price table: no page-level horizontal overflow at 375px (scrollWidth 375); the table itself scrolls horizontally (min-width 520px, existing design), so a scroll hint was added and a scrolled capture (price-scrolled) shows the ahamo column",
+    "'(無制限)' no longer breaks mid-word in table cells",
+    "FAQ: all 4 items expanded; matches FAQPage JSON-LD text exactly",
+    "768px and 1200px full-page captures"
+  ],
+  "notes": [
+    "Font: Noto Sans CJK JP (installed in the cloud environment); no substitution",
+    "Google Tag Manager is blocked in the cloud sandbox, so GA does not load in screenshots (no visual effect)",
+    "Full-page/clip captures at deviceScaleFactor 1; the sticky header is not overlaid on the section crops",
+    "Before images were rendered from a saved copy of the main version served from the same directory"
+  ]
+}

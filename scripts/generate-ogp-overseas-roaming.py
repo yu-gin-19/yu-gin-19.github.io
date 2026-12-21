@@ -148,7 +148,7 @@ def render():
     draw.text((72, 300), mid, font=f_mid, fill=COLOR_WHITE)
 
     # 大見出し
-    main = [("毎月10GB", "white"), ("まで無料", "magenta")]
+    main = [("海外で", "white"), ("毎月10GB", "magenta")]
     f_big = fit_font_segments(draw, main, A_TEXT_MAX_WIDTH, 100, 40)
     draw_segments(draw, 66, 430, main, f_big)
 

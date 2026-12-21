@@ -1,7 +1,7 @@
 {
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/sharp-feynman-r8m0f4",
-  "source_sha": "15e1c9b3c3aa5df281cd4fa77482511d0941f269",
+  "source_sha": "f71e84c12cca09ef7d77cc9dfe2fe7e60229ae6c",
   "before_sha": "afe6289432e77d2021fa0237282fae4e1f386f55",
   "target_page": "https://yu-gin-19.github.io/articles/how-to-switch/",
   "viewports": [
@@ -10,7 +10,7 @@
     "1200x900"
   ],
   "captured_at": "2026-12-21 (JST)",
-  "capture_method": "SOURCE_SHAの作業ツリーをローカルHTTPサーバーで表示し、Playwright（Chromium）で撮影。375pxはモバイル表示・2倍解像度、768/1200pxは1倍。外部通信（Googleタグ等）は遮断",
+  "capture_method": "SOURCE_SHAの作業ツリーをローカルHTTPサーバーで表示し、Playwright（Chromium）で撮影。375pxはモバイル表示・2倍解像度、768/1200pxは1倍。外部通信（Googleタグ等）は遮断。PR #49レビュー対応後に全画像を再撮影",
   "images": {
     "before": {
       "375-bottom-cta.png": ".review-artifacts/how-to-switch-g056/before/375-bottom-cta.png：末尾CTA",
@@ -24,32 +24,122 @@
       "375-bottom-cta.png": ".review-artifacts/how-to-switch-g056/after/375-bottom-cta.png：末尾CTA",
       "375-flow-diagram.png": ".review-artifacts/how-to-switch-g056/after/375-flow-diagram.png：4ステップ図（全体の流れ）",
       "375-fullpage.png": ".review-artifacts/how-to-switch-g056/after/375-fullpage.png：ページ全体",
-      "375-mnp-branch.png": ".review-artifacts/how-to-switch-g056/after/375-mnp-branch.png：MNP方式の分岐（ワンストップ／予約番号）",
-      "375-prep-checklist.png": ".review-artifacts/how-to-switch-g056/after/375-prep-checklist.png：事前チェックリスト",
+      "375-mnp-branch.png": ".review-artifacts/how-to-switch-g056/after/375-mnp-branch.png：MNP方式の分岐",
+      "375-prep-checklist.png": ".review-artifacts/how-to-switch-g056/after/375-prep-checklist.png：事前チェックリスト（予約番号の取得順序・本人確認・紹介期限）",
+      "375-step1-notice.png": ".review-artifacts/how-to-switch-g056/after/375-step1-notice.png：STEP 1（予約番号の事前取得の案内・本人確認方法）",
       "375-step2-3-transition.png": ".review-artifacts/how-to-switch-g056/after/375-step2-3-transition.png：追加導線：STEP 2〜3間のキャンペーン確認リンク",
       "375-step2-time-links.png": ".review-artifacts/how-to-switch-g056/after/375-step2-time-links.png：STEP 2の申請受付時間",
-      "375-step3.png": ".review-artifacts/how-to-switch-g056/after/375-step3.png：STEP 3（受付時間・注意・補助リンク）",
+      "375-step3.png": ".review-artifacts/how-to-switch-g056/after/375-step3.png：STEP 3（配送物がない場合・受付時間・補助リンク）",
       "375-step4-links.png": ".review-artifacts/how-to-switch-g056/after/375-step4-links.png：追加導線：STEP 4のデータ移行リンク",
       "375-step4-sim-split.png": ".review-artifacts/how-to-switch-g056/after/375-step4-sim-split.png：STEP 4のeSIM／SIMカード別手順",
-      "375-top-cta.png": ".review-artifacts/how-to-switch-g056/after/375-top-cta.png：上部CTA（data-cta-id付与、見た目は変更なし）",
+      "375-top-cta.png": ".review-artifacts/how-to-switch-g056/after/375-top-cta.png：上部CTA",
       "375-trouble.png": ".review-artifacts/how-to-switch-g056/after/375-trouble.png：手続きが進まないときの確認ポイント",
       "375x812-firstview.png": ".review-artifacts/how-to-switch-g056/after/375x812-firstview.png：ファーストビュー",
       "768x1024-fullpage.png": ".review-artifacts/how-to-switch-g056/after/768x1024-fullpage.png：768px ページ全体"
     }
   },
+  "cta_inventory": [
+    {
+      "cta_id": "how-to-switch-top-campaign-guide",
+      "event": "journey_click",
+      "position": "top（上部CTAのボタン）",
+      "destination": "/articles/campaign-guide/",
+      "purpose": "キャンペーン確認",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-top-sub-referral",
+      "event": "referral_cta_click",
+      "position": "top-sub（上部CTAの文字リンク）",
+      "destination": "https://r10.to/h5zkrv",
+      "purpose": "紹介リンク（申し込み）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-step1-campaign-guide",
+      "event": "journey_click",
+      "position": "step1（STEP 1内CTAのボタン）",
+      "destination": "/articles/campaign-guide/",
+      "purpose": "キャンペーン確認",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-step1-sub-referral",
+      "event": "referral_cta_click",
+      "position": "step1-sub（STEP 1内CTAの文字リンク）",
+      "destination": "https://r10.to/h5zkrv",
+      "purpose": "紹介リンク（申し込み）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-step2-3-campaign-guide",
+      "event": "journey_click",
+      "position": "step2-3（STEP 2〜3間、新規）",
+      "destination": "/articles/campaign-guide/",
+      "purpose": "キャンペーン確認（未申込の読者向け）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-step3-note-switch-timing",
+      "event": "journey_click",
+      "position": "step3-note（STEP 3の補助リンク、新規）",
+      "destination": "/articles/switch-timing/",
+      "purpose": "関連情報（申し込み日と開通日）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-step4-note-switch-data-transfer",
+      "event": "journey_click",
+      "position": "step4-note（STEP 4の補助リンク、新規）",
+      "destination": "/articles/switch-data-transfer/",
+      "purpose": "関連情報（データ移行）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-summary-note-switch-data-transfer",
+      "event": "journey_click",
+      "position": "summary-note（まとめ本文）",
+      "destination": "/articles/switch-data-transfer/",
+      "purpose": "関連情報（データ移行）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-bottom-campaign-guide",
+      "event": "journey_click",
+      "position": "bottom（末尾CTAのボタン）",
+      "destination": "/articles/campaign-guide/",
+      "purpose": "キャンペーン確認",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-bottom-sub-referral",
+      "event": "referral_cta_click",
+      "position": "bottom-sub（末尾CTAの文字リンク）",
+      "destination": "https://r10.to/h5zkrv",
+      "purpose": "紹介リンク（申し込み）",
+      "cta_view": "data-cta-idによる自動計測"
+    },
+    {
+      "cta_id": "how-to-switch-bottom-note-fit-check",
+      "event": "journey_click",
+      "position": "bottom-note（末尾CTAの補足）",
+      "destination": "/articles/fit-check/",
+      "purpose": "関連情報（向き・不向き診断）",
+      "cta_view": "data-cta-idによる自動計測"
+    }
+  ],
   "checked": [
-    "375x812のファーストビューに「全体の流れ」2×2図（事前チェック＋STEP 1〜4）が全体表示される（改善前は1画面目に図・CTAなし）",
-    "図の各タイルと事前チェックのページ内リンク（#prep・#step1〜#step4）が存在するアンカーを指す",
-    "375/768/1200pxで横スクロールなし（scrollWidthがビューポート幅と一致、main内のはみ出し要素0）",
-    "全11導線のdata-cta-idが一意。ローカルで各CTAのcta_viewが1回ずつ発火し、再スクロールで二重発火しないことを確認",
-    "全11導線のクリックで既存のイベント名・page_type・cta_positionを維持し、cta_idがcta_viewと一致することを確認（ローカル。GA4本番受信は未確認）",
-    "HowTo構造化データ：JSONとして解析でき、手順数4・名称が本文の見出しと一致",
+    "375x812のファーストビューに流れ図全体（事前チェック＋STEP 1〜4）が表示され、STEP 2・3の補足は「ワンストップ／予約番号」「回線の切り替え」",
+    "図・事前チェック・STEP 1のページ内リンク（#prep・#step1〜#step4・#mnp-branch）のリンク先IDがすべて存在",
+    "375/768/1200pxで横スクロールなし",
+    "全11導線：ローカルでcta_viewが1回ずつ発火し再スクロールで二重発火なし、クリックで既存イベント名・cta_idが一致（GA4本番受信は未確認）",
+    "HowTo構造化データ：JSONとして読め、手順数4。配送物なしの扱い・受付時間の例外・予約番号の事前取得・本人確認方法が本文と一致",
     "validate-content.mjs エラー0件、test-cta-visibility-dom/gate・test-fit-check-diagnosis 成功、git diff --check 問題なし"
   ],
   "notes": [
-    "公開URL（yu-gin-19.github.io）はクラウド環境のネットワーク設定で接続できないため、ローカル表示で撮影した",
-    "フォントはサイト指定のNoto Sans JPが環境にないため、Noto Sans CJK JPで代用した",
-    "改善前画像はmain（before_sha）を同じ方法で撮影したもの（G055、2026-12-21）",
-    "Search Consoleのインデックス登録状況・公開URLのHTTPステータスは認証情報・ネットワーク制限のため未確認"
+    "公開URLはクラウド環境のネットワーク設定で接続できないため、ローカル表示で撮影した",
+    "フォントはNoto Sans JPがないため、Noto Sans CJK JPで代用した",
+    "改善前画像はmain（before_sha）を同じ方法で撮影したもの（G055）",
+    "Search Consoleのインデックス登録状況・公開URLのHTTPステータスは未確認"
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "repository": "yu-gin-19/yu-gin-19.github.io",
+  "branch": "claude/dreamy-bell-007br2",
+  "source_sha": "dd8c8635ac7c4b558ab3d857657bd0448ddca90e",
+  "before_sha_main": "da13b78 (before-*.png はmainの状態)",
+  "target_pages": [
+    "articles/overseas-roaming/",
+    "articles/regret-reasons/"
+  ],
+  "viewport_sizes": [
+    "375x812",
+    "768x1024",
+    "1200x900"
+  ],
+  "images": [
+    ".review-artifacts/g060-g061-roaming-regret/before-overseas-roaming-375x812.png",
+    ".review-artifacts/g060-g061-roaming-regret/before-regret-reasons-375x812.png",
+    ".review-artifacts/g060-g061-roaming-regret/overseas-roaming-1200x900.png",
+    ".review-artifacts/g060-g061-roaming-regret/overseas-roaming-375-zoom-faq.png",
+    ".review-artifacts/g060-g061-roaming-regret/overseas-roaming-375-zoom-section1.png",
+    ".review-artifacts/g060-g061-roaming-regret/overseas-roaming-375-zoom-top.png",
+    ".review-artifacts/g060-g061-roaming-regret/overseas-roaming-375x812.png",
+    ".review-artifacts/g060-g061-roaming-regret/overseas-roaming-768x1024.png",
+    ".review-artifacts/g060-g061-roaming-regret/regret-reasons-1200x900.png",
+    ".review-artifacts/g060-g061-roaming-regret/regret-reasons-375-zoom-faq.png",
+    ".review-artifacts/g060-g061-roaming-regret/regret-reasons-375-zoom-forwho.png",
+    ".review-artifacts/g060-g061-roaming-regret/regret-reasons-375-zoom-price.png",
+    ".review-artifacts/g060-g061-roaming-regret/regret-reasons-375x812.png",
+    ".review-artifacts/g060-g061-roaming-regret/regret-reasons-768x1024.png"
+  ],
+  "captured_at": "2026-12-21T08:45:22+00:00",
+  "checked_items": [
+    "overseas-roaming 冒頭の要点3カード（毎月10GB／最大128kbps／増量8GBは料金の計算に含めない）：375で縦並び、768以上で3列",
+    "overseas-roaming ①の表・計算例（国内1GB+海外5GB→3GB 1,078円、国内2.5GB+海外5GB→4.5GB 2,178円）",
+    "overseas-roaming FAQ7件を展開して本文表示を確認（構造化データと文言一致をスクリプトで確認）",
+    "regret-reasons 向いている人・向いていない人、ahamo使用量別比較表、FAQ展開表示",
+    "全ページ撮影はローカルHTTPサーバー＋Playwright Chromium、拡大画像はdeviceScaleFactor 2"
+  ],
+  "notes": [
+    "日本語フォントはNoto Sans CJK（代替フォントなし）",
+    "GA4（googletagmanager.com）は作業環境のネットワーク制限で読み込まれていない。表示への影響なし",
+    "regret-reasons のahamo比較表は4列のため375pxでは横スクロール（既存のsummary-table-wrapと「横にスクロールできます」表記を流用）",
+    "拡大画像はヘッダー追従表示が要素に重ならないよう撮影時のみ .site-header を static に変更"
+  ]
+}

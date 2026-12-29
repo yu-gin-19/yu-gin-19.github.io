@@ -2,7 +2,7 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g087-english-lp",
   "base_main_sha": "2a481a13cd914ebcb0ec31d37e35b562d8cf6cc7",
-  "source_sha": "5be2db1bd3f6b7bcbd5207d9e4cb5f718a62ea78",
+  "source_sha": "640f45094ea9a802ea778a81628c8e170ffb50cd",
   "target_pages": [
     "/en/",
     "/"
@@ -12,7 +12,7 @@
     "768x1024",
     "1200x900"
   ],
-  "captured_at_jst": "2026-12-29T16:25:25+09:00",
+  "captured_at_jst": "2026-12-29T16:59:21+09:00",
   "images": [
     {
       "path": ".review-artifacts/g087-english-lp/en_checklist_375x812.png",
@@ -165,5 +165,8 @@
     "紹介条件の具体的な達成期限を省略（en_referral、en_faq-open）",
     "MNP受付時間表を時間帯ごとに分割しJSTを明記（en_steps）",
     "契約事務手数料の累計の数え方を補足（en_costs）"
+  ],
+  "changes_since_second_review": [
+    "契約事務手数料の累計回線数に例外があることを追記（en_costs、en_full）"
   ]
 }

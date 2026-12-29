@@ -62,6 +62,17 @@ const tests = {
   '英語版に申込リンク・申込イベント・UTMがない'() {
     assert.doesNotMatch(en, /referral_cta_click|r10\.to|referral-application-employee|utm_/);
   },
+  '紹介条件の具体的な達成期限を書かず、公式条件の確認を案内する'() {
+    const referral = en.match(/<section[^>]*id="referral"[\s\S]*?<\/section>/)[0];
+    const faq = en.match(/<section[^>]*id="faq"[\s\S]*?<\/section>/)[0];
+    assert.doesNotMatch(en, /second month after|March 31|January 2027/);
+    for (const html of [referral, faq]) {
+      assert.doesNotMatch(html, /23:59/);
+      assert.match(html, /within the set period/i);
+      assert.match(html, /latest official conditions/);
+    }
+    assert.match(referral, /within 7 days/);
+  },
   'ページ内リンクの行き先がある'() {
     for (const tag of links(en)) {
       const href = attr(tag, 'href');

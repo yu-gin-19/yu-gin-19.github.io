@@ -20,7 +20,7 @@
 .en-next { margin-top: 24px; text-align: center; }
 .en-tap { display: inline-flex; align-items: center; min-height: 44px; border-bottom: 0; }
 
-.en-narrow p a, .en-narrow li a:not(.btn-primary), .en-compare-source a { color: var(--color-primary-dark); text-decoration: underline; overflow-wrap: anywhere; }
+.en-narrow p a, .en-narrow li a:not(.btn-primary), .en-compare-source a, .en-extra a { color: var(--color-primary-dark); text-decoration: underline; overflow-wrap: anywhere; }
 .en-narrow .btn-secondary, .en-hero .btn-secondary { color: var(--color-primary-dark); text-decoration: underline; text-underline-offset: 5px; }
 .en-narrow .referral-offer .btn-primary { color: #fff; text-decoration: none; }
 
@@ -105,7 +105,8 @@
 .en-times { background: #fff; font-size: 14px; }
 .en-times th, .en-times td { padding: 12px 8px; line-height: 1.45; }
 .en-times tbody th { text-align: left; }
-.en-times td { white-space: nowrap; }
+.en-times td:nth-last-child(2) { white-space: nowrap; }
+.en-times tbody + tbody { border-top: 2px solid #bbb; }
 
 /* ----- 紹介 ----- */
 .en-points { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--color-primary); border-radius: 12px; text-align: center; }
@@ -119,7 +120,7 @@
 .en-timeline li { position: relative; padding: 0 0 18px 22px; font-size: 14px; }
 .en-timeline li:last-child { padding-bottom: 0; }
 .en-timeline li::before { content: ""; position: absolute; left: -9px; top: 5px; width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 3px solid var(--color-primary); }
-.en-timeline .is-deadline::before { background: var(--color-primary); }
+.en-timeline .is-now::before { background: var(--color-primary); }
 .en-timeline__when { display: block; font-weight: 800; font-size: 15px; }
 
 /* ----- FAQ（details／summary） ----- */

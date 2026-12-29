@@ -27,7 +27,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 // ------------------------------------------------------------------
 
 // 公開コンテンツに限定して走査するエントリ（リポジトリルートからの相対パス）
-const SCAN_ENTRIES = ['index.html', 'articles', 'sns', 'components', 'sitemap.xml'];
+const SCAN_ENTRIES = ['index.html', 'en', 'articles', 'sns', 'components', 'sitemap.xml'];
 
 // 読み込み対象の拡張子（HTML / Markdown / JavaScript / JSON / XML）
 const TARGET_EXTENSIONS = new Set(['.html', '.md', '.js', '.json', '.xml']);

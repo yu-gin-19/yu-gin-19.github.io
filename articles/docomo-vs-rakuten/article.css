@@ -1,0 +1,30 @@
+.article-wrap .container {max-width:820px;padding:22px 18px 64px}
+.breadcrumb,.stamp,article .note,article .refs{font-size:13px;color:#545763}
+article{line-height:1.85;color:#202431;overflow-wrap:anywhere}
+article p,article ul{margin:1em 0}
+article ul{padding-left:1.3em;list-style:disc}
+article li+li{margin-top:10px}
+article h1{font-size:clamp(20px,4.8vw,35px);line-height:1.45;letter-spacing:-.025em;text-wrap:balance}
+article h2{font-size:clamp(21px,4vw,27px);line-height:1.5;border-top:2px solid #262936;padding-top:14px}
+article h3{margin-top:26px;font-size:18px;line-height:1.5}
+article section{margin:46px 0;scroll-margin-top:92px}
+article a:not([class]),.breadcrumb a{color:#9e0036;text-decoration:underline;text-underline-offset:3px}
+.finder{margin-top:20px;padding:16px 20px;background:#172539;color:white;border-radius:14px}
+.finder p{margin:0;font-size:15px;font-weight:700}
+.finder p:last-child{font-size:13px;font-weight:400;color:#e1e6ee;line-height:1.6;margin-top:10px}
+article .finder a:not([class]){display:flex;align-items:center;justify-content:space-between;gap:4px;text-decoration:none;border-bottom:1px solid #4e5d72;color:white;font-size:15px;padding:7px 0}
+.finder strong{color:#ffda88;font-size:clamp(21px,5vw,30px);font-variant-numeric:tabular-nums}
+.jump{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14px}
+.jump a{padding:9px 0}
+article table{width:100%;border-collapse:collapse;font-size:clamp(12px,3.55vw,16px);font-variant-numeric:tabular-nums;margin:20px 0}
+article th,article td{padding:10px 3px;text-align:right;white-space:nowrap;border-bottom:1px solid #dce0e5}
+article th:first-child{text-align:left}
+article thead{background:#edf1f6}
+article tbody td:last-child{color:#a40035;background:#fff4f6}
+.math,.apply{background:#f2f5f9;padding:16px;border-radius:8px}
+.math{font-size:clamp(13px,3.6vw,17px);font-variant-numeric:tabular-nums}
+.apply h3{margin-top:0}
+.apply .btn-primary{display:flex;justify-content:center}
+.faq-list{margin-top:20px}
+@media(max-width:360px){.article-wrap .container{padding-inline:12px}.finder{padding:12px}article table{font-size:12px}}
+@media(max-width:360px){article .finder a:not([class]){font-size:14px}.finder strong{font-size:19px}article section{scroll-margin-top:110px}}

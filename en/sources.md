@@ -23,6 +23,16 @@
 | S1 | Sakura Mobile Voice + Data | https://www.sakuramobile.jp/monthly/voice/ |
 | M1 | Mobal Japan SIM／利用規約 | https://www.mobal.com/japan-sim-card/ 、https://www.mobal.com/terms/ |
 
+## リンク先の言語（2026年12月29日確認）
+
+「Japanese only」は、英語へ切り替えられないページへのリンクにだけ付ける。
+
+| リンク先 | 英語への切り替え | 表記 |
+|---|---|---|
+| O2（MNP）、通信・エリア https://network.mobile.rakuten.co.jp/area/ 、O4、O6、O11 | ページ共通の言語メニューに「English」がある（日本語で開き、翻訳表示に切り替える方式）。配信されているHTML・スクリプトで確認し、切り替え後の表示は未確認 | 付けない |
+| 自サイトの `articles/campaign-guide/`、`articles/how-to-switch/` | 英語版・切り替えなし | Japanese only |
+| 従業員紹介ログイン https://r10.to/h5zkrv | 未確認 | 言語を書かない |
+
 ## 料金比較の条件
 
 税込の通常月額、データ＋国内音声回線、同じデータ使用量（3GB／30GB）。3GBのプランがない会社は、3GBを含む最小のプランを使う。

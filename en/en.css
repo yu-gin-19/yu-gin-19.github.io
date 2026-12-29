@@ -109,11 +109,17 @@
 .en-times tbody + tbody { border-top: 2px solid #bbb; }
 
 /* ----- 紹介 ----- */
-.en-points { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--color-primary); border-radius: 12px; text-align: center; }
-.en-points > div { padding: 14px 8px; }
-.en-points > div + div { border-left: 1px solid var(--color-primary-light); }
+/* 端末のフォントや文字拡大で数字の幅が変わっても枠を押し広げないよう、狭い画面は縦積み、広い画面は2列にする */
+.en-points { display: grid; grid-template-columns: minmax(0, 1fr); border: 2px solid var(--color-primary); border-radius: 12px; text-align: center; }
+.en-points > div { padding: 14px 12px; }
+.en-points > div + div { border-top: 1px solid var(--color-primary-light); }
 .en-points dt { font-size: 13px; color: #444; line-height: 1.4; }
-.en-points dd { font-size: clamp(18px, 5.4vw, 22px); font-weight: 900; color: var(--color-primary-dark); white-space: nowrap; }
+.en-points dd { font-size: 22px; font-weight: 900; color: var(--color-primary-dark); }
+
+@media (min-width: 601px) {
+  .en-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .en-points > div + div { border-top: 0; border-left: 1px solid var(--color-primary-light); }
+}
 
 .en-timeline figcaption { font-size: 14px; color: #555; margin-bottom: 12px; }
 .en-timeline ol { list-style: none; border-left: 3px solid var(--color-primary-light); margin-left: 7px; }
@@ -155,4 +161,13 @@ summary.faq-question:focus-visible { outline-offset: -3px; }
   .en-routes { grid-template-columns: 1fr; }
   .en-compare { font-size: 13px; }
   .en-compare th, .en-compare td { padding: 10px 6px; }
+  .en-times th, .en-times td { padding: 10px 6px; }
+}
+
+/* 320px級の画面：文字拡大でも列の最小幅がページを押し広げないようにする */
+@media (max-width: 359px) {
+  .en-match__row { grid-template-columns: minmax(0, 1fr); }
+  .en-match__row li + li::before { left: 0; width: 100%; top: -14px; }
+  .en-times td:nth-last-child(2) { white-space: normal; }
+  .en-compare th, .en-compare td { padding: 10px 4px; }
 }

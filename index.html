@@ -114,8 +114,14 @@
 
   <!-- ヘッダー -->
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container header-inner header-inner--lang">
       <a href="/" class="site-logo">楽天社員の損しない選び方</a>
+      <div class="lang-switch" role="group" aria-label="言語 / Language">
+        <span class="lang-switch__item" aria-current="true">日本語</span>
+        <a class="lang-switch__item" href="/en/" lang="en" hreflang="en"
+           data-cta-id="home-header-en" data-cta-kind="internal" data-cta-page-type="home" data-cta-position="header" data-cta-destination="en"
+           onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'en', cta_id:'home-header-en', cta_kind:'internal'})">English</a>
+      </div>
       <nav class="site-nav" aria-label="グローバルナビゲーション">
         <a href="articles/fit-check/">向き・不向き</a>
         <a href="articles/campaign-guide/" onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'nav', 'reader_stage': 'explore', 'destination': 'campaign-guide'})">紹介特典</a>

@@ -2,7 +2,7 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g087-english-lp",
   "base_main_sha": "2a481a13cd914ebcb0ec31d37e35b562d8cf6cc7",
-  "source_sha": "b51e1e1db2216133921d988afdd03c166d1a790c",
+  "source_sha": "5be2db1bd3f6b7bcbd5207d9e4cb5f718a62ea78",
   "target_pages": [
     "/en/",
     "/"
@@ -12,7 +12,7 @@
     "768x1024",
     "1200x900"
   ],
-  "captured_at_jst": "2026-12-29T15:40:41+09:00",
+  "captured_at_jst": "2026-12-29T16:25:25+09:00",
   "images": [
     {
       "path": ".review-artifacts/g087-english-lp/en_checklist_375x812.png",
@@ -151,7 +151,7 @@
     "320〜1200pxの6幅で横はみ出し・ヘッダーの重なりなし",
     "日英往復、戻る、直接表示、JavaScript無効、キーボード操作、FAQ開閉",
     "計測4リンクは1クリックでjourney_click 1件。申込イベントなし（ローカル確認）",
-    "日本語トップの本文は、ヘッダー高さをそろえた比較で変更前と画素が一致（375・768・1200px）"
+    "日本語トップの本文は初回レビュー時に変更前と画素が一致。今回の修正で index.html と style.css は変更していない"
   ],
   "notes": [
     "本番GA4での受信は未確認",
@@ -159,5 +159,11 @@
     "日本語はNoto Sans CJK、英字は環境の代替フォントで表示しており、実機の書体とは異なる",
     "セクション単体の画像は固定ヘッダーを外して撮影",
     "ファイル容量を抑えるため256色に減色"
+  ],
+  "pull_request": 51,
+  "changes_since_first_review": [
+    "紹介条件の具体的な達成期限を省略（en_referral、en_faq-open）",
+    "MNP受付時間表を時間帯ごとに分割しJSTを明記（en_steps）",
+    "契約事務手数料の累計の数え方を補足（en_costs）"
   ]
 }

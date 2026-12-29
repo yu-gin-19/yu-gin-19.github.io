@@ -783,6 +783,28 @@
   text-decoration: underline;
 }
 
+/* ケース5の比較式（長い式を折り返して読めるようにする） */
+.net-cost-box .formula-line {
+  background: #fff;
+  border-left: 3px solid #5a3a8a;
+  border-radius: 4px;
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+}
+
+/* 従業員紹介特典の必要条件（番号付き） */
+.honest-box .referral-steps {
+  margin: 0 0 10px;
+  padding-left: 1.6em;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #444;
+}
+
+.honest-box .referral-steps li {
+  margin-bottom: 4px;
+}
+
 /* スマホ対応 */
 @media (max-width: 600px) {
   .article-cta { padding: 24px 18px; }

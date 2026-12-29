@@ -213,21 +213,6 @@
   padding: 16px 18px;
 }
 
-.key-points__num {
-  flex-shrink: 0;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--color-primary);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 900;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 2px;
-}
-
 .key-points__text {
   font-size: 14px;
   line-height: 1.8;
@@ -525,12 +510,6 @@
   padding: 14px 16px;
 }
 
-.watch-feature__icon {
-  flex-shrink: 0;
-  font-size: 20px;
-  line-height: 1.4;
-}
-
 .watch-feature__text {
   font-size: 14px;
   line-height: 1.7;
@@ -563,12 +542,6 @@
 .trio-card--primary {
   border: 2px solid var(--color-primary-light);
   background: var(--color-primary-bg);
-}
-
-.trio-card__icon {
-  font-size: 26px;
-  margin-bottom: 10px;
-  line-height: 1;
 }
 
 .trio-card__title {
@@ -675,21 +648,6 @@
   align-items: flex-start;
   gap: 10px;
   margin-bottom: 10px;
-}
-
-.case-card__num {
-  flex-shrink: 0;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--color-primary);
-  color: #fff;
-  font-size: 12px;
-  font-weight: 900;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 2px;
 }
 
 .case-card__status-text {

@@ -183,12 +183,14 @@
   font-weight: 700;
   color: #333;
   margin: 20px 0;
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
+  /* ラベルの後は<br>で改行し、本文中の<strong>やリンクは文中に置いたまま折り返す
+     （flexにすると<strong>が独立した狭い列になるため通常のブロックにする） */
+  display: block;
 }
 
 .point-label {
+  display: inline-block;
+  margin-bottom: 6px;
   background: var(--color-primary);
   color: #fff;
   font-size: 11px;
@@ -363,20 +365,6 @@
 
 .check-card:hover {
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-}
-
-.check-card__number {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  background: var(--color-primary);
-  color: #fff;
-  font-size: 16px;
-  font-weight: 900;
-  border-radius: 50%;
-  flex-shrink: 0;
 }
 
 .check-card__body {
@@ -605,9 +593,17 @@
   margin: 20px 0;
 }
 
+/* 文字の「⚠」の代わりに単色の注意アイコン（--icon-alert）を表示（PR #30 と同じ方式） */
 .note-box::before {
-  content: "⚠ ";
-  font-weight: 900;
+  content: "";
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.35em;
+  vertical-align: -0.18em;
+  background-color: currentColor;
+  -webkit-mask: var(--icon-alert) center / contain no-repeat;
+  mask: var(--icon-alert) center / contain no-repeat;
 }
 
 /* スマホ対応 */
@@ -626,21 +622,9 @@
     padding: 16px;
   }
 
-  .point-box {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-
   .check-card {
     flex-direction: row;
     padding: 14px 16px;
-  }
-
-  .check-card__number {
-    width: 30px;
-    height: 30px;
-    font-size: 14px;
   }
 
   .step-flow__item:not(:last-child)::after {

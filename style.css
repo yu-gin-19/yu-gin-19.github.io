@@ -4,6 +4,10 @@
   --color-primary-dark: #cc006f;
   --color-primary-bg: #fff;
   --color-primary-light: #ffe0f3;
+
+  /* 単色アイコン（mask-imageで使い、色はbackground-colorで指定する） */
+  --icon-alert: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z'/%3E%3Cpath d='M12 9v4M12 17h.01'/%3E%3C/svg%3E");
+  --icon-info: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4M12 8h.01'/%3E%3C/svg%3E");
 }
 
 /* ===== アクセシビリティ ===== */
@@ -146,8 +150,9 @@ body {
   margin-bottom: 24px;
 }
 
+/* 「あなたに合う？」は前段と同じ文字色にし、強調は文字の大きさで行う */
 .hero-price {
-  color: var(--color-primary);
+  font-size: 1.15em;
 }
 
 .hero-diff {
@@ -199,7 +204,9 @@ body {
   background: #fff;
   border: 2px solid var(--color-primary);
   border-radius: 12px;
-  padding: 14px 28px;
+  /* 左右の余白は狭い画面で縮め、特典の各組（例：乗り換え以外13,000pt）を1行に収める */
+  padding: 14px clamp(16px, 5vw, 28px);
+  max-width: 100%;
   margin-bottom: 24px;
   font-size: 16px;
   line-height: 1.6;
@@ -208,7 +215,7 @@ body {
 
 .hero-point-badge strong {
   color: var(--color-primary);
-  font-size: 24px;
+  font-size: clamp(22px, 6.6vw, 24px);
   font-weight: 900;
 }
 
@@ -245,6 +252,11 @@ body {
   border-radius: 50px;
   text-decoration: none;
   transition: background 0.2s, transform 0.1s;
+  /* 文言は<wbr>を入れた文節の区切りでだけ折り返す（「申し込／む」を防ぐ）。
+     収まらない文節があるときだけ任意の位置で折り返し、はみ出さない */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .btn-primary:hover {
@@ -408,11 +420,6 @@ th.highlight, td.highlight {
   text-align: center;
 }
 
-.card-icon {
-  font-size: 32px;
-  margin-bottom: 12px;
-}
-
 .card h3 {
   font-size: 14px;
   font-weight: 700;
@@ -436,47 +443,41 @@ th.highlight, td.highlight {
 }
 
 .checklist li {
-  padding: 12px 0 12px 64px;
+  padding: 12px 0 12px 32px;
   border-bottom: 1px solid #eee;
   position: relative;
   font-size: 15px;
 }
 
+/* チェックの印は✓1つだけ（行頭の絵文字は外した） */
 .checklist li::before {
   content: "✓";
   position: absolute;
-  left: 36px;
+  left: 4px;
   color: var(--color-primary);
   font-weight: 900;
   font-size: 18px;
 }
 
-.checklist-icon {
-  position: absolute;
-  left: 0;
-  font-size: 22px;
-  line-height: 1;
-  top: 50%;
-  transform: translateY(-50%);
-}
-
-/* 申し込みステップ */
+/* 申し込みステップ（ol.steps > li.step。矢印は装飾として疑似要素で表示） */
 .steps {
   display: flex;
   align-items: stretch;
   justify-content: center;
-  gap: 12px;
+  gap: 48px;
   flex-wrap: wrap;
+  list-style: none;
 }
 
 .step {
+  position: relative;
   background: #fff;
   border: 1px solid #eee;
   border-radius: 12px;
   padding: 24px 20px;
   text-align: center;
   flex: 1;
-  min-width: 160px;
+  min-width: 150px;
   max-width: 220px;
   align-self: stretch;
   display: flex;
@@ -484,10 +485,18 @@ th.highlight, td.highlight {
   align-items: center;
 }
 
-.step-icon {
-  font-size: 36px;
-  margin-bottom: 10px;
+.step:not(:last-child)::after {
+  content: "→";
+  content: "→" / "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 48px;
+  transform: translateY(-50%);
+  text-align: center;
+  font-size: 24px;
   line-height: 1;
+  color: #ccc;
 }
 
 .step-num {
@@ -513,12 +522,6 @@ th.highlight, td.highlight {
 .step p {
   font-size: 13px;
   color: #666;
-}
-
-.step-arrow {
-  font-size: 24px;
-  color: #ccc;
-  flex-shrink: 0;
 }
 
 .steps-note {
@@ -707,11 +710,6 @@ th.highlight, td.highlight {
   font-weight: 700;
 }
 
-.article-card__icon {
-  font-size: 24px;
-  flex-shrink: 0;
-}
-
 .article-card__text {
   flex: 1;
   font-size: 15px;
@@ -725,6 +723,56 @@ th.highlight, td.highlight {
 
 .article-card:hover .article-card__arrow {
   color: var(--color-primary);
+}
+
+/* トップ・記事一覧：目的別グループの記事を、1枚の枠の中で区切り線のあるリンク行として並べる
+   （記事本文内の関連記事カード .article-list は従来のカードのまま） */
+.article-list--rows {
+  gap: 0;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+}
+
+.article-list--rows .article-card {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 16px 20px;
+  gap: 14px;
+}
+
+.article-list--rows .article-card + .article-card {
+  border-top: 1px solid #eee;
+}
+
+.article-list--rows .article-card:first-child { border-radius: 12px 12px 0 0; }
+.article-list--rows .article-card:last-child { border-radius: 0 0 12px 12px; }
+.article-list--rows .article-card:only-child { border-radius: 12px; }
+
+.article-list--rows .article-card:hover {
+  background: #fff5fa;
+  box-shadow: none;
+}
+
+.article-list--rows .article-card__text {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* 各グループの先頭（代表記事）はタイトルを少し大きく太くする */
+.article-list--rows .article-card--lead .article-card__text {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* トップのグループ見出しと「記事一覧をすべて見る」 */
+#articles .article-category {
+  margin-bottom: 28px;
+}
+
+.article-list--more {
+  margin-top: 32px;
 }
 
 .articles-note {
@@ -798,8 +846,16 @@ th.highlight, td.highlight {
   line-height: 1.5;
 }
 
+/* 開閉アイコンは丸で囲み、質問文と区別できる操作の印にする（記事側で色・大きさを上書きしても丸は残る） */
 .faq-question__icon {
   flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
   font-size: 20px;
   color: var(--color-primary);
   line-height: 1;
@@ -818,6 +874,15 @@ th.highlight, td.highlight {
 
 .faq-item.is-open .faq-answer {
   grid-template-rows: 1fr;
+}
+
+/* 開いている質問は行の下に区切り線を引き、質問と回答の境目を示す */
+.faq-item.is-open .faq-question {
+  box-shadow: inset 0 -1px 0 #eee;
+}
+
+.faq-item.is-open .faq-answer__body {
+  padding-top: 14px;
 }
 
 .faq-answer__inner {
@@ -989,28 +1054,18 @@ th.highlight, td.highlight {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  min-height: 170px;
   padding: 22px 18px;
+  /* 判断カードは影を付けず細い線だけにし、申込枠より控えめにする（カード全体がリンク） */
   border: 1px solid #e6e6e6;
-  border-radius: 14px;
+  border-radius: 12px;
   color: #1a1a1a;
   text-decoration: none;
   background: #fff;
-  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
-  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+  transition: border-color 0.15s;
 }
 
 .decision-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-primary-light);
-  box-shadow: 0 8px 24px rgba(204, 0, 111, 0.1);
-}
-
-.decision-card__number {
-  color: var(--color-primary-dark);
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  border-color: var(--color-primary);
 }
 
 .decision-card__title {
@@ -1030,6 +1085,8 @@ th.highlight, td.highlight {
   font-size: 13px;
   font-weight: 700;
   margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #f0f0f0;
 }
 
 .rate-note {
@@ -1040,15 +1097,47 @@ th.highlight, td.highlight {
   text-align: center;
 }
 
+/* ヒーロー：画像と本文の横並びは、本文の列が特典枠（約300px）より狭くならない幅から。
+   それ未満（〜760px）は縦積みにする */
+@media (max-width: 760px) {
+  .hero-container { flex-direction: column; gap: 24px; }
+  .hero-image img { width: 220px; height: 220px; }
+}
+
 /* スマホ対応 */
 @media (max-width: 600px) {
   .hero { padding: 48px 0 40px; }
-  .hero-container { flex-direction: column; gap: 24px; }
-  .hero-image img { width: 220px; height: 220px; }
   .section { padding: 48px 0; }
-  .btn-primary { font-size: 15px; padding: 16px 28px; }
-  .step-arrow { display: none; }
-  .step { max-width: 100%; min-width: unset; width: 100%; }
+  .btn-primary { font-size: 15px; padding: 16px 20px; }
+  /* 手順は縦1列。番号の右に見出しと説明を置き、横向きの矢印は出さない */
+  /* 手順は1枚の枠の中で区切り線を引いて並べ、カードを積み重ねない */
+  .steps {
+    flex-direction: column;
+    gap: 0;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+  }
+  .step {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    flex: none;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    column-gap: 14px;
+    align-items: start;
+    padding: 16px 18px;
+    text-align: left;
+  }
+  .step:not(:last-child)::after { content: none; }
+  .step + .step { border-top: 1px solid #eee; }
+  .step-num { grid-column: 1; grid-row: 1 / span 2; margin: 0; }
+  .step h3 { grid-column: 2; grid-row: 1; margin: 6px 0 4px; }
+  .step p { grid-column: 2; grid-row: 2; }
   .header-inner { flex-direction: column; align-items: stretch; padding-top: 10px; padding-bottom: 0; }
   .site-logo { width: 100%; font-size: 13px; padding-bottom: 10px; }
   .site-nav {
@@ -1112,7 +1201,8 @@ th.highlight, td.highlight {
 /* ===== 共通申込み枠（社員紹介キャンペーン） ===== */
 .referral-offer {
   background: #fff;
-  border: 1px solid var(--color-primary-light);
+  /* 申込枠はサイト内でいちばん強い枠。判断カード・FAQより太い線で区別する */
+  border: 2px solid var(--color-primary-light);
   border-radius: 16px;
   padding: 28px 24px;
   margin: 32px auto;
@@ -1148,18 +1238,27 @@ th.highlight, td.highlight {
   margin: 10px 0 20px;
 }
 
+/* 特典の説明と「注意書き・申込ボタン・条件確認リンク」の間を線で区切り、後半を1つの操作のまとまりにする */
+.referral-offer__points + .referral-offer__note {
+  margin: 16px 0 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-primary-light);
+}
+
 .referral-offer__btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 44px;
   width: 100%;
-  max-width: 320px;
+  max-width: 340px;
+  padding-left: 24px;
+  padding-right: 24px;
 }
 
 .referral-offer__link {
   display: inline-block;
-  margin-top: 14px;
+  margin-top: 12px;
   font-size: 14px;
   font-weight: 600;
   color: var(--color-primary);
@@ -1184,7 +1283,9 @@ th.highlight, td.highlight {
   color: var(--color-primary-dark);
 }
 
+/* 判断が分かれる・費用が上がる等の結果は、申込枠より弱い灰色の細い枠のまま */
 .referral-offer--maybe {
+  border-width: 1px;
   border-color: #e0e0e0;
 }
 
@@ -1204,5 +1305,29 @@ th.highlight, td.highlight {
 /* スマホ対応 */
 @media (max-width: 600px) {
   .referral-offer { padding: 24px 20px; margin: 24px auto; }
-  .referral-offer__btn { max-width: 100%; }
+  .referral-offer__btn { max-width: 100%; padding-left: 16px; padding-right: 16px; }
+}
+
+/* ===== 数字と特典額の折り返し ===== */
+/* 数値と単位（3,278円・14,000ポイントなど）だけを1語として扱う。広い親要素には付けない */
+.num { white-space: nowrap; }
+
+/* 特典額：「対象区分＋数字＋単位」を1組にし、区切りの「／」の位置でだけ折り返す。
+   1組は行をまたいで分かれず、1行に収まらない狭い画面でだけ組の中で折り返す（数値と単位は .num で一体） */
+.offer-pair__item { display: inline-block; max-width: 100%; }
+
+/* 「／」が行頭・行末に残らないよう、区分を1行ずつ表示する（「／」は読み上げ・コピー用に残す）。
+   --stack は列幅が狭く常に2行になる箇所（トップのヒーロー）で全幅に適用する */
+.offer-pair--stack .offer-pair__sep {
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .offer-pair__sep {
+    display: block;
+    height: 0;
+    overflow: hidden;
+  }
 }

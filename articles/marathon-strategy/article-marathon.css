@@ -34,6 +34,7 @@
 }
 
 .mechanism-bar__track {
+  position: relative;
   flex: 1;
   background: #e8e8e8;
   border-radius: 50px;
@@ -58,6 +59,20 @@
 
 .mechanism-bar__fill--max {
   background: var(--color-primary);
+  color: #fff;
+}
+
+/* 倍率ラベルはバーの長さに関係なく1行で表示する（短いバーの中で「1倍」「0倍」が割れないように） */
+.mechanism-bar__fill span {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  color: var(--color-primary-dark);
+}
+
+.mechanism-bar__fill--max span {
   color: #fff;
 }
 
@@ -92,21 +107,15 @@
   gap: 8px;
 }
 
-.combo-item__num {
-  font-size: 11px;
-  font-weight: 900;
-  color: var(--color-primary);
-  letter-spacing: 0.05em;
-}
-
-.combo-item__icon {
-  font-size: 28px;
-}
-
 .combo-item__name {
   font-size: 14px;
   font-weight: 700;
   color: #1a1a1a;
+}
+
+/* 絵文字を外した分の幅で、項目名（SPU・買いまわり・5と0の付く日）を1行に保つ */
+.combo-item__name {
+  white-space: nowrap;
 }
 
 .combo-item__desc {
@@ -270,15 +279,6 @@
   align-items: center;
   gap: 16px;
   margin-bottom: 12px;
-}
-
-.tip-item__num {
-  font-size: 22px;
-  font-weight: 900;
-  color: var(--color-primary-light);
-  line-height: 1;
-  flex-shrink: 0;
-  min-width: 32px;
 }
 
 .tip-item__title {

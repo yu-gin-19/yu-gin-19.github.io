@@ -780,3 +780,265 @@
     padding: 14px 16px;
   }
 }
+
+/* ========================================
+   G014：冒頭の結論（ケース分け）と乗り換えフロー
+   ======================================== */
+.case-split {
+  margin: 0 0 20px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.case-split__title {
+  margin: 0;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.case-split__group {
+  padding: 12px 16px 4px;
+  border-left: 4px solid var(--color-primary);
+}
+
+.case-split__group--caution {
+  border-left-color: #8a8a8a;
+  background: #fafafa;
+  border-top: 1px solid #e6e6e6;
+}
+
+.case-split__label {
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.case-split__group--caution .case-split__label {
+  color: #4a4a4a;
+}
+
+.case-split__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.case-split__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px dashed #e0e0e0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.case-split__row:first-child {
+  border-top: none;
+}
+
+.case-split__result {
+  flex-shrink: 0;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.case-split__row a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #b8b8b8;
+  text-underline-offset: 3px;
+}
+
+.case-split__note {
+  margin: 0;
+  padding: 10px 16px 12px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #666;
+  border-top: 1px solid #e6e6e6;
+}
+
+.switch-flow {
+  list-style: none;
+  margin: 16px 0;
+  padding: 0;
+  counter-reset: flow-step;
+}
+
+.switch-flow > li {
+  position: relative;
+  padding: 0 0 16px 44px;
+  counter-increment: flow-step;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.switch-flow > li::before {
+  content: counter(flow-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.switch-flow > li::after {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 30px;
+  bottom: 2px;
+  width: 2px;
+  background: var(--color-primary-light);
+}
+
+.switch-flow > li:last-child {
+  padding-bottom: 0;
+}
+
+.switch-flow > li:last-child::after {
+  display: none;
+}
+
+.switch-flow__head {
+  display: block;
+  padding-top: 2px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.switch-flow--compact {
+  margin: 0;
+}
+
+.switch-flow--compact > li {
+  padding-bottom: 10px;
+  font-size: 13.5px;
+}
+
+.switch-flow__body {
+  margin: 6px 0 0;
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+}
+
+.switch-flow__body p {
+  margin: 0 0 6px;
+}
+
+.switch-flow__body ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.switch-flow__body li {
+  margin: 0 0 4px;
+}
+
+.switch-flow__body a {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
+.flow-box {
+  margin: 0 0 20px;
+  padding: 14px 16px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.flow-box__title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.flow-box__more {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.flow-box__more a {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .case-split__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .case-split__result {
+    text-align: left;
+    white-space: normal;
+  }
+}
+
+.switch-flow--compact > li::after {
+  top: 28px;
+  bottom: 0;
+}
+
+.case-split__case {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.case-split__premise {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #666;
+}
+
+@media (max-width: 560px) {
+  .switch-flow--detail > li {
+    padding-left: 0;
+  }
+
+  .switch-flow--detail > li::after {
+    display: none;
+  }
+
+  .switch-flow--detail .switch-flow__head {
+    display: flex;
+    align-items: center;
+    min-height: 28px;
+    padding: 0 0 0 38px;
+  }
+
+  .switch-flow--detail .switch-flow__body {
+    padding: 10px 12px;
+  }
+
+  .switch-flow--detail .switch-flow__body ul {
+    padding-left: 1.1em;
+  }
+}

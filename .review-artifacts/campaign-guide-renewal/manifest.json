@@ -1,0 +1,65 @@
+{
+  "リポジトリ": "yu-gin-19/yu-gin-19.github.io",
+  "作業ブランチ": "claude/relaxed-heisenberg-ca5xav",
+  "SOURCE_SHA": "107d8ac6b53afbc13d282d242d5e618af24ff0dc",
+  "比較元main": "32d2a57684128e5e366d0e6ebbe8814c093fdaeb",
+  "対象ページ": [
+    "/articles/campaign-guide/",
+    "/（自己紹介のみ）"
+  ],
+  "画面サイズ": [
+    "375x812",
+    "768x1024",
+    "1200x900",
+    "320（冒頭・ヘッダー）"
+  ],
+  "画像パス": [
+    ".review-artifacts/campaign-guide-renewal/after-1200-apply.png",
+    ".review-artifacts/campaign-guide-renewal/after-1200-conditions.png",
+    ".review-artifacts/campaign-guide-renewal/after-1200-excluded.png",
+    ".review-artifacts/campaign-guide-renewal/after-1200-faq-open.png",
+    ".review-artifacts/campaign-guide-renewal/after-1200-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/after-1200-full.png",
+    ".review-artifacts/campaign-guide-renewal/after-1200-payout.png",
+    ".review-artifacts/campaign-guide-renewal/after-320-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-apply.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-conditions.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-excluded.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-faq-open.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-full.png",
+    ".review-artifacts/campaign-guide-renewal/after-375-payout.png",
+    ".review-artifacts/campaign-guide-renewal/after-768-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/after-768-full.png",
+    ".review-artifacts/campaign-guide-renewal/before-1200-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/before-1200-full.png",
+    ".review-artifacts/campaign-guide-renewal/before-375-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/before-375-full.png",
+    ".review-artifacts/campaign-guide-renewal/before-375-old-table.png",
+    ".review-artifacts/campaign-guide-renewal/before-768-firstview.png",
+    ".review-artifacts/campaign-guide-renewal/before-768-full.png",
+    ".review-artifacts/campaign-guide-renewal/header-320-no-icon.png",
+    ".review-artifacts/campaign-guide-renewal/header-320-with-icon.png",
+    ".review-artifacts/campaign-guide-renewal/header-375-no-icon.png",
+    ".review-artifacts/campaign-guide-renewal/header-375-with-icon.png",
+    ".review-artifacts/campaign-guide-renewal/home-profile-after-1200.png",
+    ".review-artifacts/campaign-guide-renewal/home-profile-after-375.png",
+    ".review-artifacts/campaign-guide-renewal/home-profile-after-768.png",
+    ".review-artifacts/campaign-guide-renewal/home-profile-before-1200.png",
+    ".review-artifacts/campaign-guide-renewal/home-profile-before-375.png",
+    ".review-artifacts/campaign-guide-renewal/home-profile-before-768.png"
+  ],
+  "撮影日時": "2026-12-30T16:52:45+09:00",
+  "確認済み項目": [
+    "320/375/768/1200pxで横はみ出しなし（質問を全て開いた状態）",
+    "CTA4件の属性・遷移先・onclickが変更前と一致、クリック1回につきイベント1件",
+    "旧アンカー全件が到達（閉じた質問は自動で開く）",
+    "FAQ表示とJSON-LDが11件一致",
+    "ヘッダー高さはアイコンあり・なしとも88px（320/375px）"
+  ],
+  "注意点": [
+    "375px幅は2倍解像度、768/1200pxの全体・冒頭は等倍、拡大画像は2倍以下",
+    "日本語はNoto Sans CJK JPで表示。英数字は環境の代替書体（Liberation Sans）で、実機と字幅が異なる場合がある",
+    "GA4・外部通信は遮断して撮影"
+  ]
+}

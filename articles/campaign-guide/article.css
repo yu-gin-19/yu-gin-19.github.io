@@ -1170,12 +1170,15 @@
 .cg-prep li:nth-child(even) { padding-left: 12px; }
 .cg-prep small { display: block; font-size: 13px; font-weight: 400; color: var(--cg-ink2); }
 .cg-op { list-style: none; counter-reset: o; }
-.cg-op > li { counter-increment: o; position: relative; padding: 0 0 20px 34px; }
+/* 左の列は番号用。見出しと説明は右の列に置き、申込ボタンと案内文だけ2列を通して本文幅の中央に揃える */
+.cg-op > li { counter-increment: o; position: relative; display: grid; grid-template-columns: 34px minmax(0, 1fr); padding: 0 0 20px; }
+.cg-op > li > * { grid-column: 2; }
+.cg-op > li > .cg-op__btn, .cg-op > li > .cg-cta-note { grid-column: 1 / -1; justify-self: center; text-align: center; }
 .cg-op > li::before { content: counter(o); position: absolute; left: 0; top: -5px; font-size: 26px; font-weight: 900; line-height: 1.4; color: var(--color-primary-dark); }
 .cg-op h3 { font-size: 16px; font-weight: 800; }
 .cg-op p { font-size: 15px; line-height: 1.7; color: #333; margin-top: 4px; }
 .cg-op .cg-cta-note { font-size: 13px; }
-.cg-op__btn { margin-top: 10px; text-align: center; }
+.cg-op__btn { margin-top: 10px; }
 .cg-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 4px; background: #1a1a1a; color: #fff; font-size: 12px; font-weight: 700; }
 
 /* 最終確認と申込は1つの枠にまとめる */

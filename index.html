@@ -35,6 +35,7 @@
   </script>
   <script src="components/cta-tracking.js"></script>
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="home.css" />
   <!-- WebSite構造化データ -->
   <script type="application/ld+json">
   {
@@ -54,14 +55,14 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-30",
     "mainEntity": [
       {
         "@type": "Question",
         "name": "今の電話番号はそのまま使えますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "はい、MNP（番号ポータビリティ）を利用することで今の電話番号をそのまま引き継げます。多くのキャリア（ドコモ・au・ソフトバンクなど）はMNPワンストップに対応しており、MNP予約番号の取得なしで楽天モバイルの申し込みページだけで手続きが完結します。一部のキャリアではMNP予約番号が必要な場合があります。"
+          "text": "はい、使えます。ドコモ・au・ソフトバンクなど、MNPワンストップの対象会社からWebで乗り換えるなら、予約番号も不要です。対象外の会社から乗り換える場合と、店舗で申し込む場合は、先にMNP予約番号を取得します。"
         }
       },
       {
@@ -69,7 +70,7 @@
         "name": "契約期間の縛りや解約金はありますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "楽天モバイルには契約期間の縛りはありません。いつでも解約・プラン変更が可能です。ただし2025年4月1日以降に回線利用を開始した場合、1年以内の解約には解約事務手数料（最大1,078円税込）が発生します。1年経過後は0円です。"
+          "text": "2025年4月1日以降に申し込み、利用を開始した回線を1年以内に解約すると、初期契約解除などを除き、解約事務手数料がかかります。Rakuten最強プランは最大1,078円（税込）で、割引を適用中の方は割引額を引いた金額です。Rakuten最強U-NEXTは1,100円（税込）です。利用開始から1年を過ぎた解約は0円です。プランを変更した方は、変更前の利用開始日から数えます。"
         }
       },
       {
@@ -77,7 +78,7 @@
         "name": "どのスマホでも使えますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "SIMロックが解除されたスマホであれば基本的に使えます。ただし機種によって対応バンドが異なるため、楽天モバイル公式サイトの動作確認済み端末リストで事前確認をおすすめします。"
+          "text": "SIMロックのないスマホなら、多くの機種で使えます。対応する電波は機種で違うため、楽天モバイル公式サイトの「ご利用製品の対応状況確認」でお使いの機種を調べてください。"
         }
       },
       {
@@ -85,7 +86,7 @@
         "name": "紹介リンクから申し込むのは通常と何が違いますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "手続きの流れや料金は通常の申し込みと同じです。従業員紹介リンク経由では、他社からの乗り換え（MNP）で14,000ポイント、乗り換え以外（新しい電話番号での申し込み、楽天モバイル（ドコモ回線・au回線）からのプラン変更）で13,000ポイントの特典があります。条件や特典内容は変更される場合があるため、申し込み前にリンク先で最新条件をご確認ください。"
+          "text": "申し込む前に、従業員紹介リンクから楽天IDにログインする点が違います。料金は同じです。Rakuten最強プランかRakuten最強U-NEXTで条件を満たすと、乗り換えで14,000pt、新規契約で13,000ptの期間限定ポイントをもらえます。楽天モバイル（ドコモ回線・au回線）から移行する方は、対象になるかを先に楽天モバイルへ確認してください。"
         }
       },
       {
@@ -93,7 +94,7 @@
         "name": "申し込みから開通までどのくらいかかりますか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "eSIMを選択した場合は最短当日に開通できます。物理SIM（nanoSIM）の場合は申し込み完了から最短2日でSIMカードが届きます。"
+          "text": "eSIM対応のスマホからアプリの「スマホでかんたん本人確認」で申し込むと、最短で当日に開通できます。受付時間などにより翌日になる場合もあります。SIMカードは、届いてから開通の手続きをします。"
         }
       },
       {
@@ -101,21 +102,21 @@
         "name": "通話品質やエリアは問題ありませんか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "楽天モバイルの公式発表では、2024年10月末時点の4G「データ高速無制限エリア」の人口カバー率は99.9%です。ただし、auローミングエリアを含む数値であり、個々の場所の通信品質を保証するものではありません。公式エリアマップは目安として、自宅・職場・通勤路、建物内や地下など実際に使う場所ごとに確認してください。"
+          "text": "使う場所によって変わります。公式エリアマップで、自宅・職場・通勤路を確認してください。圏内でも、地下や建物の中では電波が弱くなることがあります。"
         }
       }
     ]
   }
   </script>
 </head>
-<body>
+<body class="hm">
 
   <a href="#main-content" class="skip-link">メインコンテンツへスキップ</a>
 
   <!-- ヘッダー -->
   <header class="site-header">
     <div class="container header-inner header-inner--lang">
-      <a href="/" class="site-logo">楽天社員の損しない選び方</a>
+      <a href="/" class="site-logo"><img class="hm-face" src="images/header-avatar.webp" alt="" width="28" height="28" />楽天社員の損しない選び方</a>
       <div class="lang-switch" role="group" aria-label="言語 / Language">
         <span class="lang-switch__item" aria-current="true">日本語</span>
         <a class="lang-switch__item" href="/en/" lang="en" hreflang="en"
@@ -131,403 +132,322 @@
   </header>
 
   <aside class="disclosure-banner" aria-label="広告・運営者情報">
-    <div class="container"><strong>広告・PR</strong>｜楽天グループ社員が個人で運営する非公式サイトです。紹介リンクの利用により、読者と運営者の双方に特典が発生します。内容は個人の見解であり、楽天グループ各社の公式見解ではありません。</div>
+    <div class="container"><strong>PR</strong>｜楽天グループ社員が個人で運営</div>
   </aside>
 
   <main id="main-content">
 
-  <!-- ヒーロー -->
-  <section class="hero">
-    <div class="container hero-container">
-      <div class="hero-body">
-        <p class="hero-badge">元楽天モバイル事業の担当者が正直に解説</p>
-        <h1 class="hero-title">楽天モバイル、<br><span class="hero-price">あなたに合う？</span></h1>
-        <p class="hero-sub">楽天モバイルへの乗り換えで損したくない方のための初心者向けサイトです。料金・電波・向き不向きを先に確認。納得できた方だけ、紹介特典を使って申し込めます。</p>
-        <div class="hero-point-badge">
-          従業員紹介特典<br><strong class="offer-pair offer-pair--stack"><span class="offer-pair__item">乗り換え<span class="num">14,000pt</span></span><span class="offer-pair__sep">／</span><span class="offer-pair__item">乗り換え以外<span class="num">13,000pt</span></span></strong>
-        </div>
-        <p class="hero-record">元担当者として、向いていないケースも含めて解説します。</p>
-        <div class="hero-actions">
+  <!-- 冒頭：問い → 診断（主）→ 特典の条件（副）→ 申込（確認済みの人用） -->
+  <section class="hm-hero">
+    <div class="container">
+      <div class="hm-hero__top">
+        <h1>楽天モバイル、<br>あなたに合う？</h1>
+        <img src="images/hero-v2.webp" alt="" width="720" height="720" decoding="async" fetchpriority="high" />
+        <div class="hm-hero__go">
+          <p class="hm-hero__sub">料金・電波・使い方から、<wbr>乗り換え前にチェック。</p>
           <a class="btn-primary" href="articles/fit-check/"
              data-cta-id="home-hero-fit-check" data-cta-kind="internal" data-cta-page-type="home" data-cta-position="hero" data-cta-destination="fit-check"
              onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'hero', 'reader_stage': 'explore', 'destination': 'fit-check', cta_id:'home-hero-fit-check', cta_kind:'internal'})">1分で<wbr>向き・不向きを<wbr>確認する</a>
+        </div>
+      </div>
+      <div class="hm-offer">
+        <h2>従業員紹介の特典<span>条件あり</span></h2>
+        <ul class="hm-sims">
+          <li class="hm-sim hm-sim--mnp"><span class="hm-sim__in"><span class="hm-sim__label">今の番号のまま<b>乗り換え</b></span><span class="hm-sim__pt">14,000<small>pt</small></span></span></li>
+          <li class="hm-sim hm-sim--new"><span class="hm-sim__in"><span class="hm-sim__label">新しい番号で<b>新規契約</b></span><span class="hm-sim__pt">13,000<small>pt</small></span></span></li>
+        </ul>
+        <p class="hm-offer__cond">Rakuten最強プラン・Rakuten最強<span class="num">U-NEXT</span>に申し込み、4つの条件を期限までに達成した場合の期間限定ポイントです。データタイプの特典額は紹介ページで要確認。</p>
+        <div class="hm-offer__go">
           <a class="btn-secondary" href="articles/campaign-guide/"
              data-cta-id="home-hero-condition-link" data-cta-kind="internal" data-cta-page-type="home" data-cta-position="hero" data-cta-destination="campaign-guide"
-             onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'hero', 'reader_stage': 'consider', 'destination': 'campaign-guide', cta_id:'home-hero-condition-link', cta_kind:'internal'})">従業員紹介特典の条件を見る →</a>
-          <a id="apply" class="hero-direct" href="https://r10.to/h5zkrv"
+             onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'hero', 'reader_stage': 'consider', 'destination': 'campaign-guide', cta_id:'home-hero-condition-link', cta_kind:'internal'})">特典の条件を見る</a>
+          <p>条件を確認済みの方は<a id="apply" class="hero-direct" href="https://r10.to/h5zkrv"
              data-cta-id="home-hero-referral" data-cta-kind="referral" data-cta-page-type="home" data-cta-position="hero" data-cta-destination="employee_referral"
-             onclick="trackCta('referral_cta_click', {'page_type': 'home', 'cta_position': 'hero', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'home-hero-referral', cta_kind:'referral', destination:'employee_referral'})" target="_blank" rel="noopener noreferrer">すでに決めている方は紹介特典で申し込む</a>
+             onclick="trackCta('referral_cta_click', {'page_type': 'home', 'cta_position': 'hero', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'home-hero-referral', cta_kind:'referral', destination:'employee_referral'})" target="_blank" rel="noopener noreferrer">紹介特典で申し込む<span class="hm-sr">（新しいタブで開きます）</span></a></p>
         </div>
-        <p class="hero-note">※ 特典は条件付きです。内容は変更・終了する場合があるため、申し込み前にリンク先をご確認ください。</p>
-      </div>
-      <div class="hero-image">
-        <img src="images/hero-v2.webp" alt="料金・通信エリア・向き不向きを確認するイメージ" width="720" height="720" loading="eager" decoding="async" fetchpriority="high" />
       </div>
     </div>
   </section>
 
-  <!-- 運営方針 -->
-  <section class="staff-banner">
+  <!-- 3つの確認 -->
+  <section class="hm-sec" aria-labelledby="decision-title">
     <div class="container">
-      <p>公式情報だけでは分かりにくい点を、<strong>実体験</strong>で補足します。メリットだけでなく、向いていないケースも隠さず掲載します。</p>
+      <h2 id="decision-title">まず、この3つだけ確認</h2>
+      <ul class="hm-checks">
+        <li><svg class="hm-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><path class="t" d="M5 43V31h12V20h13V8h13v35z"/><path class="l" d="M5 43V31h12V20h13V8h13v35z"/><circle class="a" cx="13" cy="13" r="9"/><path class="w" d="m9.500 8 3.500 5 3.500-5M13 13v6M9.500 14h7M9.500 17h7"/></svg><div><h3>料金は、今より安くなる？</h3>
+          <p>その月に使ったデータ量で決まる、3段階です。</p>
+          <a class="hm-link" href="articles/savings-calc/">今の料金と比べる</a></div></li>
+        <li><svg class="hm-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><path class="t" d="m4 14 13-5 14 5 13-5v29l-13 5-14-5-13 5z"/><path class="l" d="m4 14 13-5 14 5 13-5v29l-13 5-14-5-13 5zM17 9v29M31 14v29"/><path class="a" d="M24 34c-6-7-9-11-9-15a9 9 0 0 1 18 0c0 4-3 8-9 15z"/><circle class="tw" cx="24" cy="19" r="3.500"/></svg><div><h3>電波は、いつもの場所で入る？</h3>
+          <p>自宅・職場・通勤路を地図で確認します。地下や建物の中は、圏内でも弱いことがあります。</p>
+          <a class="hm-link" href="articles/coverage-area/">エリアの調べ方を見る</a></div></li>
+        <li><svg class="hm-ico" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><rect class="t" x="11" y="3" width="25" height="42" rx="4"/><rect class="l" x="11" y="3" width="25" height="42" rx="4"/><path class="l" d="M20 39h7"/><path class="a" d="M18 13c0 8 4 12 11 13l2-5-5-2-1 1.500c-2-1-3-2.500-3.500-4.500l1.500-1-1.500-4.500z"/></svg><div><h3>使い方は、自分に合う？</h3>
+          <p>Rakuten Linkなら国内通話は原則無料。標準の電話アプリでは通常30秒<span class="num">22円</span>です。</p>
+          <p class="hm-checks__note">※0570・188など一部の番号は無料通話の対象外です。</p>
+          <a class="hm-link" href="articles/fit-check/">向き・不向きを診断する</a></div></li>
+      </ul>
+      <p class="hm-checks__more"><a href="articles/campaign-guide/" onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'card', 'reader_stage': 'consider', 'destination': 'campaign-guide'})">紹介特典の条件を先に見る</a></p>
     </div>
   </section>
 
-  <!-- 自己紹介 -->
-  <section class="section section-profile">
+  <!-- 料金：棒の高さは金額に比例 -->
+  <section class="hm-sec hm-price">
     <div class="container">
-      <div class="profile-block">
-        <img src="sns/images/profile.jpg" alt="楽天社員の損しない選び方のプロフィール画像" class="profile-avatar" width="100" height="100" loading="lazy" />
-        <div class="profile-text">
-          <p class="profile-name">楽天社員の損しない選び方</p>
-          <p class="profile-desc">楽天グループ社員（元楽天モバイル事業・現楽天市場担当）が運営。公式情報と個人の感想を分け、初心者にも分かりやすく解説します。</p>
-          <ul class="profile-stats">
-            <li><span class="profile-stats__num">292,775P</span>5年間の累計獲得ポイント</li>
-            <li><span class="profile-stats__num">23本</span>楽天関連の解説記事</li>
+      <h2>使った分だけ。<wbr><span class="hm-keep">どれだけ使っても<span class="num">3,278円</span></span></h2>
+      <p class="hm-price__lead">Rakuten最強プランの月額（税込）。使った量に合わせて、自動的に決まります。</p>
+      <div class="hm-price__box">
+        <ul class="hm-bars">
+          <li><span class="hm-bars__tag">通常料金</span><span class="hm-bars__gb">3GBまで</span><span class="hm-bars__yen">1,078<small>円</small></span><span class="hm-bars__fam"><span>最強家族割</span><b>968円</b></span></li>
+          <li><span class="hm-bars__gb">20GBまで</span><span class="hm-bars__yen"><span class="hm-sr">通常料金</span>2,178<small>円</small></span><span class="hm-bars__fam"><span>最強家族割</span><b>2,068円</b></span></li>
+          <li><span class="hm-bars__gb">無制限</span><span class="hm-bars__yen"><span class="hm-sr">通常料金</span>3,278<small>円</small></span><span class="hm-bars__fam"><span>最強家族割</span><b>3,168円</b></span></li>
+        </ul>
+      </div>
+      <ul class="hm-price__notes">
+        <li>最強家族割は、家族や親戚でグループを作ると使えます。どの段階も1人<span class="num">110円</span>引きです。</li>
+        <li>通話料・製品代・オプション料は別です。混雑時などは速度が制御される場合があります。</li>
+        <li>動画配信つきのRakuten最強<span class="num">U-NEXT</span>は別プランで、データ量にかかわらず<span class="num">4,378円</span>です。</li>
+      </ul>
+      <p class="hm-price__src">2026年12月30日に<a href="https://network.mobile.rakuten.co.jp/fee/saikyo-plan/detail/" target="_blank" rel="noopener noreferrer">公式の料金ページ<span class="hm-sr">（新しいタブで開きます）</span></a>で確認</p>
+    </div>
+  </section>
+
+  <!-- ポイント -->
+  <section class="hm-sec hm-point">
+    <div class="container">
+      <h2>楽天市場で買う人は、<wbr><span class="hm-keep">ポイントが<span class="num">+4倍</span></span></h2>
+      <figure class="hm-pt">
+        <figcaption>税抜1万円の買い物をした場合</figcaption>
+        <div class="hm-pt__bar">
+          <p class="hm-pt__base"><b>100pt</b><span>いつもの<wbr>1倍</span></p>
+          <p class="hm-pt__plus"><b>+400pt</b><span>楽天モバイル契約で<wbr>+4倍</span></p>
+        </div>
+      </figure>
+      <dl class="hm-rules">
+        <div><dt>必要なこと</dt><dd>対象プランの契約と、SPU（楽天市場のポイントアップ）へのエントリー。エントリーは一度だけです。</dd></div>
+        <div><dt>上限</dt><dd>+4倍の分は<strong>月<span class="num">2,000pt</span>まで</strong>。税抜5万円ほどの買い物で届きます。</dd></div>
+        <div><dt>期限</dt><dd>買い物の翌月15日に届き、届いた月の翌月末日まで使える期間限定ポイントです。</dd></div>
+      </dl>
+      <p class="hm-point__ng">楽天市場で買い物をしない月は、このポイントは付きません。</p>
+      <p><a class="hm-link" href="articles/spu-4x/">計算例と注意点を見る</a></p>
+    </div>
+  </section>
+
+  <!-- 向き不向き・使う人別 -->
+  <section class="hm-sec">
+    <div class="container">
+      <h2>あなたは、どちらに近い？</h2>
+      <div class="hm-fit">
+        <div class="hm-fit__yes">
+          <h3>向いている人</h3>
+          <ul>
+            <li>よく使う場所がエリアマップで圏内</li>
+            <li>動画やテザリングでデータをたくさん使う</li>
+            <li>楽天市場や楽天カードをよく使う</li>
+            <li>Webやアプリの手続きに抵抗がない</li>
           </ul>
-          <p class="hero-record__note">※個人の実績です。成果を保証するものではありません。</p>
+        </div>
+        <div class="hm-fit__wait">
+          <h3>慎重に考えたい人</h3>
+          <ul>
+            <li>よく使う場所が圏外、またはつながりにくい</li>
+            <li>店舗でのサポートが欠かせない</li>
+            <li>0570や188などの番号によく電話する<small>Rakuten Linkでも有料です</small></li>
+            <li>出張や旅行が多く、つながりやすさが最優先</li>
+          </ul>
+          <a class="hm-link" href="articles/demerits/">デメリットと対策を見る</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- 初心者向け判断導線 -->
-  <section class="section section-gray" aria-labelledby="decision-title">
-    <div class="container">
-      <h2 class="section-title" id="decision-title">まず、この3つだけ確認</h2>
-      <div class="decision-grid">
-        <a class="decision-card" href="articles/fit-check/">
-          <span class="decision-card__title">自分に向いている？</span>
-          <span class="decision-card__text">生活圏・使い方・サポートの必要度から判断します。</span>
-          <span class="decision-card__arrow">1分診断へ →</span>
-        </a>
-        <a class="decision-card" href="articles/savings-calc/">
-          <span class="decision-card__title">月いくら安くなる？</span>
-          <span class="decision-card__text">今の料金とデータ量を入れて、節約額を試算できます。</span>
-          <span class="decision-card__arrow">料金試算へ →</span>
-        </a>
-        <a class="decision-card" href="articles/campaign-guide/" onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'card', 'reader_stage': 'consider', 'destination': 'campaign-guide'})">
-          <span class="decision-card__title">紹介特典の条件は？</span>
-          <span class="decision-card__text">対象・付与時期・申し込み前の注意点を確認します。</span>
-          <span class="decision-card__arrow">条件を見る →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 料金比較 -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">楽天モバイルの通常料金</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>データ使用量</th>
-              <th class="highlight">通常料金</th>
-              <th>最強家族割適用時</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>〜3GB</td>
-              <td class="highlight">1,078円</td>
-              <td>968円</td>
-            </tr>
-            <tr>
-              <td>3GB超〜20GB</td>
-              <td class="highlight">2,178円</td>
-              <td>2,068円</td>
-            </tr>
-            <tr>
-              <td>20GB超〜無制限</td>
-              <td class="highlight">3,278円</td>
-              <td>3,168円</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="table-note">※ 価格は税込。通話料・製品代・オプション料は別です。混雑時などは速度が制御される場合があります。</p>
-      <p class="rate-note">実際の節約額は、今の支払額と毎月のデータ量で変わります。<a href="articles/savings-calc/">自分の料金で試算する</a></p>
-    </div>
-  </section>
-
-  <!-- ポイント訴求 -->
-  <section class="section section-gray">
-    <div class="container">
-      <h2 class="section-title">楽天モバイルを契約すると<br>ポイントがこんなに変わる</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>楽天市場のSPU</h3>
-          <p>契約後に一度エントリーし、楽天市場で買い物すると <strong>+4倍</strong></p>
-        </div>
-        <div class="card">
-          <h3>楽天カードと重ねる</h3>
-          <p>カード＋モバイルでさらに倍率を積み上げる</p>
-        </div>
-        <div class="card">
-          <h3>上限と期限に注意</h3>
-          <p>月の獲得上限は2,000ポイント。期間限定ポイントです</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- こんな人におすすめ -->
-  <section class="section">
-    <div class="container">
-      <h2 class="section-title">こんな人は今すぐ確認してほしい</h2>
-      <ul class="checklist">
-        <li>楽天カードや楽天市場をすでに使っている</li>
-        <li>ポイントが貯まるとテンションが上がる</li>
-        <li>楽天のSPUをもっと上げたいと思っている</li>
-        <li>スマホ代を下げた分をポイ活に回したい</li>
-        <li>楽天証券・楽天銀行など複数の楽天サービスを使っている</li>
+      <h3 class="hm-who__h">使う人・使い方から探す</h3>
+      <ul class="hm-who">
+        <li><a href="articles/parent-smartphone/">親のスマホに</a></li>
+        <li><a href="articles/kids-smartphone/">子どものスマホに</a></li>
+        <li><a href="articles/second-line/">2回線目として</a></li>
+        <li><a href="articles/ahamo-vs-rakuten/">ahamoと比べる</a></li>
       </ul>
     </div>
   </section>
 
-  <!-- 申し込みの流れ -->
-  <section class="section section-gray">
+  <!-- 申し込み：操作の手順と、特典の条件を分ける -->
+  <section class="hm-sec hm-apply">
     <div class="container">
-      <h2 class="section-title">申し込みは最短3ステップ</h2>
-      <ol class="steps" role="list">
-        <li class="step">
-          <div class="step-num">1</div>
-          <h3>リンクをタップ</h3>
-          <p>このページの申し込みボタンから楽天モバイル公式サイトへ</p>
-        </li>
-        <li class="step">
-          <div class="step-num">2</div>
-          <h3>プランを選んで申し込み</h3>
-          <p>楽天IDでログインして必要事項を入力するだけ</p>
-        </li>
-        <li class="step">
-          <div class="step-num">3</div>
-          <h3>SIMが届いて開通</h3>
-          <p>eSIMなら最短当日・物理SIMは数日で届く</p>
-        </li>
+      <h2>申し込みは最短3ステップ</h2>
+      <p class="hm-apply__first"><strong>紹介特典がほしい方は、申し込む前に<wbr>紹介ページで楽天IDにログイン</strong>してください。</p>
+      <h3>申し込みから開通までの操作</h3>
+      <ol class="hm-steps">
+        <li><b>プランを選んで申し込む</b><span>本人確認書類と、支払い方法を用意します。</span></li>
+        <li><b>SIMを受け取る</b><span>スマホに内蔵のeSIMなら、配送を待ちません。</span></li>
+        <li><b>開通の手続きをする</b><span>「my 楽天モバイル」で操作します。eSIMなら最短当日です。</span></li>
       </ol>
-      <p class="steps-note">※ <a href="https://www.rakuten.co.jp/myrakuten/help/" target="_blank" rel="noopener noreferrer">楽天IDをお持ちでない方は楽天ID新規作成ページ</a>から事前に無料で作成できます</p>
+      <p class="hm-apply__more"><a class="hm-link" href="articles/how-to-switch/">乗り換え手順をくわしく見る</a></p>
 
-      <!-- 中間CTA：共通申込み枠 -->
-      <div class="referral-offer">
-        <p class="referral-offer__title">楽天社員紹介キャンペーン</p>
-        <p class="referral-offer__target">対象：楽天モバイルへ乗り換え・新規契約・楽天モバイル（ドコモ回線・au回線）からの移行を検討している方</p>
-        <p class="referral-offer__points offer-pair">特典：<span class="offer-pair__item">乗り換え<strong><span class="num">14,000pt</span></strong></span><span class="offer-pair__sep">／</span><span class="offer-pair__item">乗り換え以外<strong><span class="num">13,000pt</span></strong></span></p>
-        <p class="referral-offer__note">注意：適用には条件があります。申込み前にキャンペーン解説を確認してください</p>
-        <a href="https://r10.to/h5zkrv" class="btn-primary referral-offer__btn" aria-label="社員紹介キャンペーンから申し込む（新しいタブで開きます）"
+      <div class="hm-cond">
+        <h3>紹介特典をもらう4条件</h3>
+        <p class="hm-cond__lead">Rakuten最強プラン・Rakuten最強<span class="num">U-NEXT</span>の場合、4つすべてが必要です。データタイプは1〜3が条件です。</p>
+        <ol>
+          <li><b>紹介ページで楽天IDにログイン</b><span><a href="https://www.rakuten.co.jp/myrakuten/help/" target="_blank" rel="noopener noreferrer">楽天IDをお持ちでない方<span class="hm-sr">（新しいタブで開きます）</span></a>は、先に無料で作成できます。</span></li>
+          <li><b>同じ楽天IDで対象プランに申し込む</b><span>Rakuten最強プラン、Rakuten最強<span class="num">U-NEXT</span>、データタイプが対象です。</span></li>
+          <li><b>申し込んだ回線を開通する</b></li>
+          <li><b>その回線のRakuten Linkから発信し、10秒以上通話する</b><span>データタイプは不要です。0570などへの発信は数えません。</span></li>
+        </ol>
+        <p class="hm-cond__due"><span>2〜4の期限は、ログインした日の</span><strong>翌々月末日23:59まで</strong><span>12月にログインした場合は、翌年2月末日まで</span></p>
+        <ul class="hm-cond__notes">
+          <li>Rakuten最強プラン・Rakuten最強U-NEXTの特典は、ログインした月の4カ月後から3回に分けて届きます。</li>
+          <li>データタイプの特典額と進呈時期は、紹介ページで確認してください。</li>
+          <li>併用できないキャンペーンや、対象外になる条件があります。</li>
+        </ul>
+        <p class="hm-cond__for">Rakuten最強プラン・Rakuten最強<span class="num">U-NEXT</span><span class="hm-keep">の場合</span></p>
+        <p class="hm-cond__pt"><span class="num">乗り換え<strong>14,000pt</strong></span> <span class="num">新規契約<strong>13,000pt</strong></span></p>
+        <div class="hm-cta">
+          <a href="https://r10.to/h5zkrv" class="btn-primary referral-offer__btn" aria-label="社員紹介キャンペーンから申し込む（新しいタブで開きます）"
            data-cta-id="home-mid-referral" data-cta-kind="referral" data-cta-page-type="home" data-cta-position="mid" data-cta-destination="employee_referral"
-           onclick="trackCta('referral_cta_click', {'page_type': 'home', 'cta_position': 'mid', 'offer_type': 'employee_referral', 'reader_stage': 'consider', cta_id:'home-mid-referral', cta_kind:'referral', destination:'employee_referral'})" target="_blank" rel="noopener noreferrer">社員紹介キャンペーンから<wbr>申し込む</a><br>
-        <a href="articles/campaign-guide/" class="referral-offer__link"
+           onclick="trackCta('referral_cta_click', {'page_type': 'home', 'cta_position': 'mid', 'offer_type': 'employee_referral', 'reader_stage': 'consider', cta_id:'home-mid-referral', cta_kind:'referral', destination:'employee_referral'})" target="_blank" rel="noopener noreferrer">社員紹介キャンペーンから<wbr>申し込む</a>
+          <p class="hm-cta__note">楽天公式のログイン・申込画面へ移動します。</p>
+          <a href="articles/campaign-guide/" class="referral-offer__link"
            data-cta-id="home-mid-condition-link" data-cta-kind="internal" data-cta-page-type="home" data-cta-position="mid-sub" data-cta-destination="campaign-guide"
-           onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'mid-sub', 'reader_stage': 'consider', 'destination': 'campaign-guide', cta_id:'home-mid-condition-link', cta_kind:'internal'})">適用条件を確認する →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 利用者数 -->
-  <section class="section">
-    <div class="container">
-      <div class="trust-block">
-        <p class="trust-num">1,000万回線</p>
-        <p class="trust-label">突破（楽天モバイル公式発表）</p>
-        <p class="trust-sub">多くの人がすでに乗り換えを選んでいます</p>
+           onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'mid-sub', 'reader_stage': 'consider', 'destination': 'campaign-guide', cta_id:'home-mid-condition-link', cta_kind:'internal'})">対象外の条件と期限をくわしく見る</a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="section" id="faq">
+  <section class="hm-sec" id="faq">
     <div class="container">
-      <h2 class="section-title">よくある質問</h2>
+      <h2>よくある質問</h2>
       <div class="faq-list">
-
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" id="faq-btn-1" aria-controls="faq-panel-1">
-            <span class="faq-question__q">Q</span>
+          <h3 class="hm-faq__h"><button type="button" class="faq-question" aria-expanded="false" id="faq-btn-1" aria-controls="faq-panel-1">
             <span class="faq-question__text">今の電話番号はそのまま使えますか？</span>
-            <span class="faq-question__icon" aria-hidden="true">+</span>
-          </button>
+            <span class="faq-question__icon" aria-hidden="true"></span>
+          </button></h3>
           <div class="faq-answer" role="region" id="faq-panel-1" aria-labelledby="faq-btn-1">
             <div class="faq-answer__inner">
-              <p class="faq-answer__body">はい、MNP（番号ポータビリティ）を利用することで今の電話番号をそのまま引き継げます。多くのキャリア（ドコモ・au・ソフトバンクなど）はMNPワンストップに対応しており、MNP予約番号の取得なしで楽天モバイルの申し込みページだけで手続きが完結します。一部のキャリアではMNP予約番号が必要な場合があります。</p>
+              <p class="faq-answer__body">はい、使えます。ドコモ・au・ソフトバンクなど、MNPワンストップの対象会社からWebで乗り換えるなら、予約番号も不要です。対象外の会社から乗り換える場合と、店舗で申し込む場合は、先にMNP予約番号を取得します。</p>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" id="faq-btn-2" aria-controls="faq-panel-2">
-            <span class="faq-question__q">Q</span>
+          <h3 class="hm-faq__h"><button type="button" class="faq-question" aria-expanded="false" id="faq-btn-2" aria-controls="faq-panel-2">
             <span class="faq-question__text">契約期間の縛りや解約金はありますか？</span>
-            <span class="faq-question__icon" aria-hidden="true">+</span>
-          </button>
+            <span class="faq-question__icon" aria-hidden="true"></span>
+          </button></h3>
           <div class="faq-answer" role="region" id="faq-panel-2" aria-labelledby="faq-btn-2">
             <div class="faq-answer__inner">
-              <p class="faq-answer__body">楽天モバイルには契約期間の縛りはありません。いつでも解約・プラン変更が可能です。ただし2025年4月1日以降に回線利用を開始した場合、1年以内の解約には解約事務手数料（最大1,078円税込）が発生します。1年経過後は0円です。</p>
+              <p class="faq-answer__body">2025年4月1日以降に申し込み、利用を開始した回線を1年以内に解約すると、初期契約解除などを除き、解約事務手数料がかかります。Rakuten最強プランは最大<span class="num">1,078円</span>（税込）で、割引を適用中の方は割引額を引いた金額です。Rakuten最強U-NEXTは<span class="num">1,100円</span>（税込）です。利用開始から1年を過ぎた解約は<span class="num">0円</span>です。プランを変更した方は、変更前の利用開始日から数えます。</p>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" id="faq-btn-3" aria-controls="faq-panel-3">
-            <span class="faq-question__q">Q</span>
+          <h3 class="hm-faq__h"><button type="button" class="faq-question" aria-expanded="false" id="faq-btn-3" aria-controls="faq-panel-3">
             <span class="faq-question__text">どのスマホでも使えますか？</span>
-            <span class="faq-question__icon" aria-hidden="true">+</span>
-          </button>
+            <span class="faq-question__icon" aria-hidden="true"></span>
+          </button></h3>
           <div class="faq-answer" role="region" id="faq-panel-3" aria-labelledby="faq-btn-3">
             <div class="faq-answer__inner">
-              <p class="faq-answer__body">SIMロックが解除されたスマホであれば基本的に使えます。ただし機種によって対応バンドが異なるため、楽天モバイル公式サイトの動作確認済み端末リストで事前確認をおすすめします。</p>
+              <p class="faq-answer__body">SIMロックのないスマホなら、多くの機種で使えます。対応する電波は機種で違うため、楽天モバイル公式サイトの「ご利用製品の対応状況確認」でお使いの機種を調べてください。</p>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" id="faq-btn-4" aria-controls="faq-panel-4">
-            <span class="faq-question__q">Q</span>
+          <h3 class="hm-faq__h"><button type="button" class="faq-question" aria-expanded="false" id="faq-btn-4" aria-controls="faq-panel-4">
             <span class="faq-question__text">紹介リンクから申し込むのは通常と何が違いますか？</span>
-            <span class="faq-question__icon" aria-hidden="true">+</span>
-          </button>
+            <span class="faq-question__icon" aria-hidden="true"></span>
+          </button></h3>
           <div class="faq-answer" role="region" id="faq-panel-4" aria-labelledby="faq-btn-4">
             <div class="faq-answer__inner">
-              <p class="faq-answer__body">手続きの流れや料金は通常の申し込みと同じです。従業員紹介リンク経由では、他社からの乗り換え（MNP）で<span class="num">14,000ポイント</span>、乗り換え以外（新しい電話番号での申し込み、楽天モバイル（ドコモ回線・au回線）からのプラン変更）で<span class="num">13,000ポイント</span>の特典があります。適用条件や併用できないキャンペーンがあるため、申し込み前にリンク先の最新条件をご確認ください。</p>
+              <p class="faq-answer__body">申し込む前に、従業員紹介リンクから楽天IDにログインする点が違います。料金は同じです。Rakuten最強プランかRakuten最強U-NEXTで条件を満たすと、乗り換えで<span class="num">14,000pt</span>、新規契約で<span class="num">13,000pt</span>の期間限定ポイントをもらえます。楽天モバイル（ドコモ回線・au回線）から移行する方は、対象になるかを先に楽天モバイルへ確認してください。</p>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" id="faq-btn-5" aria-controls="faq-panel-5">
-            <span class="faq-question__q">Q</span>
+          <h3 class="hm-faq__h"><button type="button" class="faq-question" aria-expanded="false" id="faq-btn-5" aria-controls="faq-panel-5">
             <span class="faq-question__text">申し込みから開通までどのくらいかかりますか？</span>
-            <span class="faq-question__icon" aria-hidden="true">+</span>
-          </button>
+            <span class="faq-question__icon" aria-hidden="true"></span>
+          </button></h3>
           <div class="faq-answer" role="region" id="faq-panel-5" aria-labelledby="faq-btn-5">
             <div class="faq-answer__inner">
-              <p class="faq-answer__body">eSIMを選択した場合は最短当日に開通できます。物理SIM（nanoSIM）の場合は申し込み完了から最短2日でSIMカードが届きます。急ぎの方にはeSIMがおすすめです。</p>
+              <p class="faq-answer__body">eSIM対応のスマホからアプリの「スマホでかんたん本人確認」で申し込むと、最短で当日に開通できます。受付時間などにより翌日になる場合もあります。SIMカードは、届いてから開通の手続きをします。</p>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
-          <button class="faq-question" aria-expanded="false" id="faq-btn-6" aria-controls="faq-panel-6">
-            <span class="faq-question__q">Q</span>
+          <h3 class="hm-faq__h"><button type="button" class="faq-question" aria-expanded="false" id="faq-btn-6" aria-controls="faq-panel-6">
             <span class="faq-question__text">通話品質やエリアは問題ありませんか？</span>
-            <span class="faq-question__icon" aria-hidden="true">+</span>
-          </button>
+            <span class="faq-question__icon" aria-hidden="true"></span>
+          </button></h3>
           <div class="faq-answer" role="region" id="faq-panel-6" aria-labelledby="faq-btn-6">
             <div class="faq-answer__inner">
-              <p class="faq-answer__body">楽天モバイルの公式発表では、2024年10月末時点の4G「データ高速無制限エリア」の人口カバー率は99.9%です。ただし、auローミングエリアを含む数値であり、個々の場所の通信品質を保証するものではありません。公式エリアマップは目安として、自宅・職場・通勤路、建物内や地下など実際に使う場所ごとに確認してください。</p>
+              <p class="faq-answer__body">使う場所によって変わります。公式エリアマップで、自宅・職場・通勤路を確認してください。圏内でも、地下や建物の中では電波が弱くなることがあります。</p>
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
   <!-- 記事一覧 -->
-  <section class="section section-gray" id="articles">
+  <section class="hm-sec hm-arts" id="articles">
     <div class="container">
-      <h2 class="section-title">楽天の中の人が本音で書いた記事</h2>
-      <p class="articles-lead">公式情報と実体験を分けて、初心者にも分かりやすく解説しています。</p>
-      <div class="article-category">
-        <h3 class="article-category__title">乗り換え前の確認</h3>
-        <div class="article-list article-list--rows">
-          <a href="articles/campaign-guide/" class="article-card article-card--lead" onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'article-card', 'reader_stage': 'explore', 'destination': 'campaign-guide'})">
-            <span class="article-card__text">楽天モバイル 乗り換えキャンペーンまとめ｜今申し込むなら社員はこう使う</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/how-to-switch/" class="article-card">
-            <span class="article-card__text">楽天モバイルへの乗り換えはたった4ステップ！社員がわかりやすく解説</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/demerits/" class="article-card">
-            <span class="article-card__text">楽天モバイルのデメリット4つ｜おすすめしない人と対策を元担当者が解説</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/cancel-guide/" class="article-card">
-            <span class="article-card__text">楽天モバイル 解約前に確認すべきこと｜元社員が正直に話す損しない辞め方</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
+      <h2>気になるところから読む</h2>
+      <div class="hm-arts__cols">
+        <div>
+          <h3>乗り換え前の確認</h3>
+          <ul>
+            <li><a href="articles/campaign-guide/" onclick="trackCta('journey_click', {'page_type': 'home', 'cta_position': 'article-card', 'reader_stage': 'explore', 'destination': 'campaign-guide'})">従業員紹介キャンペーンの条件と手順</a></li>
+            <li><a href="articles/how-to-switch/">楽天モバイルへの乗り換え手順</a></li>
+            <li><a href="articles/demerits/">デメリット4つと、おすすめしない人</a></li>
+            <li><a href="articles/cancel-guide/">解約する前に確認すること</a></li>
+            <li><a href="articles/au-switch/">auから乗り換えた体験と、得した金額</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>ポイント・SPU</h3>
+          <ul>
+            <li><a href="articles/spu-4x/">楽天モバイルでSPU+4倍になる条件と上限</a></li>
+            <li><a href="articles/spu-checklist/">SPUを上げるチェックリスト</a></li>
+            <li><a href="articles/card-mobile-spu/">楽天カードと楽天モバイルで合計7倍</a></li>
+            <li><a href="articles/marathon-strategy/">お買い物マラソンを攻略する3つのポイント</a></li>
+            <li><a href="articles/securities-spu/">楽天証券のSPU条件</a></li>
+            <li><a href="articles/rakuten-card/">楽天カードは作るべき？</a></li>
+            <li><a href="articles/familymart-spu/">ファミリーマートのSPU条件</a></li>
+            <li><a href="articles/monthly-report-2026-05/">2026年5月のポイント獲得実績</a></li>
+          </ul>
         </div>
       </div>
-      <div class="article-category">
-        <h3 class="article-category__title">他社からの乗り換え体験</h3>
-        <div class="article-list article-list--rows">
-          <a href="articles/au-switch/" class="article-card article-card--lead">
-            <span class="article-card__text">auから楽天モバイルに乗り換えて5年｜社員の正直な後悔と得した金額</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </div>
-      <div class="article-category">
-        <h3 class="article-category__title">ポイント・SPU</h3>
-        <div class="article-list article-list--rows">
-          <a href="articles/spu-4x/" class="article-card article-card--lead">
-            <span class="article-card__text">対象プラン契約＋エントリーでSPU+4倍。条件・上限・ポイント計算を元担当者が解説</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/spu-checklist/" class="article-card">
-            <span class="article-card__text">楽天 SPU 最大化 完全チェックリスト｜社員が毎月実践する全項目</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/card-mobile-spu/" class="article-card">
-            <span class="article-card__text">楽天カード＋楽天モバイルのSPUは合計7倍｜5と0のつく日は8倍</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/marathon-strategy/" class="article-card">
-            <span class="article-card__text">楽天お買い物マラソンを攻略する3つのポイント｜社員が<span class="num">1,600ポイント</span>獲得した実例を公開</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/securities-spu/" class="article-card">
-            <span class="article-card__text">楽天証券SPUの条件｜NISAでも対象・ポイント投資で最大+1倍</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/rakuten-card/" class="article-card">
-            <span class="article-card__text">楽天カードは作るべき？年会費永年無料で得する5つの理由を社員が解説</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/familymart-spu/" class="article-card">
-            <span class="article-card__text">ファミリーマートがSPUに追加｜2026年7月から楽天市場の還元率が+0.5倍になる条件を社員が解説</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-          <a href="articles/monthly-report-2026-05/" class="article-card">
-            <span class="article-card__text">楽天ポイント実績公開｜2026年5月は2,199ポイント獲得【社員の全内訳】</span>
-            <span class="article-card__arrow" aria-hidden="true">→</span>
-          </a>
-        </div>
-      </div>
-      <div class="article-list article-list--more">
-        <a href="articles/" class="article-card article-card--more">
-          <span class="article-card__text">記事一覧をすべて見る</span>
-          <span class="article-card__arrow" aria-hidden="true">→</span>
-        </a>
-      </div>
-      <p class="articles-note">記事は随時追加予定です</p>
+      <p class="hm-arts__all"><a class="hm-link" href="articles/">記事一覧をすべて見る</a></p>
     </div>
   </section>
 
-  <!-- LINE -->
-  <section class="section">
+  <!-- 運営者（詳しい紹介はここ1か所） -->
+  <section class="hm-sec hm-me">
     <div class="container">
+      <h2>運営者について</h2>
+      <div class="hm-me__in">
+        <img src="sns/images/profile.jpg" alt="運営者の似顔絵" width="100" height="100" loading="lazy" />
+        <p>楽天グループ社員（元楽天モバイル事業・現楽天市場担当）が運営。公式情報と個人の感想を分け、初心者にも分かりやすく解説します。</p>
+      </div>
+      <dl class="hm-me__stats">
+        <div><dt>5年間の累計獲得ポイント</dt><dd>292,775<small>P</small></dd></div>
+        <div><dt>掲載中の解説記事</dt><dd>37<small>本</small></dd></div>
+      </dl>
+      <p class="hm-me__note">ポイントは個人の実績で、成果を保証するものではありません。記事数は2026年12月30日時点の掲載数です。</p>
       <div class="line-cta">
-        <p class="line-cta__text">新記事・キャンペーン情報をいち早くお届けします。<br>LINE公式アカウントの友だち追加はこちら。</p>
+        <p class="line-cta__text">新しい記事をLINEでお届けします。</p>
         <a href="https://line.me/R/ti/p/@758johit" aria-label="LINE友だち追加（新しいタブで開きます）" class="btn-line" target="_blank" rel="noopener noreferrer">LINE友だち追加</a>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="section cta-section">
+  <!-- 最終CTA -->
+  <section class="hm-sec hm-final">
     <div class="container">
-      <h2 class="cta-title">条件を確認して申し込む方へ<br><span class="cta-point offer-pair"><span class="offer-pair__item">乗り換え<span class="num">14,000pt</span></span><span class="offer-pair__sep">／</span><span class="offer-pair__item">乗り換え以外<span class="num">13,000pt</span></span></span></h2>
-      <p class="cta-sub">紹介リンクを経由し、対象条件を満たす必要があります。</p>
-      <a href="https://r10.to/h5zkrv" aria-label="従業員紹介特典で申し込む（新しいタブで開きます）" class="btn-primary"
+      <h2>条件を確認して<wbr>申し込む方へ</h2>
+      <p class="hm-cond__pt"><span class="num">乗り換え<strong>14,000pt</strong></span> <span class="num">新規契約<strong>13,000pt</strong></span></p>
+      <div class="hm-cta">
+        <a href="https://r10.to/h5zkrv" aria-label="従業員紹介特典で申し込む（新しいタブで開きます）" class="btn-primary"
          data-cta-id="home-bottom-referral" data-cta-kind="referral" data-cta-page-type="home" data-cta-position="bottom" data-cta-destination="employee_referral"
-         onclick="trackCta('referral_cta_click', {'page_type': 'home', 'cta_position': 'bottom', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'home-bottom-referral', cta_kind:'referral', destination:'employee_referral'})" target="_blank" rel="noopener noreferrer">
-        従業員紹介特典で<wbr>申し込む
-      </a>
-      <p class="cta-urgency">※ 特典は条件付きです。申し込み前にリンク先で最新条件をご確認ください。</p>
+         onclick="trackCta('referral_cta_click', {'page_type': 'home', 'cta_position': 'bottom', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'home-bottom-referral', cta_kind:'referral', destination:'employee_referral'})" target="_blank" rel="noopener noreferrer">従業員紹介特典で<wbr>申し込む</a>
+        <p class="hm-cta__note">Rakuten最強プラン・Rakuten最強<span class="num">U-NEXT</span>で4つの条件を達成した場合の期間限定ポイントです。内容は変わることがあるため、リンク先で最新の条件を確認してください。</p>
+      </div>
     </div>
   </section>
 
@@ -536,7 +456,7 @@
   <!-- フッター -->
   <footer class="footer">
     <div class="container">
-      <p>【広告・PR】楽天グループ社員が個人で運営する非公式サイトです。紹介により双方に特典が発生します。</p>
+      <p>楽天グループ社員が個人で運営する非公式サイトです。内容は個人の見解であり、楽天グループ各社の公式見解ではありません。</p>
       <p>最新情報はSNSでも発信しています。<br>
         <a href="https://x.com/gin_rakuten" aria-label="X（@gin_rakuten）（新しいタブで開きます）" target="_blank" rel="noopener noreferrer">X（@gin_rakuten）</a>
         <a href="https://www.instagram.com/gin_rakuten" aria-label="Instagram（@gin_rakuten）（新しいタブで開きます）" target="_blank" rel="noopener noreferrer">Instagram（@gin_rakuten）</a>
@@ -547,15 +467,21 @@
   </footer>
 
   <script src="components/sns-links.js" defer></script>
+  <script src="components/faq.js" defer></script>
   <script>
-    document.querySelectorAll('.faq-question').forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        var item = btn.closest('.faq-item');
-        var isOpen = item.classList.contains('is-open');
-        item.classList.toggle('is-open', !isOpen);
-        btn.setAttribute('aria-expanded', String(!isOpen));
-      });
-    });
+    /* 質問への直接リンク（#faq-btn-1 など）で開いたときは、その回答を開く */
+    (function () {
+      function openTarget() {
+        var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        var item = target && target.closest('.faq-item');
+        if (!item) return;
+        var btn = item.querySelector('.faq-question');
+        if (btn.getAttribute('aria-expanded') !== 'true') btn.click();
+        item.scrollIntoView();
+      }
+      document.addEventListener('DOMContentLoaded', openTarget);
+      window.addEventListener('hashchange', openTarget);
+    })();
   </script>
 </body>
 </html>

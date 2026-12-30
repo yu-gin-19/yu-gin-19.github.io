@@ -63,6 +63,7 @@
 .hm-checks li { display: flex; gap: 16px; padding: 16px 0 10px; border-bottom: 1px solid #ddd; }
 .hm-checks li > div { min-width: 0; }
 .hm-checks h3 { font-size: 18px; }
+.hm-checks .hm-checks__note { font-size: 13px; color: var(--hm-ink2); }
 .hm-checks__more { margin-top: 14px; }
 
 /* 料金：このページでいちばん強い面。棒の高さは金額に比例させる */
@@ -142,6 +143,8 @@
 .hm-cond__due strong { display: block; font-size: clamp(19px, 5.6vw, 24px); font-weight: 900; line-height: 1.4; }
 .hm-cond__notes { margin: 12px 0 0; padding-left: 1.2em; }
 .hm-cond__notes li { font-size: 14px; }
+.hm-sec .hm-cond__for { margin-top: 18px; font-size: 13px; text-align: center; }
+.hm-cond__for + .hm-cond__pt.hm-cond__pt { margin-top: 0; }
 .hm-sec .hm-cond__pt { margin: 18px 0 10px; text-align: center; font-weight: 700; }
 .hm-cond__pt .num { display: inline-block; margin: 0 6px; white-space: normal; }
 .hm-cond__pt strong { display: inline-block; margin-left: 4px; white-space: nowrap; font-size: 21px; font-weight: 900; color: var(--hm-deep); }

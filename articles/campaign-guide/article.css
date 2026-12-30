@@ -1127,6 +1127,7 @@
 .cg-out li { position: relative; padding: 9px 0 9px 28px; font-size: 15px; line-height: 1.6; border-bottom: 1px solid #ecdcae; }
 .cg-out li::before, .cg-out li::after { content: ""; position: absolute; left: 3px; top: 20px; width: 15px; height: 3px; border-radius: 2px; background: #b3261e; transform: rotate(45deg); }
 .cg-out li::after { transform: rotate(-45deg); }
+.cg-out small { display: block; margin-top: 2px; font-size: 14px; color: #333; }
 .cg-out__more { font-size: 14px; line-height: 1.7; margin-top: 14px; }
 .cg-out__more + .cg-out__more { margin-top: 4px; }
 

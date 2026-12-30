@@ -338,7 +338,7 @@ body {
 .profile-stats {
   list-style: none;
   display: flex;
-  gap: 24px;
+  gap: 32px;
   flex-wrap: wrap;
 }
 
@@ -358,16 +358,21 @@ body {
   line-height: 1;
 }
 
+.profile-stats + .hero-record__note { margin-top: 12px; }
+
 @media (max-width: 600px) {
   .profile-block {
     flex-direction: column;
     align-items: center;
     text-align: center;
   }
+  /* 実績2件を横並びに保ち、狭い画面では説明を2行に折る */
   .profile-stats {
     justify-content: center;
-    gap: 16px;
+    flex-wrap: nowrap;
+    gap: 20px;
   }
+  .profile-stats li { text-wrap: balance; }
 }
 
 /* 料金テーブル */

@@ -1031,8 +1031,10 @@
 .cg-redesign article h2 { font-size: clamp(22px, 3.4vw, 28px); font-weight: 900; line-height: 1.4; margin-bottom: 14px; text-wrap: balance; }
 .cg-redesign article h3 { line-height: 1.5; }
 .cg-redesign .article-text { line-height: 1.8; }
-/* 文節で折り返せるブラウザでは、語の途中の改行と1文字だけの行を減らす */
-.cg-redesign article :is(h1, h2, h3, p, li, .faq-question__text) { word-break: auto-phrase; text-wrap: pretty; }
+/* 本文は通常の折り返しで行末まで使う。text-wrap: pretty（Safari）と word-break: auto-phrase（Chrome）は、
+   日本語では行の途中で早く折り返して右側が大きく空くため使わない */
+/* 文末の語句。1〜2文字だけが次の行に残るのを防ぐ（文字の拡大などで1行に入らないときは中で折り返す） */
+.cg-keep { display: inline-block; }
 
 /* ヘッダーの顔イラスト。上下のマイナス余白で、アイコンなしのときとヘッダーの高さを揃える */
 .cg-redesign .site-logo { display: flex; align-items: center; gap: 8px; }
@@ -1055,7 +1057,8 @@
 .cg-sim--new .cg-sim__in { color: var(--color-primary-dark); background: var(--cg-pale); clip-path: polygon(0 0, calc(100% - var(--cut) + 1px) 0, 100% calc(var(--cut) - 1px), 100% 100%, 0 100%); }
 .cg-sim__label { font-size: 14px; line-height: 1.45; }
 .cg-sim__label b { display: block; font-size: 18px; font-weight: 800; }
-.cg-sim__pt { font-size: clamp(27px, 9.2vw, 56px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* 右のマイナス余白は、字幅の広い書体でも2枚を横並びに保つための逃げ */
+.cg-sim__pt { margin-right: -8px; font-size: clamp(27px, 9.2vw, 56px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .cg-sim__pt small { font-size: 0.46em; letter-spacing: 0; margin-left: 2px; }
 .cg-hero__cond { font-size: 14px; line-height: 1.65; margin-top: 10px; color: #333; }
 .cg-first { margin-top: 16px; padding-top: 14px; border-top: 2px solid #1a1a1a; line-height: 1.45; }
@@ -1107,15 +1110,29 @@
 .cg-cal .is-end span { background: var(--color-primary-dark); color: #fff; }
 .cg-cal strong { font-size: 15px; }
 
-/* 進呈表 */
-.cg-pay__table { table-layout: fixed; font-size: 16px; line-height: 1.5; }
+/* 進呈表：金額は必ず1行。列幅は中身に合わせ、書体の幅が違っても数字と単位を分けない */
+.cg-pay__box { container-type: inline-size; overflow-x: auto; }
+.cg-pay__table { table-layout: auto; font-size: 16px; line-height: 1.5; }
 .cg-pay__table caption { font-size: 14px; color: var(--cg-ink2); text-align: left; padding-bottom: 6px; }
 .cg-pay__table th, .cg-pay__table td { border: 0; border-bottom: 1px solid #ddd; padding: 9px 4px; text-align: right; font-variant-numeric: tabular-nums; }
-.cg-pay__table th:first-child { text-align: left; font-weight: 700; }
+.cg-pay__table th, .cg-pay__table td { white-space: nowrap; }
+.cg-pay__table th:first-child { width: 30%; text-align: left; font-weight: 700; }
+.cg-pay__table :is(th, td):not(:first-child) { width: 35%; }
 .cg-pay__table thead th { background: none; font-size: 14px; border-bottom: 2px solid #1a1a1a; }
 .cg-pay__table small { display: block; font-size: 13px; font-weight: 400; color: var(--cg-ink2); }
 .cg-pay__table tfoot th, .cg-pay__table tfoot td { border: 0; font-weight: 900; }
 .cg-pay__table tfoot td { font-size: clamp(18px, 5.4vw, 22px); color: var(--color-primary-dark); }
+.cg-pay__table tfoot small { display: inline; margin-left: 1px; font-size: 0.75em; font-weight: inherit; color: inherit; }
+/* 文字を拡大して3列が収まらないときは、見出しを添えて縦に並べる */
+@container (max-width: 15em) {
+  .cg-pay__table, .cg-pay__table :is(caption, tbody, tfoot, tr, th) { display: block; }
+  .cg-pay__table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cg-pay__table tr { padding: 8px 0; border-bottom: 1px solid #ddd; }
+  .cg-pay__table :is(tbody, tfoot) :is(th:first-child, td:not(:first-child)) { width: auto; padding: 2px 0; border: 0; }
+  .cg-pay__table td { display: flex; flex-wrap: wrap; align-items: baseline; }
+  .cg-pay__table td::before { content: "乗り換え"; margin-right: auto; font-size: 0.875em; font-weight: 400; color: #333; }
+  .cg-pay__table td:last-child::before { content: "新規契約"; }
+}
 .cg-notes { list-style: none; font-size: 14px; line-height: 1.7; margin-top: 10px; }
 .cg-notes li + li { margin-top: 8px; }
 .cg-notes b { display: block; }
@@ -1139,7 +1156,9 @@
 .cg-redesign .faq-question { background: #fff; padding: 14px 4px; font: inherit; font-size: 16px; font-weight: 700; }
 .cg-redesign .faq-question:hover, .cg-redesign .faq-question[aria-expanded="true"] { background: var(--cg-pale); }
 .cg-faq-short { display: block; margin-top: 4px; font-size: 15px; font-weight: 400; line-height: 1.65; color: #333; }
-.cg-redesign .faq-question__icon { color: var(--color-primary-dark); }
+/* 開閉アイコン：閉じているときは下向き、開いているときは上向きのV字 */
+.cg-redesign .faq-question__icon { width: 20px; height: 20px; border: 0; border-radius: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M1.5 5.75 10 14.25l8.5-8.5' fill='none' stroke='%23444' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px no-repeat; }
+.cg-redesign .faq-question[aria-expanded="true"] .faq-question__icon { transform: rotate(180deg); }
 .cg-redesign .faq-answer__body { padding: 4px 12px 16px; font-size: 15px; line-height: 1.75; color: #333; background: var(--cg-pale); }
 .cg-redesign .faq-answer__body p + p, .cg-redesign .faq-answer__body ul { margin-top: 8px; }
 .cg-redesign .faq-answer__body ul { padding-left: 20px; margin-bottom: 8px; }
@@ -1165,8 +1184,8 @@
 .cg-final .checklist li { line-height: 1.65; }
 .cg-final__cta { margin-top: 20px; text-align: center; }
 .cg-final__cta > p:first-child { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
-.cg-final__cta > p:first-child .num { margin: 0 6px; }
-.cg-final__cta strong { font-size: 20px; font-weight: 900; color: var(--color-primary-dark); margin-left: 2px; }
+.cg-final__cta > p:first-child .num { display: inline-block; margin: 0 6px; white-space: normal; }
+.cg-final__cta strong { display: inline-block; white-space: nowrap; font-size: 20px; font-weight: 900; color: var(--color-primary-dark); margin-left: 2px; }
 .cg-final__cta .cg-cta-note { text-align: left; }
 .cg-more { margin-top: 36px; }
 .cg-redesign article .cg-more h2 { font-size: 17px; margin-bottom: 6px; }

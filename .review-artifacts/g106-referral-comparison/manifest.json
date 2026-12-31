@@ -1,10 +1,13 @@
 {
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g106-referral-comparison",
+  "pull_request": 59,
   "base_main_sha": "8a5dfa7b5687917971f2a77e6936c5c5fb678550",
-  "source_sha": "0784faa0c6c1056db9a17296939feec304f0f27d",
+  "previous_source_sha": "0784faa0c6c1056db9a17296939feec304f0f27d",
+  "source_sha": "15486d57be1faaaa6c6a2220d5178ce5f4a210ca",
   "target_pages": [
     "articles/referral-comparison/index.html",
+    "articles/rakuten-recontract/index.html",
     "articles/campaign-guide/index.html",
     "articles/index.html"
   ],
@@ -15,7 +18,7 @@
     "768x1024",
     "1200x900"
   ],
-  "captured_at": "2026-12-31 16:26 JST",
+  "captured_at": "2026-12-31 16:38 JST",
   "browser": "Chromium（Playwright）",
   "font": "Noto Sans CJK JP（英数字は代替のLiberation Sans）",
   "images": [
@@ -58,35 +61,35 @@
       "path": ".review-artifacts/g106-referral-comparison/guide-before-1200.png",
       "page": "articles/campaign-guide/",
       "width": 1200,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "拡大・一部"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/guide-before-393.png",
       "page": "articles/campaign-guide/",
       "width": 393,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "拡大・一部"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/guide-before-full-1200.png",
       "page": "articles/campaign-guide/",
       "width": 1200,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "ページ全体"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/guide-before-full-375.png",
       "page": "articles/campaign-guide/",
       "width": 375,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "ページ全体"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/guide-before-full-768.png",
       "page": "articles/campaign-guide/",
       "width": 768,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "ページ全体"
     },
     {
@@ -128,161 +131,426 @@
       "path": ".review-artifacts/g106-referral-comparison/list-before-1200.png",
       "page": "articles/",
       "width": 1200,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "拡大・一部"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/list-before-393.png",
       "page": "articles/",
       "width": 393,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "拡大・一部"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/list-before-full-1200.png",
       "page": "articles/",
       "width": 1200,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "ページ全体"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/list-before-full-375.png",
       "page": "articles/",
       "width": 375,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "ページ全体"
     },
     {
       "path": ".review-artifacts/g106-referral-comparison/list-before-full-768.png",
       "page": "articles/",
       "width": 768,
-      "state": "変更前（開始main）",
+      "state": "変更前（開始mainと同じ内容）",
       "range": "ページ全体"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-cta-1200.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-cases-1200.png",
       "page": "articles/referral-comparison/",
       "width": 1200,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-cta-320.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-cases-320.png",
       "page": "articles/referral-comparison/",
       "width": 320,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-cta-393.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-cases-393.png",
       "page": "articles/referral-comparison/",
       "width": 393,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-faq-open-393.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-cta-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-after-cta-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-after-cta-393.png",
       "page": "articles/referral-comparison/",
       "width": 393,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-full-1200.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-faq-open-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-after-full-1200.png",
       "page": "articles/referral-comparison/",
       "width": 1200,
       "state": "SOURCE_SHA",
       "range": "ページ全体"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-full-375.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-full-375.png",
       "page": "articles/referral-comparison/",
       "width": 375,
       "state": "SOURCE_SHA",
       "range": "ページ全体"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-full-768.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-full-768.png",
       "page": "articles/referral-comparison/",
       "width": 768,
       "state": "SOURCE_SHA",
       "range": "ページ全体"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-map-1200.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-map-1200.png",
       "page": "articles/referral-comparison/",
       "width": 1200,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-map-320.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-map-320.png",
       "page": "articles/referral-comparison/",
       "width": 320,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-map-393.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-map-393.png",
       "page": "articles/referral-comparison/",
       "width": 393,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-table-1200.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-table-1200.png",
       "page": "articles/referral-comparison/",
       "width": 1200,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-table-320.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-table-320.png",
       "page": "articles/referral-comparison/",
       "width": 320,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-table-393.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-table-393.png",
       "page": "articles/referral-comparison/",
       "width": 393,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-top-1200.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-top-1200.png",
       "page": "articles/referral-comparison/",
       "width": 1200,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-top-320.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-top-320.png",
       "page": "articles/referral-comparison/",
       "width": 320,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
     },
     {
-      "path": ".review-artifacts/g106-referral-comparison/new-top-393.png",
+      "path": ".review-artifacts/g106-referral-comparison/new-after-top-393.png",
       "page": "articles/referral-comparison/",
       "width": 393,
       "state": "SOURCE_SHA",
       "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-cases-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-cases-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-cases-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-full-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "前回SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-full-375.png",
+      "page": "articles/referral-comparison/",
+      "width": 375,
+      "state": "前回SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-full-768.png",
+      "page": "articles/referral-comparison/",
+      "width": 768,
+      "state": "前回SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-map-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-map-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-map-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-table-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-table-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-table-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-top-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-top-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-before-top-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "前回SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-compare-1200.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-compare-320.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-compare-393.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-cta-1200.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-cta-320.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-cta-393.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-faq4-393.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-full-1200.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-full-375.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 375,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-after-full-768.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 768,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-compare-1200.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 1200,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-compare-320.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 320,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-compare-393.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 393,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-cta-1200.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 1200,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-cta-320.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 320,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-cta-393.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 393,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-faq4-393.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 393,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-full-1200.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 1200,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-full-375.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 375,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/recontract-before-full-768.png",
+      "page": "articles/rakuten-recontract/",
+      "width": 768,
+      "state": "変更前（開始mainと同じ内容）",
+      "range": "ページ全体"
     }
   ],
   "checked": [
-    "320・375・390・393・414・430・768・1200pxで横はみ出し、金額の改行分割、表の欠けなし（新記事は文字130%・200%も）",
-    "ボタンの左右余白が一致",
-    "ページ内移動で見出しが固定ヘッダーに隠れない（393・1200px）",
-    "Tab移動・フォーカス枠・FAQのEnter/Space操作",
-    "計測リンク5件のcta_viewとクリックが各1回、別種0回（393・1200px、外部送信は遮断）",
-    "静的テスト7本とvalidate-content、git diff --check"
+    "新記事：320・375・390・393・414・430・768・1200pxで横はみ出し、金額の改行分割、表の欠けなし（文字130%・200%も）",
+    "再契約記事：同じ8幅でページ全体の横はみ出しなし。比較表の枠内スクロールは変更前からの仕様",
+    "ページ内移動、Tab操作、フォーカス枠、FAQ操作（新記事、393・1200px）",
+    "新記事と紹介ガイドの計測リンク5件はcta_view 1回・クリック1回・別種0回。再契約記事の計測リンク14件はクリック1回で、送信内容は修正前と同一",
+    "静的テスト7本、validate-content、git diff --check"
   ],
   "notes": [
     "WebKit（iPhoneのSafari相当）は作業環境にないため未確認",
-    "-before- の画像は開始mainを同じ条件で撮影",
-    "既存の記事一覧（390〜430px）で実績記事名の「2,199ポイント」、紹介ガイド（320px）で「23:59」が行をまたぐ。どちらも変更前からある文言で、今回は変更していない"
+    "new-before は前回SOURCE_SHA、recontract・guide・listのbeforeは開始mainと同じ内容",
+    "記事一覧（390〜430px）の「2,199ポイント」、紹介ガイド（320px）の「23:59」、再契約記事（414px）の「3,850円」が行をまたぐ。いずれも変更前からあり、今回は変更していない"
   ]
 }

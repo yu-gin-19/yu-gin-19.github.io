@@ -85,7 +85,8 @@ const tests = {
     assert.match(offer, /does not guarantee points/);
   },
   '広告と利益関係の開示がある'() {
-    assert.match(en, /<aside class="disclosure-banner"[\s\S]*?<strong>Ad<\/strong>[\s\S]*?I may receive a reward/);
+    assert.match(en, /<aside class="disclosure-banner"[\s\S]*?<strong>Ad<\/strong> \| A Rakuten Group employee's personal site<\/div>/);
+    assert.match(en, /<p class="referral-offer__note">Ad \|[^<]*not an official Rakuten Mobile website[^<]*I may receive a reward[^<]*<\/p>\s*<a class="btn-primary/);
     assert.match(en, /<footer[\s\S]*?Ad \|[\s\S]*?may both receive a reward/);
   },
   '英語版のリンクにUTMを付けない'() {

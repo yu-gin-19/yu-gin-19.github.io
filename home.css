@@ -195,10 +195,7 @@
 .hm .footer { color: #b5b5b5; }
 
 @media (max-width: 350px) {
-  .hm .header-inner { padding-left: 12px; padding-right: 12px; }
   .hm .site-logo { gap: 5px; }
-  .hm .lang-switch { margin-left: 4px; }
-  .hm .lang-switch__item { padding: 0 3px; }
 }
 @media (min-width: 681px) {
   .hm-sec { padding: 60px 0; }

@@ -1341,34 +1341,75 @@ th.highlight, td.highlight {
 /* header-inner--lang を付けたヘッダーだけに効く。他ページのヘッダーには影響しない */
 .header-inner--lang .site-logo { margin-right: auto; }
 
-.lang-switch {
+/* details なので、JavaScriptが動かなくても開閉できる。外側タップとEscで閉じる動きは components/lang-menu.js */
+.lang-switch { position: relative; flex: none; order: 1; margin-left: 24px; }
+
+.lang-switch__btn {
   display: flex;
-  order: 1;
-  margin-left: 16px;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a1a1a;
+  white-space: nowrap;
+  list-style: none;
+  cursor: pointer;
 }
+.lang-switch__btn::-webkit-details-marker { display: none; }
+@media (hover: hover) {
+  .lang-switch__btn:hover { color: var(--color-primary-dark); }
+}
+
+.lang-switch svg { flex: none; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.lang-switch__globe { width: 18px; height: 18px; stroke-width: 1.7; }
+.lang-switch__arrow { width: 11px; height: 11px; stroke-width: 2; }
+.lang-switch[open] .lang-switch__arrow { transform: rotate(180deg); }
+
+.lang-switch__list {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 1;
+  min-width: 176px;
+  max-height: calc(100vh - 72px);
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #767676;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(60, 20, 40, .18);
+  list-style: none;
+}
+.lang-switch__list li + li { border-top: 1px solid #eee; }
 
 .lang-switch__item {
   display: flex;
   align-items: center;
-  justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
-  padding: 0 6px;
-  font-size: 13px;
+  min-height: 48px;
+  padding: 0 16px 0 38px;
+  font-size: 15px;
   font-weight: 600;
-  line-height: 1.2;
-  color: #444;
+  line-height: 1.3;
+  color: #1a1a1a;
+  text-decoration: none;
   white-space: nowrap;
 }
+a.lang-switch__item:hover { color: var(--color-primary-dark); text-decoration: underline; text-underline-offset: 4px; }
+a.lang-switch__item:focus-visible { outline-offset: -4px; }
 
-a.lang-switch__item { text-decoration: underline; text-underline-offset: 4px; }
-a.lang-switch__item:hover { color: var(--color-primary); }
-
-/* 表示中の言語は太字と下線（帯）で示し、色だけに頼らない */
-.lang-switch__item[aria-current] {
-  color: #1a1a1a;
-  font-weight: 800;
-  box-shadow: inset 0 -3px 0 var(--color-primary);
+/* 表示中の言語はチェック印と太字で示し、色だけに頼らない */
+.lang-switch__item[aria-current] { position: relative; background: var(--color-primary-bg); font-weight: 800; }
+.lang-switch__item[aria-current]::before {
+  content: "";
+  position: absolute;
+  left: 17px;
+  width: 6px;
+  height: 11px;
+  margin-top: -3px;
+  border: solid var(--color-primary-dark);
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg);
 }
 
 @media (min-width: 601px) {
@@ -1376,17 +1417,20 @@ a.lang-switch__item:hover { color: var(--color-primary); }
 }
 
 @media (min-width: 601px) and (max-width: 760px) {
-  /* 3言語とメニューは1行に収まらないため、メニューを2行目に送る */
+  /* サイト名・言語・メニューは1行に収まらないため、メニューを2行目に送る */
   .header-inner--lang { flex-wrap: wrap; }
   .header-inner--lang .lang-switch { order: 0; }
   .header-inner--lang .site-nav { width: 100%; padding: 4px 0 6px; }
+  html:has(.header-inner--lang) { scroll-padding-top: 96px; }
 }
 
 @media (max-width: 600px) {
   .header-inner--lang { flex-flow: row wrap; align-items: center; padding-top: 0; }
-  .header-inner--lang .site-logo { width: auto; padding: 8px 0 0; }
-  /* サイト名の右に収まらない幅では、言語切り替えが次の行へ折り返す */
-  .header-inner--lang .lang-switch { order: 0; margin-left: -6px; }
-  /* 折り返したヘッダーの高さ（最大125px前後）で見出しが隠れないようにする */
-  html:has(.header-inner--lang) { scroll-padding-top: 136px; }
+  .header-inner--lang .site-logo { width: auto; padding: 0; }
+  /* 文字の拡大で折り返したときも右端に置き、一覧が画面の左へはみ出さないようにする */
+  .header-inner--lang .lang-switch { order: 0; margin-left: auto; padding-left: 6px; }
+}
+
+@media (max-width: 350px) {
+  .header-inner--lang { padding-left: 12px; padding-right: 12px; }
 }

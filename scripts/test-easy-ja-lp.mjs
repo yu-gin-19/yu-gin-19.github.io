@@ -30,9 +30,11 @@ const tests = {
   '3ページの言語切り替えが同じ並びで、現在の言語だけリンクではない'() {
     const langs = [['/', '日本語'], ['/en/', 'English'], ['/easy-ja/', 'やさしい日本語']];
     for (const [file, self] of [['index.html', '/'], ['en/index.html', '/en/'], ['easy-ja/index.html', '/easy-ja/']]) {
-      const group = read(file).match(/<div class="lang-switch"[\s\S]*?<\/div>/)[0];
-      const items = [...group.matchAll(/<(a|span) ([^>]*)>([^<]*)<\/\1>/g)];
+      const group = read(file).match(/<details class="lang-switch"[\s\S]*?<\/details>/)[0];
+      const items = [...group.matchAll(/<(a|span) (class="lang-switch__item"[^>]*)>([^<]*)<\/\1>/g)];
       assert.deepEqual(items.map((m) => m[3]), langs.map((l) => l[1]), file);
+      const label = group.match(/<span>([^<]*)<\/span><svg class="lang-switch__arrow"/)[1];
+      assert.equal(label, langs.find((l) => l[0] === self)[1], file);
       items.forEach((m, i) => {
         const current = langs[i][0] === self;
         assert.equal(m[1], current ? 'span' : 'a', file);
@@ -91,7 +93,9 @@ const tests = {
     for (const s of ['1,078円', '2,178円', '3,278円', '14,000ポイント', '13,000ポイント', '23時59分', '10秒以上', '4か月後', '7日以内']) {
       assert.ok(body.includes(s), s);
     }
-    assert.match(page, /<aside class="disclosure-banner"[\s\S]*?<strong>PR<\/strong>[\s\S]*?特典が入ることがあります/);
+    const banner = /<aside class="disclosure-banner"[\s\S]*?<\/aside>/;
+    assert.equal(text(page.match(banner)[0]), text(read('index.html').match(banner)[0]));
+    assert.match(page, /<div class="ej-cta">\s*<p[^>]*>PR｜[^<]*公式サイトではありません[^<]*私にも特典が入ることがあります/);
     assert.match(page, /<footer[\s\S]*?PR｜[\s\S]*?両方に特典/);
   },
   '質問の構造化データが本文と一致する'() {

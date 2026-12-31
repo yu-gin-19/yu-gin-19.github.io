@@ -1,7 +1,7 @@
 /* やさしい日本語版（/easy-ja/）専用。共通の部品・配色は /style.css を使い、すべて .ej の中に限定する */
 .ej { --ej-deep: var(--color-primary-dark); --ej-line: #ead3df; --ej-pale: #fff4fa; --ej-ink2: #555; font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
 .ej-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.ej .disclosure-banner { padding: 7px 0; line-height: 1.55; }
+.ej .disclosure-banner { padding: 6px 0; font-size: 13px; }
 .ej-narrow { max-width: 700px; }
 .ej main p + p, .ej main ul + p, .ej main dl + p { margin-top: 10px; }
 .ej main .ej-small { font-size: 14px; line-height: 1.7; color: var(--ej-ink2); }
@@ -105,6 +105,7 @@
 .ej main .ej-data { margin-top: 18px; padding: 12px 14px; background: #f6f4f5; font-size: 14px; line-height: 1.7; }
 .ej-data strong { display: block; }
 .ej-cta { display: flex; flex-direction: column; align-items: center; margin-top: 24px; text-align: center; }
+.ej-cta .ej-cta__pr { margin-bottom: 12px; }
 .ej-cta .btn-primary + p { margin: 8px 0 6px; }
 
 /* 困ったとき */

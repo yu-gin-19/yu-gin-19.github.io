@@ -31,9 +31,10 @@ const tests = {
     const langs = [['/', '日本語'], ['/en/', 'English'], ['/easy-ja/', 'やさしい日本語']];
     for (const [file, self] of [['index.html', '/'], ['en/index.html', '/en/'], ['easy-ja/index.html', '/easy-ja/']]) {
       const group = read(file).match(/<details class="lang-switch"[\s\S]*?<\/details>/)[0];
+      assert.match(read(file), /class="site-logo"[^>]*><img class="site-logo__face" src="\/?images\/header-avatar\.webp" alt=""/, file);
       const items = [...group.matchAll(/<(a|span) (class="lang-switch__item"[^>]*)>([^<]*)<\/\1>/g)];
       assert.deepEqual(items.map((m) => m[3]), langs.map((l) => l[1]), file);
-      const label = group.match(/<span>([^<]*)<\/span><svg class="lang-switch__arrow"/)[1];
+      const label = text(group.match(/<\/span>(<span>[\s\S]*?<\/span>)<svg class="lang-switch__arrow"/)[1]);
       assert.equal(label, langs.find((l) => l[0] === self)[1], file);
       items.forEach((m, i) => {
         const current = langs[i][0] === self;

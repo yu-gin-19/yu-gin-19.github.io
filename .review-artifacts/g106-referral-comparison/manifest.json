@@ -1,0 +1,288 @@
+{
+  "repository": "yu-gin-19/yu-gin-19.github.io",
+  "branch": "claude/g106-referral-comparison",
+  "base_main_sha": "8a5dfa7b5687917971f2a77e6936c5c5fb678550",
+  "source_sha": "0784faa0c6c1056db9a17296939feec304f0f27d",
+  "target_pages": [
+    "articles/referral-comparison/index.html",
+    "articles/campaign-guide/index.html",
+    "articles/index.html"
+  ],
+  "viewports": [
+    "320x700",
+    "375x812",
+    "393x852",
+    "768x1024",
+    "1200x900"
+  ],
+  "captured_at": "2026-12-31 16:26 JST",
+  "browser": "Chromium（Playwright）",
+  "font": "Noto Sans CJK JP（英数字は代替のLiberation Sans）",
+  "images": [
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-after-1200.png",
+      "page": "articles/campaign-guide/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-after-393.png",
+      "page": "articles/campaign-guide/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-after-full-1200.png",
+      "page": "articles/campaign-guide/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-after-full-375.png",
+      "page": "articles/campaign-guide/",
+      "width": 375,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-after-full-768.png",
+      "page": "articles/campaign-guide/",
+      "width": 768,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-before-1200.png",
+      "page": "articles/campaign-guide/",
+      "width": 1200,
+      "state": "変更前（開始main）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-before-393.png",
+      "page": "articles/campaign-guide/",
+      "width": 393,
+      "state": "変更前（開始main）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-before-full-1200.png",
+      "page": "articles/campaign-guide/",
+      "width": 1200,
+      "state": "変更前（開始main）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-before-full-375.png",
+      "page": "articles/campaign-guide/",
+      "width": 375,
+      "state": "変更前（開始main）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/guide-before-full-768.png",
+      "page": "articles/campaign-guide/",
+      "width": 768,
+      "state": "変更前（開始main）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-after-1200.png",
+      "page": "articles/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-after-393.png",
+      "page": "articles/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-after-full-1200.png",
+      "page": "articles/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-after-full-375.png",
+      "page": "articles/",
+      "width": 375,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-after-full-768.png",
+      "page": "articles/",
+      "width": 768,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-before-1200.png",
+      "page": "articles/",
+      "width": 1200,
+      "state": "変更前（開始main）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-before-393.png",
+      "page": "articles/",
+      "width": 393,
+      "state": "変更前（開始main）",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-before-full-1200.png",
+      "page": "articles/",
+      "width": 1200,
+      "state": "変更前（開始main）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-before-full-375.png",
+      "page": "articles/",
+      "width": 375,
+      "state": "変更前（開始main）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/list-before-full-768.png",
+      "page": "articles/",
+      "width": 768,
+      "state": "変更前（開始main）",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-cta-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-cta-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-cta-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-faq-open-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-full-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-full-375.png",
+      "page": "articles/referral-comparison/",
+      "width": 375,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-full-768.png",
+      "page": "articles/referral-comparison/",
+      "width": 768,
+      "state": "SOURCE_SHA",
+      "range": "ページ全体"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-map-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-map-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-map-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-table-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-table-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-table-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-top-1200.png",
+      "page": "articles/referral-comparison/",
+      "width": 1200,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-top-320.png",
+      "page": "articles/referral-comparison/",
+      "width": 320,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    },
+    {
+      "path": ".review-artifacts/g106-referral-comparison/new-top-393.png",
+      "page": "articles/referral-comparison/",
+      "width": 393,
+      "state": "SOURCE_SHA",
+      "range": "拡大・一部"
+    }
+  ],
+  "checked": [
+    "320・375・390・393・414・430・768・1200pxで横はみ出し、金額の改行分割、表の欠けなし（新記事は文字130%・200%も）",
+    "ボタンの左右余白が一致",
+    "ページ内移動で見出しが固定ヘッダーに隠れない（393・1200px）",
+    "Tab移動・フォーカス枠・FAQのEnter/Space操作",
+    "計測リンク5件のcta_viewとクリックが各1回、別種0回（393・1200px、外部送信は遮断）",
+    "静的テスト7本とvalidate-content、git diff --check"
+  ],
+  "notes": [
+    "WebKit（iPhoneのSafari相当）は作業環境にないため未確認",
+    "-before- の画像は開始mainを同じ条件で撮影",
+    "既存の記事一覧（390〜430px）で実績記事名の「2,199ポイント」、紹介ガイド（320px）で「23:59」が行をまたぐ。どちらも変更前からある文言で、今回は変更していない"
+  ]
+}

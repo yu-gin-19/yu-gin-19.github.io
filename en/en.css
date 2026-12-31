@@ -1,5 +1,8 @@
 /* 英語版LP（/en/）専用。共通の部品・配色は /style.css を使い、ここでは英語版だけの図解と調整を定義する */
 
+/* 広告表記の帯：余白を日本語トップとそろえる */
+.disclosure-banner { padding: 6px 0; }
+
 .en-sr {
   position: absolute;
   width: 1px;

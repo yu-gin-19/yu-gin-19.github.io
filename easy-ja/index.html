@@ -34,6 +34,7 @@
     gtag('config', 'G-W82F5QSC9N');
   </script>
   <script src="/components/cta-tracking.js"></script>
+  <script src="/components/lang-menu.js" defer></script>
   <link rel="stylesheet" href="/style.css" />
   <link rel="stylesheet" href="/easy-ja/easy-ja.css" />
   <!-- FAQ構造化データ（本文の質問と同じ文言にする） -->
@@ -78,15 +79,19 @@
   <header class="site-header">
     <div class="container header-inner header-inner--lang">
       <a href="/easy-ja/" class="site-logo">楽天社員の損しない選び方</a>
-      <div class="lang-switch" role="group" aria-label="言語 / Language">
-        <a class="lang-switch__item" href="/"
-           data-cta-id="easy-ja-header-ja" data-cta-kind="internal" data-cta-page-type="easy-ja" data-cta-position="header" data-cta-destination="home"
-           onclick="trackCta('journey_click', {'page_type': 'easy-ja', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'home', cta_id:'easy-ja-header-ja', cta_kind:'internal'})">日本語</a>
-        <a class="lang-switch__item" href="/en/" lang="en" hreflang="en"
-           data-cta-id="easy-ja-header-en" data-cta-kind="internal" data-cta-page-type="easy-ja" data-cta-position="header" data-cta-destination="en"
-           onclick="trackCta('journey_click', {'page_type': 'easy-ja', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'en', cta_id:'easy-ja-header-en', cta_kind:'internal'})">English</a>
-        <span class="lang-switch__item" aria-current="true">やさしい日本語</span>
-      </div>
+      <!-- 言語を増やすときは、3ページの一覧に <li> を1つ足す -->
+      <details class="lang-switch">
+        <summary class="lang-switch__btn"><svg class="lang-switch__globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span class="ej-sr">言語 / Language: </span><span>やさしい日本語</span><svg class="lang-switch__arrow" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4"/></svg></summary>
+        <ul class="lang-switch__list">
+          <li><a class="lang-switch__item" href="/"
+              data-cta-id="easy-ja-header-ja" data-cta-kind="internal" data-cta-page-type="easy-ja" data-cta-position="header" data-cta-destination="home"
+              onclick="trackCta('journey_click', {'page_type': 'easy-ja', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'home', cta_id:'easy-ja-header-ja', cta_kind:'internal'})">日本語</a></li>
+          <li><a class="lang-switch__item" href="/en/" lang="en" hreflang="en"
+              data-cta-id="easy-ja-header-en" data-cta-kind="internal" data-cta-page-type="easy-ja" data-cta-position="header" data-cta-destination="en"
+              onclick="trackCta('journey_click', {'page_type': 'easy-ja', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'en', cta_id:'easy-ja-header-en', cta_kind:'internal'})">English</a></li>
+          <li><span class="lang-switch__item" aria-current="true">やさしい日本語</span></li>
+        </ul>
+      </details>
       <nav class="site-nav" aria-label="ページの中の移動">
         <a href="#prepare">用意するもの</a>
         <a href="#steps">手順</a>
@@ -97,7 +102,7 @@
   </header>
 
   <aside class="disclosure-banner" aria-label="広告・運営者情報">
-    <div class="container"><strong>PR</strong>｜楽天グループの社員が、個人で作ったページです。楽天モバイルの公式サイトではありません。紹介リンクから申しこむと、私にも特典が入ることがあります。</div>
+    <div class="container"><strong>PR</strong>｜楽天グループ社員が個人で運営</div>
   </aside>
 
   <main id="main-content">
@@ -271,6 +276,7 @@
         <p class="ej-data"><strong>「データタイプ」について</strong>電話がついていないプランです。2026年3月5日から、新しい申しこみは止まっています。紹介の条件は1〜3で、4の電話はいりません。上のポイントの数ともらえる時期は、データタイプのものではありません。<a href="https://network.mobile.rakuten.co.jp/fee/saikyo-plan/data-type/" target="_blank" rel="noopener noreferrer">データタイプの公式ページ<span class="ej-sr">（新しいタブで開きます）</span></a></p>
 
         <div class="ej-cta">
+          <p class="ej-small ej-cta__pr">PR｜楽天グループの社員が、個人で作ったページです。楽天モバイルの公式サイトではありません。紹介リンクから申しこむと、私にも特典が入ることがあります。</p>
           <a class="btn-primary" href="https://r10.to/h5zkrv" target="_blank" rel="noopener noreferrer"
              data-cta-id="easy-ja-referral-login" data-cta-kind="referral" data-cta-page-type="easy-ja" data-cta-position="referral" data-cta-destination="employee_referral"
              onclick="trackCta('referral_cta_click', {'page_type': 'easy-ja', 'cta_position': 'referral', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'easy-ja-referral-login', cta_kind:'referral', destination:'employee_referral'})">社員の紹介ページで<wbr>ログインする<span class="ej-sr">（新しいタブで開きます）</span></a>

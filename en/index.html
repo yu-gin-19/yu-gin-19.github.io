@@ -34,6 +34,7 @@
     gtag('config', 'G-W82F5QSC9N');
   </script>
   <script src="/components/cta-tracking.js"></script>
+  <script src="/components/lang-menu.js" defer></script>
   <link rel="stylesheet" href="/style.css" />
   <link rel="stylesheet" href="/en/en.css" />
   <!-- FAQ構造化データ（本文のFAQと同じ文言にする） -->
@@ -118,15 +119,19 @@
   <header class="site-header">
     <div class="container header-inner header-inner--lang">
       <a href="/en/" class="site-logo" lang="ja">楽天社員の損しない選び方</a>
-      <div class="lang-switch" role="group" aria-label="Language / 言語">
-        <a class="lang-switch__item" href="/" lang="ja" hreflang="ja"
-           data-cta-id="en-header-ja" data-cta-kind="internal" data-cta-page-type="en" data-cta-position="header" data-cta-destination="home"
-           onclick="trackCta('journey_click', {'page_type': 'en', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'home', cta_id:'en-header-ja', cta_kind:'internal'})">日本語</a>
-        <span class="lang-switch__item" aria-current="true">English</span>
-        <a class="lang-switch__item" href="/easy-ja/" lang="ja"
-           data-cta-id="en-header-easy-ja" data-cta-kind="internal" data-cta-page-type="en" data-cta-position="header" data-cta-destination="easy-ja"
-           onclick="trackCta('journey_click', {'page_type': 'en', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'easy-ja', cta_id:'en-header-easy-ja', cta_kind:'internal'})">やさしい日本語</a>
-      </div>
+      <!-- 言語を増やすときは、3ページの一覧に <li> を1つ足す -->
+      <details class="lang-switch">
+        <summary class="lang-switch__btn"><svg class="lang-switch__globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span class="en-sr">Language / 言語: </span><span>English</span><svg class="lang-switch__arrow" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4"/></svg></summary>
+        <ul class="lang-switch__list">
+          <li><a class="lang-switch__item" href="/" lang="ja" hreflang="ja"
+              data-cta-id="en-header-ja" data-cta-kind="internal" data-cta-page-type="en" data-cta-position="header" data-cta-destination="home"
+              onclick="trackCta('journey_click', {'page_type': 'en', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'home', cta_id:'en-header-ja', cta_kind:'internal'})">日本語</a></li>
+          <li><span class="lang-switch__item" aria-current="true">English</span></li>
+          <li><a class="lang-switch__item" href="/easy-ja/" lang="ja"
+              data-cta-id="en-header-easy-ja" data-cta-kind="internal" data-cta-page-type="en" data-cta-position="header" data-cta-destination="easy-ja"
+              onclick="trackCta('journey_click', {'page_type': 'en', 'cta_position': 'header', 'reader_stage': 'explore', 'destination': 'easy-ja', cta_id:'en-header-easy-ja', cta_kind:'internal'})">やさしい日本語</a></li>
+        </ul>
+      </details>
       <nav class="site-nav" aria-label="Page sections">
         <a href="#costs">Costs</a>
         <a href="#checklist">Checklist</a>
@@ -137,7 +142,7 @@
   </header>
 
   <aside class="disclosure-banner" aria-label="Advertising disclosure">
-    <div class="container"><strong>Ad</strong> | I work for Rakuten Group. This is my personal guide, not an official Rakuten Mobile website. I may receive a reward if you sign up through my referral link.</div>
+    <div class="container"><strong>Ad</strong> | A Rakuten Group employee's personal site</div>
   </aside>
 
   <main id="main-content">
@@ -361,6 +366,7 @@
       <div class="referral-offer" id="referral-login">
         <p class="referral-offer__title">Log in before you apply</p>
         <p class="referral-offer__note">Log in through the employee referral link before you apply. Use the same Rakuten ID for your application. Logging in alone does not guarantee points. Most other campaigns cannot be combined with this one, and conditions can change.</p>
+        <p class="referral-offer__note">Ad | I work for Rakuten Group. This is my personal guide, not an official Rakuten Mobile website. I may receive a reward if you sign up through my referral link.</p>
         <a class="btn-primary referral-offer__btn" href="https://r10.to/h5zkrv" target="_blank" rel="noopener noreferrer"
            data-cta-id="en-referral-login" data-cta-kind="referral" data-cta-page-type="en" data-cta-position="referral" data-cta-destination="employee_referral"
            onclick="trackCta('referral_cta_click', {'page_type': 'en', 'cta_position': 'referral', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'en-referral-login', cta_kind:'referral', destination:'employee_referral'})">Log in with a Rakuten ID<span class="en-sr"> (opens in a new tab)</span></a>

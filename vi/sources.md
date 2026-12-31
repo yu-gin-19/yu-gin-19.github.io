@@ -17,6 +17,8 @@
 | 名義の一致、予約番号の要否、Webは7日以上・店は有効期間内、申込画面の選択肢 | 名義が異なる場合は今の会社で変更。変更できない場合は転入後に譲渡（ショップでは同時に手続き可） | https://network.mobile.rakuten.co.jp/guide/mnp/ |
 | 紹介の4条件・期限・特典額・時期・有効期限・対象外 | キャンペーンコード2162の規約（詳細は `articles/campaign-guide/sources.md` のR1） | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
 | データタイプの新規受付停止、既存の利用者は継続可 | 2026年3月5日から新規申し込みの受付を一時停止。再開は改めて案内。お知らせ一覧（全16ページ）に再開の案内なし | https://network.mobile.rakuten.co.jp/information/news/service/3652/ |
+| データタイプの紹介：対象、通話条件は不要、特典額と進呈時期は公式の紹介ページで確認 | 規約2162で特典付与の対象、通話条件は不要。特典額・進呈時期の欄は「Rakuten最強プラン」「Rakuten最強U-NEXT」の申し込み分だけを記載し、データタイプ分の記載はない。「適用されない」とも書かれていないため、断定せず確認を案内 | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
+| 未払いがある場合、進呈前に退会した場合は対象外 | 料金を支払期限までに払わず、未納・未払いが発生した場合／ポイント進呈までに楽天会員から退会している場合 | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
 | 公式サイトの「Language」でベトナム語を選べる、日本語が優先 | 言語の選択肢にTiếng Việt。翻訳と日本語に差がある場合は日本語版が優先。一部の機能や案内は選んだ言語で使えないことがある | https://network.mobile.rakuten.co.jp/en/guide/procedure/ |
 | 英語の電話相談 | 0800-805-0805、9:00〜17:00、年中無休、通訳を入れた三者通話の場合あり（通訳無料） | https://network.mobile.rakuten.co.jp/en/campaign/referral/ |
 | 店の英語の対応 | 重要事項説明・申込書などを英語で用意 | https://network.mobile.rakuten.co.jp/en/shop/ |
@@ -40,3 +42,7 @@
 - 図解と区画の見た目は `easy-ja/easy-ja.css` を共用。変更すると両方のページに影響する。
 - 同じ情報を持つページ：トップ、`en/`、`easy-ja/`、`articles/campaign-guide/`、`articles/how-to-switch/`。
 - 検査：`node scripts/test-vi-lp.mjs`、`node scripts/test-easy-ja-lp.mjs`、`node scripts/test-en-lp.mjs`、`node scripts/validate-content.mjs`。
+
+## 改訂履歴
+
+- 2026年12月31日（PR #58レビュー対応）：規約2162・お知らせ3652・データタイプのページを再取得し、原文に変更がないことを確認。データタイプの特典額・進呈時期を「適用されない」とした文を、公式の紹介ページで確認する案内に変更。料金の支払いに関する対象外の文を「未払いの料金が残っている」に変更。

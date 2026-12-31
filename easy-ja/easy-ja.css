@@ -1,0 +1,152 @@
+/* やさしい日本語版（/easy-ja/）専用。共通の部品・配色は /style.css を使い、すべて .ej の中に限定する */
+.ej { --ej-deep: var(--color-primary-dark); --ej-line: #ead3df; --ej-pale: #fff4fa; --ej-ink2: #555; font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.ej-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ej .disclosure-banner { padding: 7px 0; line-height: 1.55; }
+.ej-narrow { max-width: 700px; }
+.ej main p + p, .ej main ul + p, .ej main dl + p { margin-top: 10px; }
+.ej main .ej-small { font-size: 14px; line-height: 1.7; color: var(--ej-ink2); }
+.ej main a:where(:not(.btn-primary, .ej-line-btn)) { color: var(--ej-deep); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.ej h1, .ej h2, .ej h3 { word-break: keep-all; }
+.ej-textlink { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.ej .btn-primary { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 420px; min-height: 56px; padding: 12px 24px; text-align: center; }
+
+/* 見出しと区画 */
+.ej-sec { padding: 48px 0; }
+.ej-sec--gray { background: #f6f4f5; }
+.ej-sec h2 { margin-bottom: 18px; font-size: clamp(23px, 3.6vw, 30px); font-weight: 900; line-height: 1.4; }
+.ej-sec h3 { font-size: 18px; font-weight: 800; line-height: 1.5; }
+
+/* 冒頭 */
+.ej-hero { padding: 16px 0 24px; background: #fef0f0; }
+.ej-hero__grid { display: grid; gap: 14px; }
+.ej-hero h1 { margin-bottom: 6px; font-size: clamp(25px, 7.4vw, 40px); font-weight: 900; line-height: 1.3; }
+.ej-hero p { font-size: 15px; line-height: 1.65; }
+.ej-price h2 { font-size: 18px; font-weight: 800; line-height: 1.5; }
+.ej-price table { margin: 8px 0; background: #fff; border-top: 2px solid #1a1a1a; }
+.ej-price th, .ej-price td { padding: 7px 12px; border: 0; border-bottom: 1px solid var(--ej-line); line-height: 1.4; text-align: left; }
+.ej-price thead th { background: #fff; font-size: 13px; }
+.ej-price th small { font-weight: 400; }
+.ej-price tbody th { font-size: 15px; font-weight: 700; word-break: keep-all; }
+.ej-price th:last-child, .ej-price td { width: 1%; text-align: right; }
+.ej-price thead th small { display: block; white-space: nowrap; }
+.ej-price td { font-size: 24px; font-weight: 900; font-variant-numeric: tabular-nums; background: #fff4fa; }
+.ej-price tr:nth-child(2) td { background: #ffe0f3; }
+.ej-price tr:nth-child(3) td { background: #ffc7e7; }
+.ej-price td small, .ej-offer td small { margin-left: 2px; font-size: 14px; }
+.ej main .ej-price .ej-small { font-size: 13px; line-height: 1.6; }
+.ej-hero__go { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+
+/* 用意するもの */
+.ej-items { list-style: none; border-top: 2px solid #1a1a1a; }
+.ej-items > li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 0 14px; padding: 22px 0; border-bottom: 1px solid #ddd; }
+.ej-items h3 { font-size: 20px; margin-bottom: 4px; }
+.ej-ico { width: 48px; height: 48px; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.ej-ico .l { stroke: #1a1a1a; stroke-width: 2; }
+.ej-ico .t { fill: #fdeaf4; }
+.ej-ico .a { fill: var(--color-primary); }
+.ej-ticks { list-style: none; margin: 8px 0; }
+.ej-ticks li { position: relative; padding: 4px 0 4px 26px; }
+.ej-ticks li::before { content: ""; position: absolute; left: 3px; top: 11px; width: 14px; height: 7px; border: solid var(--ej-deep); border-width: 0 0 3px 3px; transform: rotate(-45deg); }
+.ej-ways { margin: 14px 0; border-left: 4px solid var(--ej-line); }
+.ej-ways > div { padding: 2px 0 2px 14px; }
+.ej-ways > div + div { margin-top: 10px; }
+.ej-ways dt { font-weight: 800; }
+.ej-also { margin-top: 24px; }
+.ej-also ul { margin-top: 6px; padding-left: 1.3em; }
+.ej-also li + li { margin-top: 6px; }
+
+/* 予約番号の有無 */
+.ej-routes { display: grid; gap: 12px; margin: 18px 0; }
+.ej-routes > div { padding: 16px 18px; background: #fff; border-top: 4px solid var(--ej-deep); }
+.ej-routes > div + div { border-top-color: #8a6d1a; }
+.ej-routes ul { margin: 6px 0 0; padding-left: 1.3em; }
+.ej-carriers { font-weight: 700; }
+.ej-next { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.ej main .ej-sec .ej-next { margin-top: 22px; }
+.ej-line-btn { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 420px; min-height: 52px; padding: 10px 20px; border: 2px solid var(--ej-deep); border-radius: 50px; background: #fff; color: var(--ej-deep); font-weight: 700; text-decoration: none; }
+.ej-line-btn:hover { background: var(--ej-pale); }
+
+/* 紹介の手順 */
+.ej-first { padding-left: 14px; border-left: 4px solid var(--ej-deep); }
+.ej-first strong { display: block; font-size: 18px; line-height: 1.6; }
+.ej-steps { list-style: none; counter-reset: s; margin: 22px 0 28px; }
+.ej-steps li { counter-increment: s; position: relative; padding: 0 0 20px 50px; }
+.ej-steps li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 38px; bottom: 4px; width: 2px; background: var(--ej-line); }
+.ej-steps li::before { content: counter(s); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%; background: var(--ej-deep); color: #fff; font-size: 18px; font-weight: 900; line-height: 34px; text-align: center; }
+
+/* 期限：始まりと終わりを両端に置き、その間を1本の矢印でつなぐ（途中の月を待つと読ませない） */
+.ej-due { padding: 20px 18px; background: #fff8e6; }
+.ej-due h3 { font-size: 20px; }
+.ej-due .ej-due__ex { margin-top: 14px; font-size: 14px; font-weight: 700; }
+.ej-due ol { list-style: none; display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "start end" "go go"; gap: 8px 16px; margin: 6px 0 10px; }
+.ej-due li { padding: 10px 6px; text-align: center; line-height: 1.4; }
+.ej-due li b { display: block; font-size: clamp(17px, 5vw, 22px); font-weight: 900; }
+.ej-due li span { font-size: 14px; word-break: keep-all; }
+.ej-due__start { grid-area: start; background: #fff; border: 1px solid #d9c27a; }
+.ej-due__end { grid-area: end; background: #4a3a05; color: #fff; }
+.ej-due .ej-due__go { grid-area: go; padding: 12px 34px 12px 14px; background: #f3d97c; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 50%, calc(100% - 26px) 100%, 0 100%); }
+.ej-due .ej-due__go b { font-size: 16px; word-break: keep-all; }
+
+/* 特典・条件・紹介ボタンを1つの枠にまとめる */
+.ej-offer { margin-top: 28px; padding: 22px 16px 20px; border: 3px solid var(--ej-deep); border-radius: 14px; }
+.ej-offer h3 { font-size: 20px; }
+.ej-offer ul + h3 { margin-top: 26px; }
+.ej-offer table { margin: 8px 0 14px; font-size: 16px; border-top: 2px solid #1a1a1a; }
+.ej-offer tbody th, .ej-offer td { padding: 10px 6px; border: 0; border-bottom: 1px solid var(--ej-line); line-height: 1.45; }
+.ej-offer tbody th { font-size: 15px; font-weight: 700; text-align: left; word-break: keep-all; }
+.ej-offer td { width: 1%; font-size: 26px; font-weight: 900; color: var(--ej-deep); text-align: right; font-variant-numeric: tabular-nums; }
+.ej-notes { padding-left: 1.3em; font-size: 15px; }
+.ej-notes li + li { margin-top: 6px; }
+.ej-ng { list-style: none; margin-top: 6px; font-size: 15px; }
+.ej-ng li { position: relative; padding: 9px 0 9px 28px; border-bottom: 1px solid #e6e6e6; }
+.ej-ng li::before, .ej-ng li::after { content: ""; position: absolute; left: 3px; top: 21px; width: 16px; height: 3px; background: #8a6d1a; transform: rotate(45deg); }
+.ej-ng li::after { transform: rotate(-45deg); }
+.ej-ng small { display: block; font-size: 14px; color: var(--ej-ink2); }
+.ej main .ej-data { margin-top: 18px; padding: 12px 14px; background: #f6f4f5; font-size: 14px; line-height: 1.7; }
+.ej-data strong { display: block; }
+.ej-cta { display: flex; flex-direction: column; align-items: center; margin-top: 24px; text-align: center; }
+.ej-cta .btn-primary + p { margin: 8px 0 6px; }
+
+/* 困ったとき */
+.ej-qa { padding: 20px 0; border-top: 1px solid #cfc8cc; }
+.ej-qa h3 { margin-bottom: 6px; font-size: 19px; }
+.ej-links { list-style: none; margin-top: 8px; }
+.ej-links a { display: inline-block; padding: 8px 0; }
+
+.ej-src h2 { font-size: 20px; }
+.ej-src ul { margin-top: 10px; padding-left: 1.3em; font-size: 15px; }
+.ej-src li { padding: 4px 0; }
+.ej-src small { display: block; font-size: 14px; color: var(--ej-ink2); }
+.ej .footer { color: #b5b5b5; }
+
+@media (min-width: 681px) {
+  .ej-sec { padding: 64px 0; }
+  .ej-hero { padding: 40px 0 48px; }
+  .ej-hero__grid { grid-template-columns: 1fr 1.15fr; grid-template-areas: "head price" "go price"; grid-template-rows: auto 1fr; gap: 22px 36px; }
+  .ej-hero__head { grid-area: head; align-self: end; }
+  .ej-hero h1 { margin-bottom: 12px; font-size: clamp(26px, 3.7vw, 33px); }
+  .ej-price { grid-area: price; }
+  .ej-hero__go { grid-area: go; }
+  .ej-routes { grid-template-columns: 1fr 1fr; }
+  .ej-offer { padding: 30px 36px 28px; }
+  .ej-due { padding: 26px 28px; }
+}
+
+/* 狭い画面：アイコンを見出しの横だけに置き、本文は全幅で読ませる */
+@media (max-width: 480px) {
+  .ej-items > li { display: block; }
+  .ej-items .ej-ico { float: left; margin: -6px 12px 6px 0; }
+  .ej-items h3 { min-height: 42px; padding-top: 3px; }
+  .ej-items h3 + p { clear: left; }
+}
+@media (max-width: 359px) {
+  .ej-price th, .ej-price td { padding-left: 8px; padding-right: 8px; }
+  .ej-offer { padding-left: 12px; padding-right: 12px; }
+  .ej-offer tbody th, .ej-offer td { padding-left: 0; padding-right: 0; }
+  .ej-offer tbody th { font-size: 14px; }
+  .ej-offer td { font-size: 22px; }
+  .ej-offer td small { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ej * { transition: none !important; }
+}

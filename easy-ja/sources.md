@@ -1,0 +1,33 @@
+# easy-ja/ 出典記録
+
+対象：やさしい日本語版LP「今の電話番号のまま、楽天モバイルへ」（G098）
+確認日：2026年12月31日（日本時間。下表の公式ページを同日に取得し、日本語の原文と照合）
+
+## 本文の記載と根拠
+
+| 記載 | 公式の内容（要旨） | URL |
+|---|---|---|
+| 料金3段階（1,078円／2,178円／3,278円、税込） | 3GBまで／3GB超過後20GBまで／20GB超過後。混雑時などは速度制御の場合あり | https://network.mobile.rakuten.co.jp/fee/saikyo-plan/ |
+| 在留カードの4つの確認、店は原本のみ、受け取り時の自宅確認は外国籍の人は不可 | 顔写真・有効期限・住所の記載、氏名・住所・生年月日の一致、漢字とローマ字の併記はローマ字で入力。住所が最新でない場合は補助書類 | https://network.mobile.rakuten.co.jp/guide/verify/ |
+| ICチップの住所がちがう場合 | 交付時に住所が未登録だった方／交付後、2026年6月14日以降に住所変更をされていない方。「スマホでかんたん本人確認」は利用不可、ショップで申し込み、またはICチップ情報を更新 | https://network.mobile.rakuten.co.jp/guide/verify/nfc-kyc/ |
+| 支払い方法、1年以内の解約の手数料 | 口座振替・日本のデビットカード・クレジットカード。1年以内の解約は解約事務手数料 | https://network.mobile.rakuten.co.jp/guide/payment/foreign-residents/ |
+| 使えないデビットカードがある、カード会社へ確認 | 他社発行のデビットカードは一部。利用可否はカード発行会社の判断 | https://network.mobile.rakuten.co.jp/guide/payment/ |
+| 口座振替の手数料110円 | 毎月の引き落とし時に110円 | https://network.mobile.rakuten.co.jp/guide/payment/autopay/ |
+| 名義の一致、予約番号の要否、期限7日以上、申込画面の選択肢 | 名義が異なる場合は今の会社で変更。変更できない場合は転入後に譲渡（ショップでは同時に手続き可）。電話番号の選択は「他社から電話番号そのままで乗り換え（MNP）」 | https://network.mobile.rakuten.co.jp/guide/mnp/ |
+| 紹介の4条件・期限・特典額・時期・対象外 | キャンペーンコード2162の規約（詳細は `articles/campaign-guide/sources.md` のR1） | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
+| データタイプの新規受付停止 | 2026年3月5日から新規申し込みの受付を一時停止。再開は改めて案内（2026年12月31日に再確認。お知らせ一覧にも再開の案内は見つからない） | https://network.mobile.rakuten.co.jp/information/news/service/3652/ |
+| 英語の電話相談 | 0800-805-0805、9:00〜17:00、年中無休、通訳を入れた三者通話の場合あり（通訳無料） | https://network.mobile.rakuten.co.jp/en/campaign/referral/ |
+| 店の英語の書類 | 重要事項説明・申込書などを英語で用意 | https://network.mobile.rakuten.co.jp/en/shop/ |
+
+## 確認できなかった事項（本文では断定していない）
+
+- 海外発行カードでの新規契約、通称名での契約の可否。
+- 在留資格ごとの契約条件（公式の本人確認書類のページに記載が見つからない）。
+- データタイプの紹介特典のポイント数・進呈時期。
+
+## 料金・条件が変わったときに直す箇所
+
+- `easy-ja/index.html`：料金表、手数料、特典額・時期、期限の例（2027年1月）、データタイプの受付状況、確認日。質問は本文と構造化データの両方。
+- `easy-ja/ogp.png`：`python scripts/generate-ogp-easy-ja.py` で再生成。
+- 同じ情報を持つページ：トップ、`en/`、`articles/campaign-guide/`、`articles/how-to-switch/`。
+- 検査：`node scripts/test-easy-ja-lp.mjs`、`node scripts/test-en-lp.mjs`、`node scripts/validate-content.mjs`。

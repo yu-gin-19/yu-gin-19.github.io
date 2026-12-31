@@ -1337,7 +1337,7 @@ th.highlight, td.highlight {
   }
 }
 
-/* ===== 言語切り替え（日本語トップ／英語版／やさしい日本語版） ===== */
+/* ===== 言語切り替え（日本語トップ／英語版／やさしい日本語版／ベトナム語版） ===== */
 /* header-inner--lang を付けたヘッダーだけに効く。他ページのヘッダーには影響しない */
 .header-inner--lang .site-logo { display: flex; align-items: center; gap: 8px; margin-right: auto; }
 /* 顔イラスト分の高さは増やさない */
@@ -1397,6 +1397,8 @@ th.highlight, td.highlight {
   text-decoration: none;
   white-space: nowrap;
 }
+/* 日本語フォントにない声調記号だけが別の書体になるのを防ぐ */
+.lang-switch__item[lang="vi"] { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
 a.lang-switch__item:hover { color: var(--color-primary-dark); text-decoration: underline; text-underline-offset: 4px; }
 a.lang-switch__item:focus-visible { outline-offset: -4px; }
 

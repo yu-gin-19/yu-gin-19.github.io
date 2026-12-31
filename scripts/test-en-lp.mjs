@@ -37,8 +37,10 @@ const tests = {
     const expected = {
       'home-header-en': ['/en/', 'home', 'en', 'journey_click', 'internal'],
       'home-header-easy-ja': ['/easy-ja/', 'home', 'easy-ja', 'journey_click', 'internal'],
+      'home-header-vi': ['/vi/', 'home', 'vi', 'journey_click', 'internal'],
       'en-header-ja': ['/', 'en', 'home', 'journey_click', 'internal'],
       'en-header-easy-ja': ['/easy-ja/', 'en', 'easy-ja', 'journey_click', 'internal'],
+      'en-header-vi': ['/vi/', 'en', 'vi', 'journey_click', 'internal'],
       'en-referral-login': [REFERRAL_URL, 'en', 'employee_referral', 'referral_cta_click', 'referral'],
       'en-referral-campaign-guide': ['/articles/campaign-guide/', 'en', 'campaign-guide', 'journey_click', 'internal'],
       'en-steps-how-to-switch': ['/articles/how-to-switch/', 'en', 'how-to-switch', 'journey_click', 'internal'],
@@ -60,7 +62,7 @@ const tests = {
       );
     }
     const enIds = links(en).map((t) => attr(t, 'data-cta-id')).filter(Boolean);
-    assert.deepEqual(enIds.sort(), ['en-header-easy-ja', 'en-header-ja', 'en-referral-campaign-guide', 'en-referral-login', 'en-steps-how-to-switch']);
+    assert.deepEqual(enIds.sort(), ['en-header-easy-ja', 'en-header-ja', 'en-header-vi', 'en-referral-campaign-guide', 'en-referral-login', 'en-steps-how-to-switch']);
     const jaIds = links(ja).map((t) => attr(t, 'data-cta-id')).filter(Boolean);
     assert.equal(new Set(jaIds).size, jaIds.length);
   },

@@ -1,0 +1,48 @@
+/* ベトナム語版（/vi/）専用。区画・表・図解は /easy-ja/easy-ja.css の .ej を共用し、ここでは文字と改行だけを調整する */
+
+/* 日本語フォントにはベトナム語の声調記号がなく、1文字だけ別の書体になるため、欧文フォントを先に指定する */
+.vi { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.75; overflow-wrap: break-word; }
+.vi [lang="ja"] { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; }
+
+/* 広告表記の帯：狭い画面では英語版と同じ12px（1行に収める） */
+@media (max-width: 600px) {
+  .vi .disclosure-banner { font-size: 12px; }
+}
+
+/* 上下に重なる声調記号（Ể・Ậ など）が切れないよう、見出しの行間を広げる */
+.vi.ej h1 { font-size: clamp(24px, 6.7vw, 36px); line-height: 1.42; }
+.vi h1, .vi h2, .vi h3 { text-wrap: balance; }
+.vi .ej-sec h2 { line-height: 1.45; }
+.vi .ej-sec h3, .vi .ej-price h2 { line-height: 1.55; }
+
+.vi .ej-price thead th { line-height: 1.5; }
+.vi .ej-price th:last-child { min-width: 104px; }
+.vi.ej td small { margin-left: 0; }
+/* 文字を大きくして収まらないときは、点数を次の行へ送る（role で表の読み上げを保つ） */
+.vi .ej-offer table, .vi .ej-offer tbody { display: block; }
+.vi .ej-offer tbody tr { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--ej-line); }
+.vi .ej-offer tbody th { flex: 1 1 7em; padding-right: 12px; border: 0; }
+.vi .ej-offer td { flex: none; width: auto; margin-left: auto; border: 0; }
+.vi .ej-offer .vi-lead { font-size: 15px; }
+
+/* 申し込みより先に読む注意 */
+.vi .vi-first { margin-bottom: 18px; padding: 12px 14px; background: #fff; border-left: 4px solid var(--ej-deep); font-weight: 700; }
+.vi-flow { margin-top: 4px; padding-left: 1.5em; }
+.vi-flow li { padding: 5px 0; }
+
+.vi .ej-due li { display: flex; flex-direction: column; justify-content: center; }
+.vi .ej-due li b { line-height: 1.5; }
+.vi .ej-due b span { font-size: inherit; }
+.vi .ej-data p { font-size: 14px; }
+.vi .btn-primary { line-height: 1.5; }
+.vi .ej-textlink { text-align: center; }
+
+@media (min-width: 681px) {
+  .vi.ej h1 { font-size: clamp(26px, 3.6vw, 32px); }
+}
+/* 顔イラストと「Tiếng Việt」を1行に収める */
+@media (max-width: 350px) {
+  .vi .disclosure-banner .container { padding-left: 12px; padding-right: 12px; }
+  .vi .site-logo__face { width: 24px; height: 24px; }
+  .vi .lang-switch__btn { gap: 3px; }
+}

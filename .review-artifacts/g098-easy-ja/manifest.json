@@ -2,7 +2,7 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/lucid-brahmagupta-o8bspf",
   "start_main": "5ffdcd7728a146105c0996a648c88f22357bd91b",
-  "SOURCE_SHA": "b0872f1b87950d606fd68ea7b787f3b07847950d",
+  "SOURCE_SHA": "c08a4c480992e75d199a91fe61c1464ee194e407",
   "pages": [
     "/easy-ja/",
     "/",
@@ -82,6 +82,11 @@
     "change-after/guide-conclusion-375.png",
     "change-after/guide-conclusion-393.png",
     "change-after/guide-conclusion-768.png",
+    "change-after/guide-date-1200.png",
+    "change-after/guide-date-320.png",
+    "change-after/guide-date-375.png",
+    "change-after/guide-date-393.png",
+    "change-after/guide-date-768.png",
     "change-after/guide-faq-1200.png",
     "change-after/guide-faq-320.png",
     "change-after/guide-faq-375.png",
@@ -122,6 +127,11 @@
     "change-before/guide-conclusion-375.png",
     "change-before/guide-conclusion-393.png",
     "change-before/guide-conclusion-768.png",
+    "change-before/guide-date-1200.png",
+    "change-before/guide-date-320.png",
+    "change-before/guide-date-375.png",
+    "change-before/guide-date-393.png",
+    "change-before/guide-date-768.png",
     "change-before/guide-faq-1200.png",
     "change-before/guide-faq-320.png",
     "change-before/guide-faq-375.png",
@@ -143,13 +153,12 @@
     "change-before/home-offer-393.png",
     "change-before/home-offer-768.png"
   ],
-  "captured_at": "2026-12-31T10:36+09:00",
+  "captured_at": "2026-12-31T10:43+09:00",
   "checked": [
     "4ページを320・375・390・393・414・430・768・1200pxで確認。横はみ出し・金額の分割・JSエラーなし",
-    "3ページの見出し隠れ・言語切替6方向・文字約2倍を再確認",
     "4ページの計測リンク22件を393px・1200pxで確認。該当クリック1件・別種0件・表示計測1件",
-    "紹介URL・計測属性・onclickが前回のSOURCE_SHAと同一",
-    "データタイプのFAQは、紹介ガイドと英語版で本文と構造化データが一致",
+    "紹介URL・計測属性・onclickが65aa80eと同一",
+    "FAQの本文と構造化データが一致。確認日も一致",
     "静的テスト5本・validate-content（エラー0件）・git diff --check"
   ],
   "notes": [
@@ -157,12 +166,12 @@
     "WebKitはこの環境になく未検証。iPhone実機も未確認",
     "first=最初の画面（2倍解像度）、full=全体（等倍）、referral=紹介の条件とボタン"
   ],
-  "previous_SOURCE_SHA": "65aa80ee3043edf54c52c59d6b00a781378fc18d",
+  "previous_SOURCE_SHA": "b0872f1b87950d606fd68ea7b787f3b07847950d",
   "pull_request": 56,
   "image_folders": {
     "before": "開始時のmain（5ffdcd7）。言語切替の追加前",
     "after": "現在のSOURCE_SHA。3ページの最初の画面・全体・紹介欄（撮り直し）",
-    "change-before": "前回のSOURCE_SHA（65aa80e）。今回の変更箇所の拡大",
+    "change-before": "レビュー対応前（65aa80e）。変更箇所の拡大",
     "change-after": "現在のSOURCE_SHA。今回の変更箇所の拡大"
   }
 }

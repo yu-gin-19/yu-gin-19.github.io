@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
 const page = read('articles/referral-comparison/index.html');
+const recontract = read('articles/rakuten-recontract/index.html');
 const guide = read('articles/campaign-guide/index.html');
 const URL_ = 'https://yu-gin-19.github.io/articles/referral-comparison/';
 const TITLE = '楽天モバイルの友達紹介と従業員紹介の違いは？どっちがお得か社員が徹底比較';
@@ -57,7 +58,36 @@ const tests = {
     for (const id of ['case-again', 'case-second']) {
       assert.deepEqual(points(caseBox(id)), [14000, 13000]);
       assert.match(caseBox(id), /友達紹介は対象外/);
+      assert.match(caseBox(id), /条件を満たせば、従業員紹介のみ対象/);
+      assert.match(caseBox(id), /対象外になる場合/);
     }
+  },
+  '冒頭・早見図・比較表が、比較範囲と再契約の例外を示す'() {
+    const top = text(section('conclusion'));
+    assert.ok(top.includes('初めての契約なら、紹介特典だけを比べると、従業員紹介が1,000pt多くなります。申し込む本人が受け取るポイントの比較です。'));
+    assert.ok(top.includes('再契約と2回線目は、従業員紹介のみ対象になる場合があります。'));
+    assert.ok(top.includes('従業員紹介も対象外になる場合があります。'));
+    assert.match(text(section('compare')), /条件を満たせば対象.*過去に使ったキャンペーンなどによって、対象外になる場合があります/);
+    assert.doesNotMatch(text(section('conclusion') + section('cases')), /従業員紹介だけが対象/);
+  },
+  '未払いは、支払期限を過ぎた場合に限って書く'() {
+    for (const m of text(page).matchAll(/未払い|支払っていない/g)) {
+      assert.ok(text(page).slice(m.index - 25, m.index).includes('支払期限を過ぎても'));
+    }
+  },
+  '再契約記事の金額・FAQ・日付が新記事とそろっている'() {
+    const body = text(recontract.slice(recontract.indexOf('<main')));
+    assert.doesNotMatch(body, /金額をこの記事では確認できていません|金額の対応関係が未確認|そのまま適用されるかどうかは、この記事の執筆時点/);
+    const cta = text(recontract.match(/<p class="article-cta__sub">([\s\S]*?)<\/p>/)[1]);
+    assert.match(cta, /乗り換え（MNP）は14,000ポイント、新しい電話番号での契約は13,000ポイント/);
+    assert.match(cta, /対象外になる場合がある/);
+    const rld = JSON.parse(recontract.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const shown = [...recontract.matchAll(/faq-question__text">([\s\S]*?)<\/span>[\s\S]*?faq-answer__body">([\s\S]*?)<\/div>/g)].map((m) => [text(m[1]), text(m[2])]);
+    assert.equal(shown.length, 8);
+    assert.deepEqual(rld.find((d) => d['@type'] === 'FAQPage').mainEntity.map((f) => [f.name, f.acceptedAnswer.text]), shown);
+    const lastmod = read('sitemap.xml').split('/articles/rakuten-recontract/</loc>')[1].match(/<lastmod>(.*?)</)[1];
+    assert.equal(rld[0].dateModified, lastmod);
+    assert.equal(rld[0].datePublished, '2026-09-30');
   },
   '従業員紹介の額と期限が紹介ガイドと一致する'() {
     for (const s of ['14,000', '13,000', '翌々月末日', '7日以内', '10秒以上', '最大5回線']) {

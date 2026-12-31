@@ -15,6 +15,7 @@
 | 口座振替の手数料110円 | 毎月の引き落とし時に110円 | https://network.mobile.rakuten.co.jp/guide/payment/autopay/ |
 | 名義の一致、予約番号の要否、期限7日以上、申込画面の選択肢 | 名義が異なる場合は今の会社で変更。変更できない場合は転入後に譲渡（ショップでは同時に手続き可）。電話番号の選択は「他社から電話番号そのままで乗り換え（MNP）」 | https://network.mobile.rakuten.co.jp/guide/mnp/ |
 | 紹介の4条件・期限・特典額・時期・対象外 | キャンペーンコード2162の規約（詳細は `articles/campaign-guide/sources.md` のR1） | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
+| データタイプの紹介：通話は不要、特典額と進呈時期は公式の紹介ページで確認 | 規約2162で特典付与の対象、通話条件は不要。特典額・進呈時期の欄は「Rakuten最強プラン」「Rakuten最強U-NEXT」の申し込み分だけを記載し、データタイプ分の記載はない。断定せず確認を案内 | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
 | データタイプの新規受付停止 | 2026年3月5日から新規申し込みの受付を一時停止。再開は改めて案内（2026年12月31日に再確認。お知らせ一覧にも再開の案内は見つからない） | https://network.mobile.rakuten.co.jp/information/news/service/3652/ |
 | 英語の電話相談 | 0800-805-0805、9:00〜17:00、年中無休、通訳を入れた三者通話の場合あり（通訳無料） | https://network.mobile.rakuten.co.jp/en/campaign/referral/ |
 | 店の英語の書類 | 重要事項説明・申込書などを英語で用意 | https://network.mobile.rakuten.co.jp/en/shop/ |
@@ -31,3 +32,7 @@
 - `easy-ja/ogp.png`：`python scripts/generate-ogp-easy-ja.py` で再生成。
 - 同じ情報を持つページ：トップ、`en/`、`articles/campaign-guide/`、`articles/how-to-switch/`。
 - 検査：`node scripts/test-easy-ja-lp.mjs`、`node scripts/test-en-lp.mjs`、`node scripts/validate-content.mjs`。
+
+## 改訂履歴
+
+- 2026年12月31日（PR #58再レビュー対応）：規約2162・お知らせ3652を再取得し、原文に変更がないことを確認。データタイプの特典額・進呈時期について、上の数字は「データタイプのものではない」とした文を、公式の紹介ページで確認する案内に変更。

@@ -1337,7 +1337,7 @@ th.highlight, td.highlight {
   }
 }
 
-/* ===== 言語切り替え（日本語トップ／英語版） ===== */
+/* ===== 言語切り替え（日本語トップ／英語版／やさしい日本語版） ===== */
 /* header-inner--lang を付けたヘッダーだけに効く。他ページのヘッダーには影響しない */
 .header-inner--lang .site-logo { margin-right: auto; }
 
@@ -1376,11 +1376,17 @@ a.lang-switch__item:hover { color: var(--color-primary); }
 }
 
 @media (min-width: 601px) and (max-width: 760px) {
-  .header-inner--lang .site-nav { gap: 14px; }
+  /* 3言語とメニューは1行に収まらないため、メニューを2行目に送る */
+  .header-inner--lang { flex-wrap: wrap; }
+  .header-inner--lang .lang-switch { order: 0; }
+  .header-inner--lang .site-nav { width: 100%; padding: 4px 0 6px; }
 }
 
 @media (max-width: 600px) {
   .header-inner--lang { flex-flow: row wrap; align-items: center; padding-top: 0; }
-  .header-inner--lang .site-logo { width: auto; padding-bottom: 0; }
-  .header-inner--lang .lang-switch { order: 0; margin-left: 8px; }
+  .header-inner--lang .site-logo { width: auto; padding: 8px 0 0; }
+  /* サイト名の右に収まらない幅では、言語切り替えが次の行へ折り返す */
+  .header-inner--lang .lang-switch { order: 0; margin-left: -6px; }
+  /* 折り返したヘッダーの高さ（最大125px前後）で見出しが隠れないようにする */
+  html:has(.header-inner--lang) { scroll-padding-top: 136px; }
 }

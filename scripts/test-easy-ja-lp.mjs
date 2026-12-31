@@ -27,13 +27,14 @@ const tests = {
     assert.doesNotMatch(page, /<link[^>]*hreflang/);
     assert.equal(read('sitemap.xml').split(`<loc>${ORIGIN}/easy-ja/</loc>`).length - 1, 1);
   },
-  '3ページの言語切り替えが同じ並びで、現在の言語だけリンクではない'() {
-    const langs = [['/', '日本語'], ['/en/', 'English'], ['/easy-ja/', 'やさしい日本語']];
-    for (const [file, self] of [['index.html', '/'], ['en/index.html', '/en/'], ['easy-ja/index.html', '/easy-ja/']]) {
+  '4ページの言語切り替えが同じ並びで、現在の言語だけリンクではない'() {
+    const langs = [['/', '日本語'], ['/en/', 'English'], ['/easy-ja/', 'やさしい日本語'], ['/vi/', 'Tiếng Việt']];
+    for (const [file, self] of [['index.html', '/'], ['en/index.html', '/en/'], ['easy-ja/index.html', '/easy-ja/'], ['vi/index.html', '/vi/']]) {
       const group = read(file).match(/<details class="lang-switch"[\s\S]*?<\/details>/)[0];
+      assert.match(read(file), /class="site-logo"[^>]*><img class="site-logo__face" src="\/?images\/header-avatar\.webp" alt=""/, file);
       const items = [...group.matchAll(/<(a|span) (class="lang-switch__item"[^>]*)>([^<]*)<\/\1>/g)];
       assert.deepEqual(items.map((m) => m[3]), langs.map((l) => l[1]), file);
-      const label = group.match(/<span>([^<]*)<\/span><svg class="lang-switch__arrow"/)[1];
+      const label = text(group.match(/<\/span>(<span>[\s\S]*?<\/span>)<svg class="lang-switch__arrow"/)[1]);
       assert.equal(label, langs.find((l) => l[0] === self)[1], file);
       items.forEach((m, i) => {
         const current = langs[i][0] === self;
@@ -47,6 +48,7 @@ const tests = {
     const expected = {
       'easy-ja-header-ja': ['/', 'home', 'journey_click', 'internal'],
       'easy-ja-header-en': ['/en/', 'en', 'journey_click', 'internal'],
+      'easy-ja-header-vi': ['/vi/', 'vi', 'journey_click', 'internal'],
       'easy-ja-steps-how-to-switch': ['/articles/how-to-switch/', 'how-to-switch', 'journey_click', 'internal'],
       'easy-ja-referral-login': [REFERRAL_URL, 'employee_referral', 'referral_cta_click', 'referral'],
       'easy-ja-referral-campaign-guide': ['/articles/campaign-guide/#section-3b', 'campaign-guide', 'journey_click', 'internal'],

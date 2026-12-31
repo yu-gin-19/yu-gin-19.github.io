@@ -18,6 +18,7 @@
 | O9 | 楽天モバイル 英語トップ／ショップ | https://network.mobile.rakuten.co.jp/en/ 、https://network.mobile.rakuten.co.jp/en/shop/ |
 | O10 | English Supportの電話番号・受付時間（ページ下部） | https://network.mobile.rakuten.co.jp/en/campaign/referral/ |
 | O11 | 累計5回線目以上の契約事務手数料 | https://network.mobile.rakuten.co.jp/information/news/service/3526/ |
+| O12 | データタイプの新規受付一時停止のお知らせ（2026年12月31日確認） | https://network.mobile.rakuten.co.jp/information/news/service/3652/ |
 | R1 | 従業員紹介キャンペーン規約（コード2162） | 確認先と詳細は `articles/campaign-guide/sources.md` のR1。ページ上は「2026年11月6日時点」 |
 | G1 | GTN Mobile Eazy | https://www.gtn-mobile.com/s/eazy?language=en_US |
 | S1 | Sakura Mobile Voice + Data | https://www.sakuramobile.jp/monthly/voice/ |
@@ -63,6 +64,7 @@
 | ショップの英語の申込書・重要事項説明、電話での申し込み相談は日本語のみ | O9 |
 | 1年以内の解約で解約事務手数料 | O6 |
 | 紹介の条件・進呈時期（ログイン月の4か月後から3か月間、有効期間6か月）・7日以内の後ログイン・証跡確認・データタイプは通話不要 | R1 |
+| データタイプは2026年3月5日から新規申し込みの受付を一時停止、既存の利用者は引き続き利用可（2026年12月31日時点で再開の案内は見つからない） | O12 |
 | 紹介の条件を満たす期間 | 運用方針により具体的な期限は本文に書かず、「所定の期間内」に満たす必要があることと、申込前に最新の公式条件を確認することを案内（期限の原文はR1） |
 | 契約事務手数料3,850円：同一名義で2020年4月8日以降に契約したすべての回線（解約済みを含む）の累計が5回線目以降の新規契約。累計4回線目までは0円。プラン変更・初期契約解除・譲渡や承継等は集計の例外 | O11 |
 | 受付時間（日本時間）：ワンストップ申請は0:00〜21:20が当日中、21:21〜23:59が翌9:00以降。転入は9:00〜21:00が当日中、21:01〜翌8:59が翌9:00以降（本文の表では0:00〜8:59を「当日9:00以降」に分けて表示） | O2 |

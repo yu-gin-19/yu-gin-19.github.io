@@ -74,16 +74,18 @@
 .ej-steps li:not(:last-child)::after { content: ""; position: absolute; left: 16px; top: 38px; bottom: 4px; width: 2px; background: var(--ej-line); }
 .ej-steps li::before { content: counter(s); position: absolute; left: 0; top: -2px; width: 34px; height: 34px; border-radius: 50%; background: var(--ej-deep); color: #fff; font-size: 18px; font-weight: 900; line-height: 34px; text-align: center; }
 
-/* 期限：3か月の帯。最後の日をいちばん強く見せる */
+/* 期限：始まりと終わりを両端に置き、その間を1本の矢印でつなぐ（途中の月を待つと読ませない） */
 .ej-due { padding: 20px 18px; background: #fff8e6; }
 .ej-due h3 { font-size: 20px; }
 .ej-due .ej-due__ex { margin-top: 14px; font-size: 14px; font-weight: 700; }
-.ej-due ol { list-style: none; display: grid; grid-template-columns: 3fr 3fr 5fr; margin: 6px 0 10px; }
-.ej-due li { padding: 10px 6px; background: #fff; border: 1px solid #d9c27a; text-align: center; line-height: 1.4; }
-.ej-due li + li { border-left: 0; }
-.ej-due li b { display: block; font-size: clamp(17px, 5vw, 22px); font-weight: 900; white-space: nowrap; }
-.ej-due li span { font-size: 14px; }
-.ej-due li:last-child { background: #4a3a05; border-color: #4a3a05; color: #fff; }
+.ej-due ol { list-style: none; display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "start end" "go go"; gap: 8px 16px; margin: 6px 0 10px; }
+.ej-due li { padding: 10px 6px; text-align: center; line-height: 1.4; }
+.ej-due li b { display: block; font-size: clamp(17px, 5vw, 22px); font-weight: 900; }
+.ej-due li span { font-size: 14px; word-break: keep-all; }
+.ej-due__start { grid-area: start; background: #fff; border: 1px solid #d9c27a; }
+.ej-due__end { grid-area: end; background: #4a3a05; color: #fff; }
+.ej-due .ej-due__go { grid-area: go; padding: 12px 34px 12px 14px; background: #f3d97c; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 50%, calc(100% - 26px) 100%, 0 100%); }
+.ej-due .ej-due__go b { font-size: 16px; word-break: keep-all; }
 
 /* 特典・条件・紹介ボタンを1つの枠にまとめる */
 .ej-offer { margin-top: 28px; padding: 22px 16px 20px; border: 3px solid var(--ej-deep); border-radius: 14px; }

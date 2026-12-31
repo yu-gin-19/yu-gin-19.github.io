@@ -15,7 +15,7 @@
 | 口座振替の手数料110円 | 毎月の引き落とし時に110円 | https://network.mobile.rakuten.co.jp/guide/payment/autopay/ |
 | 名義の一致、予約番号の要否、期限7日以上、申込画面の選択肢 | 名義が異なる場合は今の会社で変更。変更できない場合は転入後に譲渡（ショップでは同時に手続き可）。電話番号の選択は「他社から電話番号そのままで乗り換え（MNP）」 | https://network.mobile.rakuten.co.jp/guide/mnp/ |
 | 紹介の4条件・期限・特典額・時期・対象外 | キャンペーンコード2162の規約（詳細は `articles/campaign-guide/sources.md` のR1） | https://network.mobile.rakuten.co.jp/campaign/referral-application-employee/ |
-| データタイプの新規受付停止 | 2026年3月5日から新規申し込みの受付を一時停止。再開は改めて案内 | https://network.mobile.rakuten.co.jp/information/news/service/3652/ |
+| データタイプの新規受付停止 | 2026年3月5日から新規申し込みの受付を一時停止。再開は改めて案内（2026年12月31日に再確認。お知らせ一覧にも再開の案内は見つからない） | https://network.mobile.rakuten.co.jp/information/news/service/3652/ |
 | 英語の電話相談 | 0800-805-0805、9:00〜17:00、年中無休、通訳を入れた三者通話の場合あり（通訳無料） | https://network.mobile.rakuten.co.jp/en/campaign/referral/ |
 | 店の英語の書類 | 重要事項説明・申込書などを英語で用意 | https://network.mobile.rakuten.co.jp/en/shop/ |
 

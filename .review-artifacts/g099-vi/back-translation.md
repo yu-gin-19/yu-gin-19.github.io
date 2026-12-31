@@ -42,7 +42,7 @@
 | 記載のキャンペーン以外は併用不可 | Dùng chương trình khuyến mãi không được kết hợp với chương trình giới thiệu này／Chỉ một số ít chương trình được kết hợp. | この紹介と併用できないキャンペーンを使った／併用できるのは少数だけ | 一致。原稿の「一緒に適用できない別の…」は分かりにくく書き換えた。併用できる5件の名前は日本語の紹介ガイドで案内 |
 | 最強プラン申し込みと同時にWi-Fiルーター購入 | Mua bộ phát Wi-Fi (Wi-Fiルーター) cùng lúc với đăng ký gói Rakuten最強プラン | Rakuten最強プランの申し込みと同時にWi-Fiルーターを買った | 一致 |
 | ショップ・オンライン・公式楽天市場店以外で契約 | Ký hợp đồng ở nơi không phải cửa hàng Rakuten Mobile, trang web chính thức của Rakuten Mobile hoặc gian hàng chính thức của Rakuten Mobile trên Rakuten Ichiba | 店・公式サイト・楽天市場の公式店ではない所で契約した | 一致 |
-| 料金を支払期限までに払わず、未納・未払いが発生した場合。ポイント進呈までに楽天会員から退会している場合 | Vẫn còn khoản cước chưa thanh toán, hoặc đã hủy tài khoản thành viên Rakuten trước khi nhận điểm | 未払いの料金がまだ残っている、またはポイントを受け取る前に楽天の会員をやめた | 一致。前回の「期限どおりに払わない」から、レビュー指示で変更。支払期限を過ぎた未払いという細目は公式規約で確認 |
+| 料金を支払期限までに払わず、未納・未払いが発生した場合。ポイント進呈までに楽天会員から退会している場合 | Vẫn còn khoản cước đã quá hạn thanh toán, hoặc đã hủy tài khoản thành viên Rakuten trước khi nhận điểm. | 支払期限を過ぎた料金がまだ残っている、またはポイントを受け取る前に楽天の会員をやめた。 | 一致。「未払いの料金が残っている」だけでは期限前の料金も含むように読めるため、再レビュー指示で「支払期限を過ぎた」を明記 |
 | 被紹介者が楽天従業員 | Người đăng ký là nhân viên Rakuten | 申し込む人が楽天の従業員 | 一致 |
 | データタイプ：2026年3月5日から新規受付を一時停止、利用中の人は継続可（RM/information/news/service/3652/） | Từ ngày 5 tháng 3 năm 2026, gói này tạm dừng nhận đăng ký mới. Người đang dùng vẫn có thể tiếp tục sử dụng. | 2026年3月5日から、新しい申し込みの受付を一時的に止めている。使っている人は続けて使える | 一致。終了とは書いていない |
 | データタイプ：特典の対象、通話条件は不要。特典額・進呈時期は規約に個別の記載なし | Với chương trình giới thiệu, gói này cần hoàn tất các bước 1–3, không cần gọi điện ở bước 4. Vui lòng kiểm tra số điểm và thời gian nhận điểm của gói này trên trang giới thiệu chính thức của Rakuten Mobile. | 紹介では、このプランは手順1〜3を終える必要があり、4の電話は不要。このプランのポイント数と受け取り時期は、楽天モバイル公式の紹介ページで確認してください | 一致。前回の「上のポイント数と時期は当てはまらない」は公式に根拠がない断定だったため、レビュー指示で変更 |
@@ -77,7 +77,14 @@
 | 箇所 | 変更前 | 変更後 |
 |---|---|---|
 | 未払い・退会 | Không trả cước đúng hạn, hoặc hủy tài khoản thành viên Rakuten trước khi nhận điểm | Vẫn còn khoản cước chưa thanh toán, hoặc đã hủy tài khoản thành viên Rakuten trước khi nhận điểm |
+| 未払い・退会（再レビュー） | Vẫn còn khoản cước chưa thanh toán, hoặc đã hủy tài khoản thành viên Rakuten trước khi nhận điểm | Vẫn còn khoản cước đã quá hạn thanh toán, hoặc đã hủy tài khoản thành viên Rakuten trước khi nhận điểm. |
 | データタイプの特典額・時期 | Số điểm và thời gian nhận điểm ghi ở trên không áp dụng cho gói này. | Vui lòng kiểm tra số điểm và thời gian nhận điểm của gói này trên trang giới thiệu chính thức của Rakuten Mobile. |
+
+やさしい日本語版（翻訳ではないため逆翻訳の対象外）も、同じ内容にそろえた。
+
+| 箇所 | 変更前 | 変更後 |
+|---|---|---|
+| データタイプの特典額・時期 | 上のポイントの数ともらえる時期は、データタイプのものではありません。 | データタイプでもらえるポイントの数と、もらえる時期は、楽天モバイルの公式の紹介ページで確認してください。 |
 
 ## 5. 結果
 

@@ -3,9 +3,9 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g120-renew-ahamo-vs-rakuten",
   "baseMainSha": "236c6b164fd1fddb355aee74c46f9013b7ee3a17",
-  "SOURCE_SHA": "7ae631f411a1325b40da90441c01d29ebc2684c4",
+  "SOURCE_SHA": "ba2b9ec872ade4e2ee86131dd965e4ae2865c595",
   "page": "https://yu-gin-19.github.io/articles/ahamo-vs-rakuten/",
-  "capturedAt": "2027-01-01",
+  "capturedAt": "2027-01-01（レビュー指摘の修正後に全画像を再撮影）",
   "viewports": [
     "320x852",
     "375x852",
@@ -16,7 +16,7 @@
   "conditions": {
     "server": "ローカルの静的サーバー。変更前はbaseMainSha、変更後はSOURCE_SHAの内容",
     "font": "Noto Sans CJK JP（撮影時だけHiragino Sansの代わりに割り当て。公開ファイルは変更なし）",
-    "scale": "部分画像は2倍、全体画像・文字200%・WebKitは等倍",
+    "scale": "部分画像は2倍、全体画像・文字200%の全体・WebKitは等倍",
     "webkit": "WebKitGTKのiframeを各幅に設定。iOS Safariではない",
     "analytics": "GA4の送信は遮断"
   },
@@ -27,13 +27,15 @@
     "試算ボタン2か所の左右余白が等しく、案内文の中心ずれ0px（両エンジン、8幅）",
     "FAQ 5問の開閉、aria-expanded、V字の向き、Enter・Space",
     "計測リンク5か所で1クリック1イベント（実GA4へは未送信）",
-    "文字200%（393px・320px）で横あふれなし",
-    "note想定のmid・end付きURLで本文が同じ"
+    "note想定のmid・end付きURLで本文が同じ",
+    "文字200%（320・375・393px、両エンジン）で横あふれ・ヘッダーの文字の重なりなし。比較条件と金額も表示",
+    "文字200%（320・375・393px、Chromium）でページ内リンクの移動先の見出しが隠れない",
+    "静的テスト11件（料金範囲の表記の回帰テスト2件を追加）、既存テスト、validate-content.mjs"
   ],
   "notes": [
     "iPhone実機では未確認",
-    "文字200%は全要素の文字サイズを2倍にした模擬。共通ヘッダーのナビは文字が重なる（共通CSSのため今回の対象外）",
-    "文字200%では、3か月の棒と40GB超の階段図を省き、文字の一覧に切り替える",
+    "文字200%は全要素の文字サイズを2倍にした模擬",
+    "文字200%では、3か月の棒と40GB超の階段図を省き、文字の一覧に切り替える（料金一覧には条件と両社の金額を表示）",
     "mid・endのUTMは運用ルールから作った想定値。入稿済みの実URLはリポジトリに記録がない"
   ],
   "images": [
@@ -45,7 +47,7 @@
       "engine": "Chromium 159",
       "pixels": [
         2400,
-        1550
+        1673
       ]
     },
     {
@@ -56,7 +58,7 @@
       "engine": "Chromium 159",
       "pixels": [
         640,
-        2316
+        2529
       ]
     },
     {
@@ -67,7 +69,7 @@
       "engine": "Chromium 159",
       "pixels": [
         750,
-        2153
+        2424
       ]
     },
     {
@@ -78,7 +80,7 @@
       "engine": "Chromium 159",
       "pixels": [
         786,
-        2009
+        2175
       ]
     },
     {
@@ -89,7 +91,7 @@
       "engine": "Chromium 159",
       "pixels": [
         1536,
-        1545
+        1668
       ]
     },
     {
@@ -210,7 +212,7 @@
       "engine": "Chromium 159",
       "pixels": [
         1200,
-        5855
+        5917
       ]
     },
     {
@@ -221,7 +223,7 @@
       "engine": "Chromium 159",
       "pixels": [
         320,
-        8797
+        8903
       ]
     },
     {
@@ -232,7 +234,7 @@
       "engine": "Chromium 159",
       "pixels": [
         375,
-        8106
+        8242
       ]
     },
     {
@@ -243,7 +245,7 @@
       "engine": "Chromium 159",
       "pixels": [
         393,
-        7881
+        7964
       ]
     },
     {
@@ -254,7 +256,7 @@
       "engine": "Chromium 159",
       "pixels": [
         768,
-        5869
+        5930
       ]
     },
     {
@@ -423,14 +425,102 @@
       ]
     },
     {
+      "path": ".review-artifacts/g120/after_text200_320.png",
+      "state": "変更後",
+      "part": "文字200%の全体",
+      "viewportWidth": 320,
+      "engine": "Chromium 159",
+      "pixels": [
+        320,
+        25742
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_375.png",
+      "state": "変更後",
+      "part": "文字200%の全体",
+      "viewportWidth": 375,
+      "engine": "Chromium 159",
+      "pixels": [
+        375,
+        23366
+      ]
+    },
+    {
       "path": ".review-artifacts/g120/after_text200_393.png",
       "state": "変更後",
-      "part": "文字200%のページ全体",
+      "part": "文字200%の全体",
       "viewportWidth": 393,
       "engine": "Chromium 159",
       "pixels": [
         393,
-        21819
+        22552
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_boundary_320.png",
+      "state": "変更後",
+      "part": "文字200%の料金一覧（グラフからの切り替え後）",
+      "viewportWidth": 320,
+      "engine": "Chromium 159",
+      "pixels": [
+        640,
+        1656
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_boundary_375.png",
+      "state": "変更後",
+      "part": "文字200%の料金一覧（グラフからの切り替え後）",
+      "viewportWidth": 375,
+      "engine": "Chromium 159",
+      "pixels": [
+        750,
+        1560
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_boundary_393.png",
+      "state": "変更後",
+      "part": "文字200%の料金一覧（グラフからの切り替え後）",
+      "viewportWidth": 393,
+      "engine": "Chromium 159",
+      "pixels": [
+        786,
+        1560
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_header_320.png",
+      "state": "変更後",
+      "part": "文字200%のヘッダーと冒頭",
+      "viewportWidth": 320,
+      "engine": "Chromium 159",
+      "pixels": [
+        640,
+        1704
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_header_375.png",
+      "state": "変更後",
+      "part": "文字200%のヘッダーと冒頭",
+      "viewportWidth": 375,
+      "engine": "Chromium 159",
+      "pixels": [
+        750,
+        1704
+      ]
+    },
+    {
+      "path": ".review-artifacts/g120/after_text200_header_393.png",
+      "state": "変更後",
+      "part": "文字200%のヘッダーと冒頭",
+      "viewportWidth": 393,
+      "engine": "Chromium 159",
+      "pixels": [
+        786,
+        1704
       ]
     },
     {
@@ -441,7 +531,7 @@
       "engine": "WebKitGTK 2.52.6",
       "pixels": [
         1200,
-        5986
+        6047
       ]
     },
     {
@@ -452,7 +542,7 @@
       "engine": "WebKitGTK 2.52.6",
       "pixels": [
         320,
-        9123
+        9229
       ]
     },
     {
@@ -463,7 +553,7 @@
       "engine": "WebKitGTK 2.52.6",
       "pixels": [
         375,
-        8388
+        8522
       ]
     },
     {
@@ -474,7 +564,7 @@
       "engine": "WebKitGTK 2.52.6",
       "pixels": [
         393,
-        8114
+        8196
       ]
     },
     {
@@ -485,7 +575,7 @@
       "engine": "WebKitGTK 2.52.6",
       "pixels": [
         768,
-        5997
+        6058
       ]
     },
     {
@@ -818,5 +908,12 @@
         1967
       ]
     }
+  ],
+  "reviewFixes": [
+    "料金グラフの範囲を「20GB超〜40GB以下」「40GB超〜60GB以下」「60GB超〜120GB以下」に変更し、ahamoの上限を設定せず高速のまま使う場合の比較と明記",
+    "家族割の比較を「20GB超〜40GB以下なら」に限定",
+    "文字200%の料金一覧に、比較条件と両社の金額を表示",
+    "ヘッダーのナビを、収まらないときは次の行へ送って重なりを解消（通常表示は変更なし）",
+    "文字200%でページ内リンクの移動先の見出しがヘッダーに隠れないよう調整"
   ]
 }

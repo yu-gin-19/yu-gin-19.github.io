@@ -90,6 +90,21 @@ const tests = {
     assert.ok(body.indexOf('id="result-cta-fit"') < at && at < body.indexOf('id="result-cta-maybe"'));
     assert.equal(body.split('id="diagnosis-live"').length, 2);
   },
+  '「判断が分かれる」の補足は、どの回答でも矛盾しない（理由は動的メッセージだけが説明する）'() {
+    const block = body.slice(body.indexOf('id="result-cta-maybe"'), body.indexOf('id="result-cta-unfit"'));
+    const note = text(block.match(/<p class="referral-offer__note">([\s\S]*?)<\/p>/)[1]);
+    assert.equal(note, '乗り換える前に、よく使う場所の電波状況と、キャンペーンの適用条件を確認しましょう。');
+    assert.doesNotMatch(note, /済んでいない|未確認|注意条件|多め/);
+    // 同じ補足が出る回答ごとに、理由が正しく分かれている
+    const reason = (fit, unfit, coverageOk) => {
+      const r = Diagnosis.diagnoseFitCheck({ fit, unfit, coverageOk, coverageStop: false });
+      assert.equal(r.resultKey, 'maybe');
+      return r.message;
+    };
+    for (const fit of [1, 2]) assert.match(reason(fit, 0, true), /^向き不向きが分かれる結果です/);
+    assert.match(reason(1, 0, false), /^生活圏を確認できるまでは判断を保留/);
+    assert.match(reason(3, 2, true), /^注意条件が多めです/);
+  },
   '特典額・広告表示・停止条件の説明がある'() {
     assert.ok(body.indexOf('disclosure-banner') < body.indexOf('<h1'));
     ['乗り換え14,000pt', '乗り換え以外13,000pt', '運営者にも特典が発生します', 'エリア外か通信不足で、予備の回線も用意できない', '屋内や地下ではつながりにくい場合がある'].forEach((w) => assert.ok(text(body).includes(w), w));

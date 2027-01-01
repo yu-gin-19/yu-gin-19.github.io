@@ -2,9 +2,9 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g122-renew-demerits",
   "base_main": "f3f3a94ff85cd7a702bc026bdf68a4cdccc0bbd0",
-  "source_sha": "2007a79830601ea1e2ad8c5ffa0b754c5aeaced8",
+  "source_sha": "119b39ad36f4fe76f3dd89557a443f5a88702548",
   "page": "/articles/demerits/",
-  "captured_at": "2027-01-01T11:59:58+00:00",
+  "captured_at": "2027-01-01T12:12:17+00:00",
   "viewports": [
     "320x700",
     "375x812",
@@ -27,6 +27,7 @@
     "実キー入力：ChromiumはTab・Enter・Space、WebKitGTKはEnter・SpaceでFAQの開閉と一覧からの移動を確認"
   ],
   "notes": [
+    "レビュー指摘2点（iPhoneのSMS料金、解約の見出し）の修正後に、全画像を撮り直した",
     "部分画像は要素の範囲で切り抜いているため、左右の余白は写らない。余白はfullとfirstで確認",
     "部分画像は、固定ヘッダーとスキップリンクが重ならないよう撮影時だけ外した",
     "iPhone実機・VoiceOverでの読み上げ・GA4の実受信は未確認"

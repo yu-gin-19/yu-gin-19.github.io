@@ -34,7 +34,7 @@
       "description": "生活圏・データ量・通話・サポートの必要度から、楽天モバイルが自分に合うかを1分で確認できる診断記事です。",
       "image": "https://yu-gin-19.github.io/articles/fit-check/OGP_fit-check.png",
       "datePublished": "2026-06-26",
-      "dateModified": "2026-09-19",
+      "dateModified": "2027-01-01",
       "author": {
         "@type": "Person",
         "name": "楽天社員の損しない選び方"
@@ -79,34 +79,34 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "auから楽天モバイルに乗り換えて後悔しませんか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "電波・通話アプリ・サポートの3つを先に確かめると、後悔を減らせます。後悔につながりやすいのは、自宅や職場のエリアを確認しなかった、Rakuten Linkを知らずに標準の電話アプリで話していた、店頭で頼れると思っていた、という場合です。通信状況は場所・建物・端末・時間帯で変わるため、よく行く場所を公式エリアマップで確認してから判断してください。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "楽天モバイルはどんな人に向いていますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "楽天モバイルに向いている人は、自宅・職場・通勤路を公式エリアマップで確認し、建物内・地下を含む主な利用場所のリスクを理解した上で使える方、楽天市場や楽天カードを使っている方、データ通信をたくさん使う方、オンライン手続きに抵抗がない方です。20GBを超える場合は月3,278円で国内データを無制限で利用できます。"
+            "text": "いつもの場所がエリア内で、データをよく使う方や、楽天市場で買い物をする方です。公式マップは目安で、屋内や地下ではつながりにくい場合があります。そのことを分かったうえで使え、オンラインの手続きに抵抗がない方に向いています。国内のデータは20GBを超えても月3,278円（税込）です。混雑時などは速度が制御される場合があります。"
           }
         },
         {
           "@type": "Question",
-          "name": "楽天モバイルに向いていない人はどんな人ですか？",
+          "name": "乗り換えて合わなかった場合、解約はできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "楽天モバイルに向いていない人は、主な利用場所が公式エリアマップ上でサービスエリア外、または実際に通信不足を確認していて予備回線を用意できない方、店頭でのサポートを必要とするスマホ初心者の方、通話を0570（ナビダイヤル）や188などRakuten Linkの無料対象外番号に頻繁にかける方などです。ただし、ほとんどの弱点には対処法があるため、デメリットを理解した上で判断することをおすすめします。"
+            "text": "できます。ただし、使い始めてから1年以内は解約事務手数料がかかります。2025年4月1日以降に利用を始めた回線が対象です。Rakuten最強プランの手数料は最大1,078円、Rakuten最強U-NEXTは1,100円です（税込）。手続きは「my 楽天モバイル」（Web版、またはRakuten Linkアプリ内）からできます。月の途中で解約しても、料金は日割りになりません。"
           }
         },
         {
           "@type": "Question",
-          "name": "楽天モバイルに乗り換えて後悔するのはどんなケースですか？",
+          "name": "楽天モバイルはデメリットが多いと聞きますが本当ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "自宅や職場のエリアを事前確認せずに乗り換えたケース、Rakuten Linkアプリの存在を知らずにかけ放題オプションを追加してしまったケース、店頭サポートに頼りたかったのにオンライン完結前提と気づかなかったケースが多いです。乗り換え前にこの記事の診断チェックリストを確認することで、後悔リスクを大きく減らせます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "楽天モバイルはauから乗り換えても大丈夫ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "月額コストを下げたい方には有力な選択肢です。実際に筆者もauから乗り換えて5年以上使用していますが、通信状況は場所・建物・端末・時間帯で変わるため一律には判断できません。自宅・職場・通勤路など、よく行く場所を公式エリアマップで確認してから判断することをおすすめします。"
+            "text": "場所による電波の差、オンライン中心の手続き、無料対象外の番号があります。自宅や職場がエリア外、または通信が足りず、予備の回線も用意できない方には向いていません。店頭のサポートが必要な方、0570や188などに毎日のようにかける方も、先に対処法を確認してください。"
           }
         }
       ]
@@ -126,15 +126,15 @@
   <script src="../../components/fit-check-diagnosis.js"></script>
 
   <link rel="stylesheet" href="../../style.css" />
-  <link rel="stylesheet" href="article.css" />
+  <link rel="stylesheet" href="fit-check.css" />
 </head>
-<body>
+<body class="fc">
 
   <a href="#main-content" class="skip-link">メインコンテンツへスキップ</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="site-logo">楽天社員の損しない選び方</a>
+      <a href="/" class="site-logo"><img class="fc-logo-face" src="/images/header-avatar.webp" alt="" width="28" height="28" />楽天社員の損しない選び方</a>
       <nav class="site-nav" aria-label="グローバルナビゲーション">
         <a href="#section-fit">1分診断</a>
         <a href="/articles/campaign-guide/" data-cta-id="fit-check-nav-campaign-guide" data-cta-kind="internal" onclick="trackCta('journey_click', {'page_type': 'fit-check', 'cta_position': 'nav', 'reader_stage': 'explore', 'destination': 'campaign-guide', cta_id:'fit-check-nav-campaign-guide', cta_kind:'internal'})">紹介特典</a>
@@ -144,7 +144,7 @@
   </header>
 
   <aside class="disclosure-banner" aria-label="広告・運営者情報">
-    <div class="container"><strong>広告・PR</strong>｜楽天グループ社員が個人で運営する非公式サイトです。紹介リンクの利用により、読者と運営者の双方に特典が発生します。内容は個人の見解であり、楽天グループ各社の公式見解ではありません。</div>
+    <div class="container"><strong>PR</strong>｜楽天グループ社員が個人で運営</div>
   </aside>
 
   <main id="main-content" class="article-wrap">
@@ -154,200 +154,129 @@
       <nav class="breadcrumb" aria-label="パンくずリスト">
         <a href="/">ホーム</a> &rsaquo;
         <a href="/articles/">記事一覧</a> &rsaquo;
-        <span aria-current="page">楽天モバイルに向いてる人・向いてない人</span>
+        <span aria-current="page">向いてる人・向いてない人</span>
       </nav>
 
       <article>
 
-        <!-- 記事ヘッダー -->
-        <header class="article-header">
-          <div class="article-label">向き不向き診断</div>
-          <h1 class="article-title">楽天モバイルに向いてる人・<br>向いてない人</h1>
-          <p class="article-lead">「自分に向いているか、正直に知りたい」という方へ。5年以上の利用経験と元楽天モバイル事業担当者の視点から、向いてる人・向いてない人の判断基準を整理しました。チェックを付けると、その場で目安が表示されます。</p>
+        <!-- 診断：sticky のリンクがこの枠の中だけで追従する -->
+        <div class="fc-check">
+          <header class="article-header">
+            <h1 class="article-title"><span>楽天モバイルに向いてる人・向いてない人</span><span class="fc-keep">自宅や職場で</span><wbr><span class="fc-keep">使える？</span></h1>
+            <p class="article-lead"><span class="fc-keep">当てはまる項目に</span><wbr><span class="fc-keep">チェックしてください。</span></p>
+          </header>
 
-          <nav class="toc" aria-label="目次">
-            <p class="toc__title">この記事の目次</p>
-            <ol class="toc__list">
-              <li><a href="#section-premise">なぜ「向いてない人」も書くのか</a></li>
-              <li><a href="#section-fit">向いてる人チェックリスト（5項目）</a></li>
-              <li><a href="#section-unfit">向いてない人チェックリスト（4項目）</a></li>
-              <li><a href="#section-result">診断結果の見方と次のアクション</a></li>
-              <li><a href="#section-detail-fit">向いてる理由を深掘り</a></li>
-              <li><a href="#section-detail-unfit">向いてない理由と対処法</a></li>
-              <li><a href="#section-faq">よくある疑問</a></li>
-            </ol>
-          </nav>
+          <ul class="fc-list" id="section-fit" aria-label="いつもの場所の電波">
+            <li class="fc-row fc-row--fit">
+              <div class="fc-row__body">
+                <label for="fit-check-1"><input id="fit-check-1" class="diagnosis-input diagnosis-input--fit diagnosis-input--coverage-ok" type="checkbox" aria-describedby="fit-check-1-desc" /><strong>自宅・職場・通勤路が、公式マップでエリア内だと確認した</strong></label>
+                <p id="fit-check-1-desc"><b class="fc-tag">向いてる条件</b>地図は目安で、屋内や地下ではつながりにくい場合があると分かっている方</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="t" d="M4 13l13-5 14 5 13-5v28l-13 5-14-5-13 5z"/><path class="l" d="M4 13l13-5 14 5 13-5v28l-13 5-14-5-13 5zM17 8v28M31 13v28"/><path class="a" d="M24 9a8 8 0 0 1 8 8c0 6-8 14-8 14s-8-8-8-14a8 8 0 0 1 8-8z"/><circle cx="24" cy="17" r="3" fill="#fff"/></svg>
+            </li>
+            <li class="fc-row fc-row--unfit">
+              <div class="fc-row__body">
+                <label for="unfit-check-1"><input id="unfit-check-1" class="diagnosis-input diagnosis-input--unfit diagnosis-input--coverage-stop" type="checkbox" aria-describedby="unfit-check-1-desc" /><strong>エリア外か通信不足で、予備の回線も用意できない</strong></label>
+                <p id="unfit-check-1-desc"><b class="fc-tag">注意条件</b>いつもの場所が公式マップでエリア外、または実際に使って通信が足りなかった方</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="l" d="M8 40v-7M18 40V26M28 40V17M38 40V8"/><path class="x" d="M7 9l16 16M23 9L7 25"/></svg>
+            </li>
+          </ul>
+          <a class="fc-map" href="https://network.mobile.rakuten.co.jp/area/" target="_blank" rel="noopener noreferrer" aria-label="公式エリアマップで確かめる（新しいタブで開きます）">公式エリアマップで確かめる</a>
+          <p class="fc-note"><span class="fc-keep">まだ確かめていない方は、</span><wbr><span class="fc-keep">どちらも選ばずに次へ進めます。</span></p>
 
-          <div class="article-meta">
-            <img src="../../sns/images/profile.jpg" alt="楽天社員の損しない選び方のプロフィール画像" class="article-meta__avatar" />
-            <span>楽天社員の損しない選び方｜元楽天モバイル事業・現楽天市場担当／auから乗り換えて5年以上</span>
-          </div>
-        </header>
+          <h2 id="fc-fit-title">向いてる条件</h2>
+          <ul class="fc-list" aria-labelledby="fc-fit-title">
+            <li class="fc-row fc-row--fit">
+              <div class="fc-row__body">
+                <label for="fit-check-2"><input id="fit-check-2" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-2-desc" /><strong>楽天市場・楽天カードをすでに使っている</strong></label>
+                <p id="fit-check-2-desc">契約中にエントリーすると、楽天市場の対象の買い物が+4倍（月<span class="num">2,000pt</span>まで）</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="t" d="M12 14h30l-4 17H16z"/><path class="l" d="M4 7h6l6 24h22l4-17H12"/><circle class="a" cx="19" cy="39" r="3.500"/><circle class="a" cx="35" cy="39" r="3.500"/></svg>
+            </li>
+            <li class="fc-row fc-row--fit">
+              <div class="fc-row__body">
+                <label for="fit-check-3"><input id="fit-check-3" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-3-desc" /><strong>動画やテザリングで、データをたくさん使う</strong></label>
+                <p id="fit-check-3-desc">国内なら<span class="num">20GB</span>を超えても月<span class="num">3,278円</span>。混雑時などは速度が下がる場合あり</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="t" x="12" y="4" width="24" height="40" rx="5"/><rect class="l" x="12" y="4" width="24" height="40" rx="5"/><path class="a" d="M20 16l11 7-11 7z"/><path class="l" d="M21 39h6"/></svg>
+            </li>
+            <li class="fc-row fc-row--fit">
+              <div class="fc-row__body">
+                <label for="fit-check-4"><input id="fit-check-4" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-4-desc" /><strong>オンラインの手続きに抵抗がない</strong></label>
+                <p id="fit-check-4-desc">契約内容の確認や変更は、Webかアプリが中心</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect class="t" x="12" y="4" width="24" height="40" rx="5"/><rect class="l" x="12" y="4" width="24" height="40" rx="5"/><circle class="a" cx="24" cy="22" r="8"/><path class="w" d="M20 22l3 3 5-6"/><path class="l" d="M21 39h6"/></svg>
+            </li>
+            <li class="fc-row fc-row--fit">
+              <div class="fc-row__body">
+                <label for="fit-check-5"><input id="fit-check-5" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-5-desc" /><strong>月額料金を今より下げたい</strong></label>
+                <p id="fit-check-5-desc"><span class="num">3GB</span>まで<span class="num">1,078円</span>、<span class="num">20GB</span>まで<span class="num">2,178円</span>、超えると<span class="num">3,278円</span>（税込）</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle class="t" cx="22" cy="25" r="17"/><circle class="l" cx="22" cy="25" r="17"/><path class="l" d="M15 16l7 9 7-9M22 25v10M16 27h12M16 31.500h12"/><path class="a" d="M36 24h10l-5 8zM39 12h4v13h-4z"/></svg>
+            </li>
+          </ul>
 
-        <!-- セクション1: 前提 -->
-        <section class="article-section" aria-labelledby="section-premise">
-          <h2 id="section-premise">なぜ「向いてない人」も書くのか</h2>
-          <p class="article-text">「楽天モバイルに向いてる人」だけを列挙した記事は、ネット上にたくさんあります。でも正直に言うと、それだけでは不十分だと思っています。</p>
-          <p class="article-text">向いてない人のことを書かなければ、向いてる人の記述の信頼性も下がります。「どうせ都合のいいことしか書いてないんでしょ」と思われてしまいます。</p>
-          <p class="article-text">私はauから楽天モバイルに乗り換えて5年以上になります。元楽天モバイル事業担当者としてサービスを見てきた経験と、利用者としての実体験を分けながら判断材料を示します。</p>
+          <h2 id="section-unfit">注意したい条件</h2>
+          <ul class="fc-list" aria-labelledby="section-unfit">
+            <li class="fc-row fc-row--unfit">
+              <div class="fc-row__body">
+                <label for="unfit-check-2"><input id="unfit-check-2" class="diagnosis-input diagnosis-input--unfit" type="checkbox" aria-describedby="unfit-check-2-desc" /><strong>スマホに不慣れで、店頭のサポートが必要</strong></label>
+                <p id="unfit-check-2-desc">店舗はあるが、手続きはオンラインが中心。店によって対応が違う</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="t" d="M8 20h32v22H8z"/><path class="l" d="M8 20v22h32V20M20 42V30h9v12"/><path class="g" d="M5 20l5-13h28l5 13z"/></svg>
+            </li>
+            <li class="fc-row fc-row--unfit">
+              <div class="fc-row__body">
+                <label for="unfit-check-3"><input id="unfit-check-3" class="diagnosis-input diagnosis-input--unfit" type="checkbox" aria-describedby="unfit-check-3-desc" /><strong>0570や188など、無料対象外の番号に毎日のようにかける</strong></label>
+                <p id="unfit-check-3-desc">無料通話アプリ「Rakuten Link」を使っても、通話料がかかる</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="t" d="M12 6l8 2 1 9-5 3c2 6 6 10 12 12l3-5 9 1 2 8c-2 5-6 6-10 6C18 41 7 29 7 16c0-4 1-8 5-10z"/><path class="l" d="M12 6l8 2 1 9-5 3c2 6 6 10 12 12l3-5 9 1 2 8c-2 5-6 6-10 6C18 41 7 29 7 16c0-4 1-8 5-10z"/><circle class="g" cx="36" cy="12" r="9"/><path class="w" d="M32.500 7.500l3.500 5 3.500-5M36 12.500v5M33 14h6"/></svg>
+            </li>
+            <li class="fc-row fc-row--unfit">
+              <div class="fc-row__body">
+                <label for="unfit-check-4"><input id="unfit-check-4" class="diagnosis-input diagnosis-input--unfit" type="checkbox" aria-describedby="unfit-check-4-desc" /><strong>地方への出張・旅行が毎週あり、通信品質を最優先にしている</strong></label>
+                <p id="unfit-check-4-desc">山間部や建物の中では、つながりにくい場合がある</p>
+              </div>
+              <svg class="fc-ico" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="t" d="M3 40l15-26 9 15 5-8 13 19z"/><path class="l" d="M3 40l15-26 9 15 5-8 13 19z"/><path class="g" d="M18 14l5 8.500-5 3-5-3z"/></svg>
+            </li>
+          </ul>
 
-          <div class="honest-box">
-            <div class="honest-box__title">この記事のスタンスについて</div>
-            <p>この記事はプロモーション目的ですが、向いてない人に無理に乗り換えを勧める意図はありません。チェックリストを使って、ご自身でフラットに判断してください。</p>
-          </div>
-        </section>
+          <p class="fc-jump" id="fc-jump"><a href="#section-result">診断結果を見る</a></p>
+        </div>
 
-        <!-- セクション2: 向いてる人チェックリスト -->
-        <section class="article-section" aria-labelledby="section-fit">
-          <h2 id="section-fit">向いてる人チェックリスト（5項目）</h2>
-          <p class="article-text">以下の項目で、いくつ当てはまりますか？</p>
-
-          <div class="checklist-card checklist-card--fit" role="group" aria-label="向いてる人チェックリスト">
-            <div class="checklist-card__header checklist-card__header--fit">向いてる人チェックリスト</div>
-            <ul class="fit-list">
-              <li class="fit-list__item">
-                <label class="fit-list__label" for="fit-check-1">
-                  <input id="fit-check-1" class="diagnosis-input diagnosis-input--fit diagnosis-input--coverage-ok" type="checkbox" aria-describedby="fit-check-1-desc" />
-                  <span class="fit-list__body">
-                    <strong>主な利用場所が公式マップ上でサービスエリア内だと確認でき、マップは目安であることも理解している</strong>
-                  </span>
-                </label>
-                <p class="fit-list__desc" id="fit-check-1-desc">楽天モバイルの公式発表では、2024年10月末時点の4G「データ高速無制限エリア」の人口カバー率は99.9%（auローミングエリアを含む数値）です。公式エリアマップは計算上の判定に基づく目安であり、実際の通信品質を保証するものではありません。自宅・職場・通勤路など主な利用場所をマップで確認した上で、その前提を理解して使える方に向いています。</p>
-              </li>
-              <li class="fit-list__item">
-                <label class="fit-list__label" for="fit-check-2">
-                  <input id="fit-check-2" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-2-desc" />
-                  <span class="fit-list__body">
-                    <strong>楽天市場・楽天カードをすでに使っている</strong>
-                  </span>
-                </label>
-                <p class="fit-list__desc" id="fit-check-2-desc">対象プラン契約＋SPUエントリーで、楽天市場の対象購入に+4倍（自動付与ではなく、エントリーが必要）。楽天経済圏ユーザーは費用対効果が高い。</p>
-              </li>
-              <li class="fit-list__item">
-                <label class="fit-list__label" for="fit-check-3">
-                  <input id="fit-check-3" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-3-desc" />
-                  <span class="fit-list__body">
-                    <strong>月のデータ通信量が多い（動画・テザリング利用あり）</strong>
-                  </span>
-                </label>
-                <p class="fit-list__desc" id="fit-check-3-desc">月3,278円でデータ無制限（国内）。大手キャリアの無制限プランと比較すると、毎月数千円の差が出る場合がある。</p>
-              </li>
-              <li class="fit-list__item">
-                <label class="fit-list__label" for="fit-check-4">
-                  <input id="fit-check-4" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-4-desc" />
-                  <span class="fit-list__body">
-                    <strong>オンライン手続きに抵抗がない</strong>
-                  </span>
-                </label>
-                <p class="fit-list__desc" id="fit-check-4-desc">申し込みから開通まで、すべてスマホアプリで完結する。店舗に行く必要がないため、時間の節約にもなる。</p>
-              </li>
-              <li class="fit-list__item">
-                <label class="fit-list__label" for="fit-check-5">
-                  <input id="fit-check-5" class="diagnosis-input diagnosis-input--fit" type="checkbox" aria-describedby="fit-check-5-desc" />
-                  <span class="fit-list__body">
-                    <strong>月額料金を今より下げたい</strong>
-                  </span>
-                </label>
-                <p class="fit-list__desc" id="fit-check-5-desc">月3,278円は、大手キャリアの同等プランと比べて月2,000〜4,000円程度安いケースが多い。年間で計算すると大きな差になる。</p>
-              </li>
-            </ul>
-          </div>
-
-          <div class="result-box result-box--fit">
-            <div class="result-box__title">チェック数の目安について</div>
-            <p>チェック数だけでは確定できません。エリアの確認結果も含め、下に表示される診断結果を確認してください。</p>
-          </div>
-        </section>
-
-        <!-- セクション3: 向いてない人チェックリスト -->
-        <section class="article-section" aria-labelledby="section-unfit">
-          <h2 id="section-unfit">向いてない人チェックリスト（4項目）</h2>
-          <p class="article-text">正直に書きます。以下に当てはまる方は、向いていない可能性があります。</p>
-
-          <div class="checklist-card checklist-card--unfit" role="group" aria-label="向いてない人チェックリスト">
-            <div class="checklist-card__header checklist-card__header--unfit">向いてない人チェックリスト</div>
-            <ul class="unfit-list">
-              <li class="unfit-list__item">
-                <label class="unfit-list__label" for="unfit-check-1">
-                  <input id="unfit-check-1" class="diagnosis-input diagnosis-input--unfit diagnosis-input--coverage-stop" type="checkbox" aria-describedby="unfit-check-1-desc" />
-                  <span class="unfit-list__body">
-                    <strong>主な利用場所がエリア外、または実際に通信不足を確認しており、予備回線を用意できない</strong>
-                  </span>
-                </label>
-                <p class="unfit-list__desc" id="unfit-check-1-desc">公式エリアマップで自宅・職場・通勤路がサービスエリア外と表示される、または実際に使ってみて通信不足を確認したことがあり、かつデュアルSIMなどの予備回線を用意できない場合は、乗り換えに特に慎重な判断が必要です。</p>
-              </li>
-              <li class="unfit-list__item">
-                <label class="unfit-list__label" for="unfit-check-2">
-                  <input id="unfit-check-2" class="diagnosis-input diagnosis-input--unfit" type="checkbox" aria-describedby="unfit-check-2-desc" />
-                  <span class="unfit-list__body">
-                    <strong>店頭でのサポートを必要とするスマホ初心者</strong>
-                  </span>
-                </label>
-                <p class="unfit-list__desc" id="unfit-check-2-desc">楽天モバイルはオンライン完結を前提に設計されており、店舗数は大手キャリアより少ない。アプリ操作に不安がある方は注意。</p>
-              </li>
-              <li class="unfit-list__item">
-                <label class="unfit-list__label" for="unfit-check-3">
-                  <input id="unfit-check-3" class="diagnosis-input diagnosis-input--unfit" type="checkbox" aria-describedby="unfit-check-3-desc" />
-                  <span class="unfit-list__body">
-                    <strong>0570（ナビダイヤル）や188など、Rakuten Linkの無料対象外番号に毎日のようにかける</strong>
-                  </span>
-                </label>
-                <p class="unfit-list__desc" id="unfit-check-3-desc">0570や188などの一部番号は、Rakuten Link利用時も無料対象外で、OS標準の電話アプリに切り替わり有料になる。料金は番号・サービスごとに異なる。</p>
-              </li>
-              <li class="unfit-list__item">
-                <label class="unfit-list__label" for="unfit-check-4">
-                  <input id="unfit-check-4" class="diagnosis-input diagnosis-input--unfit" type="checkbox" aria-describedby="unfit-check-4-desc" />
-                  <span class="unfit-list__body">
-                    <strong>地方への出張・旅行が毎週あり、通信品質を最優先にしている</strong>
-                  </span>
-                </label>
-                <p class="unfit-list__desc" id="unfit-check-4-desc">パートナー回線を含む国内通信はデータ無制限。ただし、山間部や建物内など場所によってつながりにくい場合がある。</p>
-              </li>
-            </ul>
-          </div>
-
-          <div class="result-box result-box--unfit">
-            <div class="result-box__title">2つ以上当てはまった方へ</div>
-            <p>乗り換えは一度立ち止まって検討することをおすすめします。ただし、「向いてない」=「使えない」ではありません。それぞれの対処法を後半で解説しています。</p>
-          </div>
-
-          <div class="diagnosis-live" id="diagnosis-live" aria-live="polite">
-            <p class="diagnosis-live__label">あなたの診断結果</p>
-            <p class="diagnosis-live__score"><strong id="fit-score">0</strong>個が向いてる条件／<strong id="unfit-score">0</strong>個が注意条件</p>
+        <!-- 診断結果：判定・理由・次の操作 -->
+        <section class="fc-band fc-result" id="fc-result" data-result="initial" aria-labelledby="section-result">
+          <h2 id="section-result">あなたの診断結果</h2>
+          <div class="diagnosis-live" id="diagnosis-live" aria-live="polite" aria-atomic="true">
+            <p class="fc-verdict"><svg class="fc-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle class="is-fit" cx="24" cy="24" r="18"/><path class="is-maybe" d="M24 7l19 33H5z"/><path class="is-unfit" d="M9 9l30 30M39 9L9 39"/></svg><span id="diagnosis-verdict"></span></p>
+            <p class="diagnosis-live__score"><span class="fc-tally fc-tally--fit"><span class="fc-pips" id="fit-pips" aria-hidden="true"></span><strong id="fit-score">0</strong>個が向いてる条件</span><span class="fc-sep">／</span><span class="fc-tally fc-tally--unfit"><span class="fc-pips" id="unfit-pips" aria-hidden="true"></span><strong id="unfit-score">0</strong>個が注意条件</span></p>
             <p class="diagnosis-live__message" id="diagnosis-message">当てはまる項目にチェックを付けると、ここに目安が表示されます。</p>
           </div>
-        </section>
 
-        <!-- セクション4: 診断結果 + 中盤CTA -->
-        <section class="article-section" aria-labelledby="section-result">
-          <h2 id="section-result">診断結果の見方と次のアクション</h2>
-
-          <!-- ① 結果ブロック：2つのチェックリスト直後に配置（中身・id・JSの取得コードは変更なし） -->
           <div id="result-cta">
-            <div class="referral-offer referral-offer--fit" id="result-cta-fit" hidden>
-              <p class="referral-offer__result-label">診断結果：向いている可能性が高いです</p>
+            <div class="fc-next" id="result-cta-fit" hidden>
               <p class="referral-offer__title">楽天社員紹介キャンペーン</p>
               <p class="referral-offer__points offer-pair">特典：<span class="offer-pair__item">乗り換え<strong><span class="num">14,000pt</span></strong></span><span class="offer-pair__sep">／</span><span class="offer-pair__item">乗り換え以外<strong><span class="num">13,000pt</span></strong></span></p>
               <p class="referral-offer__note">注意：適用には条件があります。申込み前にキャンペーン解説を確認してください</p>
               <a href="https://r10.to/h5zkrv" class="btn-primary referral-offer__btn" aria-label="従業員紹介ページへ進む（新しいタブで開きます）"
                  data-cta-id="fit-check-result-fit-referral" data-cta-kind="referral" data-cta-page-type="fit-check" data-cta-position="result-fit" data-cta-destination="employee_referral" data-cta-result="fit"
-                 onclick="trackCta('referral_cta_click', {'page_type': 'fit-check', 'cta_position': 'result-fit', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'fit-check-result-fit-referral', cta_kind:'referral', destination:'employee_referral', diagnosis_result:'fit'})" target="_blank" rel="noopener noreferrer">従業員紹介ページへ<wbr>進む</a><br>
+                 onclick="trackCta('referral_cta_click', {'page_type': 'fit-check', 'cta_position': 'result-fit', 'offer_type': 'employee_referral', 'reader_stage': 'apply', cta_id:'fit-check-result-fit-referral', cta_kind:'referral', destination:'employee_referral', diagnosis_result:'fit'})" target="_blank" rel="noopener noreferrer">従業員紹介ページへ<wbr>進む</a>
               <a href="/articles/campaign-guide/" class="referral-offer__link"
                  data-cta-id="fit-check-result-fit-condition-link" data-cta-kind="internal" data-cta-page-type="fit-check" data-cta-position="result-fit-sub" data-cta-destination="campaign-guide" data-cta-result="fit"
                  onclick="trackCta('journey_click', {'page_type': 'fit-check', 'cta_position': 'result-fit-sub', 'reader_stage': 'apply', 'destination': 'campaign-guide', cta_id:'fit-check-result-fit-condition-link', cta_kind:'internal', diagnosis_result:'fit'})">適用条件を確認する →</a>
+              <p class="fc-pr"><span class="fc-keep">紹介リンクから申し込むと、</span><wbr><span class="fc-keep">運営者にも特典が発生します。</span></p>
             </div>
-            <div class="referral-offer referral-offer--maybe" id="result-cta-maybe" hidden>
-              <p class="referral-offer__result-label">診断結果：判断が分かれます</p>
+            <div class="fc-next" id="result-cta-maybe" hidden>
               <p class="referral-offer__note">エリアの確認が済んでいないか、注意条件が多めです。すぐに申し込まず、エリアと適用条件を確認してから判断してください。</p>
               <a href="/articles/coverage-area/" class="btn-secondary"
                  data-cta-id="fit-check-result-maybe-area-link" data-cta-kind="internal" data-cta-page-type="fit-check" data-cta-position="result-maybe" data-cta-destination="coverage-area" data-cta-result="maybe"
-                 onclick="trackCta('journey_click', {'page_type': 'fit-check', 'cta_position': 'result-maybe', 'reader_stage': 'consider', 'destination': 'coverage-area', cta_id:'fit-check-result-maybe-area-link', cta_kind:'internal', diagnosis_result:'maybe'})">エリア確認方法を見る →</a><br>
+                 onclick="trackCta('journey_click', {'page_type': 'fit-check', 'cta_position': 'result-maybe', 'reader_stage': 'consider', 'destination': 'coverage-area', cta_id:'fit-check-result-maybe-area-link', cta_kind:'internal', diagnosis_result:'maybe'})">エリア確認方法を見る →</a>
               <a href="/articles/campaign-guide/" class="referral-offer__link"
                  data-cta-id="fit-check-result-maybe-condition-link" data-cta-kind="internal" data-cta-page-type="fit-check" data-cta-position="result-maybe-sub" data-cta-destination="campaign-guide" data-cta-result="maybe"
                  onclick="trackCta('journey_click', {'page_type': 'fit-check', 'cta_position': 'result-maybe-sub', 'reader_stage': 'consider', 'destination': 'campaign-guide', cta_id:'fit-check-result-maybe-condition-link', cta_kind:'internal', diagnosis_result:'maybe'})">適用条件を確認する →</a>
             </div>
-            <div class="referral-offer referral-offer--maybe" id="result-cta-unfit" hidden>
-              <p class="referral-offer__result-label">診断結果：現時点では向いていない可能性があります</p>
+            <div class="fc-next" id="result-cta-unfit" hidden>
               <p class="referral-offer__note">申し込みを急がず、この先の「向いてない理由と対処法」を確認してから判断することをおすすめします。</p>
               <a href="#section-detail-unfit" class="referral-offer__link"
                  data-cta-id="fit-check-result-unfit-detail-link" data-cta-kind="internal" data-cta-page-type="fit-check" data-cta-position="result-unfit" data-cta-destination="fit-check-detail-unfit" data-cta-result="unfit"
@@ -355,321 +284,148 @@
             </div>
           </div>
 
-          <!-- ② 結果ブロック直下の短い注記 -->
           <p class="diagnosis-disclaimer">チェックした内容からの目安です。注意項目も確認して判断してください。特典の対象判定ではありません。</p>
-
-          <!-- ③ 判定表は詳細として後ろへ -->
-          <h3 id="section-result-detail" class="diagnosis-detail-heading">判定基準の詳しい表</h3>
-          <p class="article-text">エリアの確認状況を最優先で判定し、その上で向いてる人・向いてない人チェックの数を見ます。</p>
-
-          <div class="diagnosis-table-wrap">
-            <table>
-              <caption class="visually-hidden">診断結果の目安</caption>
-              <thead>
-                <tr>
-                  <th scope="col">エリア確認の状況</th>
-                  <th scope="col">向いてる人チェック</th>
-                  <th scope="col">向いてない人チェック</th>
-                  <th scope="col">判断の目安</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>エリア外、または通信不足を確認済みで予備回線なし</td>
-                  <td>問わない</td>
-                  <td>問わない</td>
-                  <td>他の点数に関わらず<strong>現時点では向いていない可能性</strong>が高い</td>
-                </tr>
-                <tr>
-                  <td>未確認</td>
-                  <td>問わない</td>
-                  <td>問わない</td>
-                  <td>生活圏を確認できるまでは判断保留</td>
-                </tr>
-                <tr>
-                  <td>サービスエリア内と確認済み</td>
-                  <td>3つ以上</td>
-                  <td>0〜1つ</td>
-                  <td class="highlight"><strong>向いている</strong>。乗り換えを前向きに検討できる</td>
-                </tr>
-                <tr>
-                  <td>サービスエリア内と確認済み</td>
-                  <td>3つ以上</td>
-                  <td>2つ以上</td>
-                  <td>向いてない項目の対処法を確認してから判断する</td>
-                </tr>
-                <tr>
-                  <td>サービスエリア内と確認済み</td>
-                  <td>2つ以下</td>
-                  <td>2つ以上</td>
-                  <td>現時点では他社の方が合っている可能性がある</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <p class="fc-why" id="section-premise"><b>「向いてない人」も書く理由</b>合わない人に乗り換えを勧めないためです。結果が×や△なら、急いで申し込む必要はありません。</p>
         </section>
 
-        <!-- セクション5: 向いてる理由の深掘り -->
-        <section class="article-section" aria-labelledby="section-detail-fit">
-          <h2 id="section-detail-fit">向いてる理由を深掘り</h2>
-
-          <section aria-labelledby="fit-detail-1">
-            <div class="detail-label detail-label--fit">向いてる理由 1</div>
-            <h3 id="fit-detail-1">月額コストの差が大きい</h3>
-            <p class="article-text">楽天モバイルの「Rakuten最強プラン」は月3,278円でデータ無制限（国内）です。大手キャリアの同等プランと比べると、毎月2,000〜4,000円の差が出るケースが多いです。</p>
-            <p class="article-text">年間で計算すると24,000〜48,000円。この差を「大きい」と感じるかどうかが、乗り換えを決める基準の一つになります。</p>
-            <div class="honest-box">
-              <div class="honest-box__title">運営者の体験例</div>
-              <p>私はauから乗り換えて、月の支払いが約<span class="num">5,500円</span>から<span class="num">3,278円</span>になりました。年間で約2万6千円の節約になっています。楽天市場のポイント還元が上乗せされる分も合わせると、体感ではもう少し大きな差を感じています。</p>
-            </div>
-          </section>
-
-          <section aria-labelledby="fit-detail-2">
-            <div class="detail-label detail-label--fit">向いてる理由 2</div>
-            <h3 id="fit-detail-2">楽天経済圏との相性がいい</h3>
-            <p class="article-text">楽天モバイルの対象プランを契約し、SPU（スーパーポイントアッププログラム）にエントリーすると、楽天市場の対象購入がポイント+4倍になります。自動的に上がるわけではなく、契約後にエントリーが必要な点に注意してください。楽天カードと合わせて使っている方は、毎月の買い物で得られるポイントがさらに増えます。</p>
-            <p class="article-text">月額料金を払いながら、使い方によってはポイントという形で一部が還ってくるイメージです。楽天市場をよく使う方には、相乗効果があります。</p>
-            <div class="point-box">
-              <span class="point-label">POINT</span>
-              SPUの詳細な条件・ポイント還元率は <a href="/articles/spu-checklist/">SPUチェックリスト記事</a> で確認できます。
-            </div>
-          </section>
-
-          <section aria-labelledby="fit-detail-3">
-            <div class="detail-label detail-label--fit">向いてる理由 3</div>
-            <h3 id="fit-detail-3">Rakuten Linkで通話が原則無料</h3>
-            <p class="article-text">「Rakuten Link」アプリを使えば、国内通話が原則無料・無制限でかけられます（0570や188など一部番号は無料対象外）。Androidでは発信・着信ともにアプリ内で完結しますが、iOSでは相手や着信種別によって標準の電話アプリで着信する仕様があります。</p>
-            <p class="article-text">大手キャリアで月1,100円のかけ放題オプションを追加していた方にとっては、その分もコスト削減になります。</p>
-          </section>
-        </section>
-
-        <!-- セクション6: 向いてない理由と対処法 -->
-        <section class="article-section" aria-labelledby="section-detail-unfit">
+        <!-- 向いてない理由と対処法 -->
+        <section class="fc-sec" aria-labelledby="section-detail-unfit">
           <h2 id="section-detail-unfit">向いてない理由と対処法</h2>
-          <p class="article-text">「向いてない」と判断する前に、対処法を確認してください。多くの場合、解決できます。</p>
-
-          <section aria-labelledby="unfit-detail-1">
-            <div class="detail-label detail-label--unfit">向いてない理由 1</div>
-            <h3 id="unfit-detail-1">山間部・離島のエリア問題</h3>
-            <div class="impact-badge impact-badge--mid">影響度：居住エリアによる</div>
-            <p class="article-text">楽天モバイルの公式発表では、2024年10月末時点の4G「データ高速無制限エリア」の人口カバー率は99.9%です。ただしこれはauローミングエリアを含む数値であり、山間部や離島など実際に電波が届きにくい場所は存在します。これは事実として認めます。</p>
-            <div class="cover-box">
-              <div class="cover-box__title">対処法</div>
-              <ul>
-                <li>乗り換え前に<a href="https://network.mobile.rakuten.co.jp/area/" target="_blank" rel="noopener noreferrer">公式エリアマップ</a>で自宅・職場を必ず確認する</li>
-                <li>国内のパートナー回線も容量制限なしで利用できる</li>
-                <li>デュアルSIM対応スマホなら、別回線との2枚挿しで補完できる</li>
+          <div class="fc-look">
+            <section aria-labelledby="unfit-detail-1">
+              <h3 id="unfit-detail-1">エリア外・通信が足りない</h3>
+              <p>公式マップは計算で作られた目安です。エリア内でも、山間部や地下、建物の中ではつながりにくい場合があります。</p>
+              <p class="fc-do"><b>対処法</b>予備の回線を用意できないなら、今の回線を続けるのが安全です。デュアルSIM対応のスマホなら、別の会社の回線を予備にできます。</p>
+              <ul class="fc-links">
+                <li><a href="/articles/coverage-area/">エリアの調べ方と注意点</a></li>
+                <li><a href="https://network.mobile.rakuten.co.jp/area/station/" target="_blank" rel="noopener noreferrer">地下鉄・地下街の対応（公式）</a></li>
               </ul>
-            </div>
-            <p class="article-text">エリアマップは計算上の判定に基づく目安であり、実際の電波状況と異なる場合があります。特に建物内・地下では差が出ることがあるため、自宅・職場をエリアマップで確認した上で、通信の重要度が高い方はデュアルSIMなどで実際の利用環境を試してから乗り換えを判断してください。確認せずに乗り換えるのが一番のリスクです。</p>
-            <div class="related-article">
-              <a href="/articles/coverage-area/" class="related-article__link">
-                <span class="related-article__text">楽天モバイルのエリア確認方法と注意点 →</span>
-              </a>
-            </div>
-          </section>
-
-          <section aria-labelledby="unfit-detail-2">
-            <div class="detail-label detail-label--unfit">向いてない理由 2</div>
-            <h3 id="unfit-detail-2">店頭サポートが少ない問題</h3>
-            <div class="impact-badge impact-badge--low">影響度：アプリ操作ができる方はほぼ問題なし</div>
-            <p class="article-text">大手キャリアと比べると、楽天モバイルショップの店舗数は少ないです。これは事実です。</p>
-            <p class="article-text">ただ、楽天モバイルはオンライン完結を前提に設計されています。申し込みから開通・プラン変更・解約まで、すべて「my楽天モバイル」アプリだけで完結します。</p>
-            <div class="cover-box">
-              <div class="cover-box__title">対処法</div>
-              <ul>
-                <li>my楽天モバイルアプリからほぼすべての手続きが可能</li>
-                <li>チャットサポートは9:00〜23:00で対応（時間外はAIチャット）</li>
-                <li>スマホ初心者の方は、家族・友人のサポートを得ながら手続きするとスムーズ</li>
-              </ul>
-            </div>
-          </section>
-
-          <section aria-labelledby="unfit-detail-3">
-            <div class="detail-label detail-label--unfit">向いてない理由 3</div>
-            <h3 id="unfit-detail-3">一部番号への通話料の問題</h3>
-            <div class="impact-badge impact-badge--low">影響度：Rakuten Linkを活用すれば限定的</div>
-            <p class="article-text">Rakuten Linkを使っても、0570（ナビダイヤル）や188などの一部番号は無料対象外で、OS標準の電話アプリに切り替わり有料になります。料金は番号・サービスごとに異なるため、発信先の案内や公式情報の確認が必要です。これを知らずに乗り換えると、想定外の請求に気づくことがあります。</p>
-            <div class="cover-box">
-              <div class="cover-box__title">対処法</div>
-              <ul>
-                <li>通常の通話（個人・家族・友人・固定電話など）はRakuten Linkで原則無料</li>
-                <li>0570・188など無料対象外の番号への発信は通話料がかかる（頻度が低ければ影響は小さい）</li>
-                <li>通話定額オプション（かけ放題）も、0570・188などの無料対象外番号は対象外となるのが一般的。該当番号への発信が多い方は契約前に条件を確認する</li>
-              </ul>
-            </div>
-            <p class="article-text">0570・188など無料対象外番号への発信が毎日必要な方（コールセンター系の業務など）は、この点を特に注意してください。日常の通話ではRakuten Linkが原則無料の範囲でカバーできる方がほとんどです。</p>
-          </section>
-
-          <section aria-labelledby="unfit-detail-4">
-            <div class="detail-label detail-label--unfit">向いてない理由 4</div>
-            <h3 id="unfit-detail-4">地方出張・旅行先での電波確認</h3>
-            <div class="impact-badge impact-badge--mid">影響度：地方出張が週1以上ある方は要注意</div>
-            <p class="article-text">国内のパートナー回線を含め、データ利用量による月5GBの制限はありません。ただし、山間部・離島・建物内では場所によって電波が弱くなることがあります。</p>
-            <p class="article-text">出張や旅行が多く通信を止められない方は、料金だけで決めず、よく行く場所のエリアと予備回線の必要性を確認してください。</p>
-            <div class="cover-box">
-              <div class="cover-box__title">対処法</div>
-              <ul>
-                <li>地方出張先のエリアマップを事前に確認する</li>
-                <li>動画は事前にダウンロードしておく（Wi-Fi環境で）</li>
-                <li>仕事で通信が必須なら、デュアルSIMで予備回線を用意する</li>
-              </ul>
-            </div>
-            <div class="related-article">
-              <a href="/articles/demerits/" class="related-article__link">
-                <span class="related-article__text">楽天モバイルのデメリット4つと対策を元担当者が解説 →</span>
-              </a>
-            </div>
-          </section>
-        </section>
-
-        <!-- まとめセクション -->
-        <section class="article-section" aria-labelledby="section-summary">
-          <h2 id="section-summary">まとめ：向いてる人・向いてない人を整理すると</h2>
-
-          <div class="summary-table-wrap">
-            <table>
-              <caption class="visually-hidden">向いてる人・向いてない人まとめ</caption>
-              <thead>
-                <tr>
-                  <th scope="col">カテゴリ</th>
-                  <th scope="col">具体的な特徴</th>
-                  <th scope="col">判断</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>生活圏の確認</td>
-                  <td>公式マップで主な利用場所がサービスエリア内だと確認済み、マップが目安であることも理解している</td>
-                  <td class="highlight">向いてる</td>
-                </tr>
-                <tr>
-                  <td>生活圏の確認</td>
-                  <td>まだ公式マップで確認していない</td>
-                  <td>判断保留（要エリア確認）</td>
-                </tr>
-                <tr>
-                  <td>生活圏の確認</td>
-                  <td>エリア外、または実際に通信不足を確認済みで予備回線を用意できない</td>
-                  <td>向いていない可能性が高い</td>
-                </tr>
-                <tr>
-                  <td>楽天利用状況</td>
-                  <td>楽天市場・楽天カードを使っている</td>
-                  <td class="highlight">向いてる</td>
-                </tr>
-                <tr>
-                  <td>データ利用</td>
-                  <td>動画・テザリングを多用する</td>
-                  <td class="highlight">向いてる</td>
-                </tr>
-                <tr>
-                  <td>手続きスタイル</td>
-                  <td>オンライン手続きに抵抗がない</td>
-                  <td class="highlight">向いてる</td>
-                </tr>
-                <tr>
-                  <td>手続きスタイル</td>
-                  <td>店頭サポートが必要なスマホ初心者</td>
-                  <td>慎重に判断</td>
-                </tr>
-                <tr>
-                  <td>通話スタイル</td>
-                  <td>0570・188など無料対象外番号に毎日かける</td>
-                  <td>慎重に判断</td>
-                </tr>
-                <tr>
-                  <td>出張・旅行</td>
-                  <td>地方への出張が週1以上</td>
-                  <td>エリア確認後に判断</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div class="summary-box">
-            <div class="summary-box__title">「向いてる人」の方が多い方へ</div>
-            <p>向いてない項目があったとしても、ほとんどの場合は対処法があります。公式マップの確認でリスクは下げられますが、実際の通信品質を保証するものではありません。<br><br>乗り換えが怖い方は、<strong>1回線だけ試してみる</strong>という選択肢もあります。解約はいつでもアプリから可能です（1年以内は解約事務手数料が発生する場合があります）。</p>
+            </section>
+            <section aria-labelledby="unfit-detail-2">
+              <h3 id="unfit-detail-2">店頭のサポートが必要</h3>
+              <p>楽天モバイルショップでは、申し込みや初期設定の相談ができます。ただし、家電量販店や郵便局内の店舗では、一部対応していないことがあります。</p>
+              <p class="fc-do"><b>対処法</b>近くの店舗と対応内容を先に調べます。契約後の問い合わせは、チャットと電話（9:00〜17:00）でもできます。</p>
+              <ul class="fc-links"><li><a href="https://network.mobile.rakuten.co.jp/shop/" target="_blank" rel="noopener noreferrer">近くの店舗を探す（公式）</a></li></ul>
+            </section>
+            <section aria-labelledby="unfit-detail-3">
+              <h3 id="unfit-detail-3">0570や188などによくかける</h3>
+              <p>Rakuten Linkの無料通話も、月<span class="num">1,100円</span>の「15分（標準）通話かけ放題」も対象外です。料金は番号やサービスで変わります。</p>
+              <p class="fc-do"><b>対処法</b>よくかける番号が対象外かを先に確認します。仕事などで毎日かけるなら、通話料も含めて今の契約と比べてください。</p>
+              <ul class="fc-links"><li><a href="https://network.mobile.rakuten.co.jp/service/rakuten-link/" target="_blank" rel="noopener noreferrer">無料通話の対象外を見る（公式）</a></li></ul>
+            </section>
+            <section aria-labelledby="unfit-detail-4">
+              <h3 id="unfit-detail-4">地方への出張・旅行が多い</h3>
+              <p>au回線につながるパートナー回線エリアでも、データは無制限で使えます。ただし、山間部や建物の中では電波が弱くなる場合があります。</p>
+              <p class="fc-do"><b>対処法</b>よく行く場所もマップで確認します。仕事で通信を止められないなら、予備の回線を用意してください。</p>
+              <ul class="fc-links"><li><a href="/articles/demerits/">デメリット4つと対策</a></li></ul>
+            </section>
           </div>
         </section>
 
-        <!-- FAQ セクション -->
-        <section class="article-section" aria-labelledby="section-faq">
+        <!-- 向いてる理由 -->
+        <section class="fc-sec" aria-labelledby="section-detail-fit">
+          <h2 id="section-detail-fit">向いてる理由</h2>
+          <div class="fc-look">
+            <section aria-labelledby="fit-detail-1">
+              <h3 id="fit-detail-1">料金は、使った分で3段階</h3>
+              <ol class="fc-fee">
+                <li><span><span class="num">3GB</span>まで</span><b class="num">1,078<small>円</small></b></li>
+                <li><span><span class="num">20GB</span>まで</span><b class="num">2,178<small>円</small></b></li>
+                <li><span><span class="num">20GB</span>超</span><b class="num">3,278<small>円</small></b></li>
+              </ol>
+              <p class="fc-note">Rakuten最強プランの月額（税込）。通話料・端末代などは別です。</p>
+              <p class="fc-me"><b>運営者の体験例</b>私はauから乗り換えて、月の支払いが約<span class="num">5,500円</span>から<span class="num">3,278円</span>になりました。差額は、今の契約と使い方で変わります。</p>
+            </section>
+            <section aria-labelledby="fit-detail-2">
+              <h3 id="fit-detail-2">楽天市場の買い物でポイントが増える</h3>
+              <p>契約中にSPU（楽天市場のポイントアップ）へエントリーすると、対象の買い物が+4倍です。自動では増えません。増えた分は期間限定ポイントで、月<span class="num">2,000pt</span>までです。</p>
+              <ul class="fc-links"><li><a href="/articles/spu-checklist/">SPUの条件を確認する</a></li></ul>
+            </section>
+            <section aria-labelledby="fit-detail-3">
+              <h3 id="fit-detail-3">Rakuten Linkなら国内通話が原則無料</h3>
+              <p>固定電話や他社のスマホにもかけられます。0570や188などは対象外です。標準の電話アプリからかけると<span class="num">30秒22円</span>かかります。iPhoneでは、標準の電話アプリに着信する場合があります。</p>
+            </section>
+          </div>
+        </section>
+
+        <!-- 判定のしくみ -->
+        <section class="fc-sec" aria-labelledby="section-result-detail">
+          <span id="section-summary"></span>
+          <h2 id="section-result-detail">判定のしくみ</h2>
+          <p class="fc-text">チェックの数より、エリアの確認を優先します。上から順に当てはめます。</p>
+          <ol class="fc-rules">
+            <li><strong>エリア外か通信不足で、予備の回線もない</strong>
+              <dl><div><dt>ほかのチェックは問わない</dt><dd>× 現時点では向いていない可能性</dd></div></dl></li>
+            <li><strong>エリア内だと確かめていない</strong>
+              <dl><div><dt>ほかのチェックは問わない</dt><dd>△ 確認できるまで判断を保留</dd></div></dl></li>
+            <li><strong>エリア内だと確認した</strong>
+              <dl>
+                <div><dt>向いてる条件3つ以上・注意条件1つ以下</dt><dd>○ 向いている可能性が高い</dd></div>
+                <div><dt>向いてる条件2つ以下・注意条件2つ以上</dt><dd>× 他社の方が合う可能性</dd></div>
+                <div><dt>それ以外</dt><dd>△ 判断が分かれる</dd></div>
+              </dl></li>
+          </ol>
+        </section>
+
+        <!-- FAQ -->
+        <section class="fc-sec" aria-labelledby="section-faq">
           <h2 id="section-faq">よくある疑問</h2>
           <div class="faq-list">
-
             <div class="faq-item">
-              <button class="faq-question" aria-expanded="false" id="faq-btn-1" aria-controls="faq-panel-1">
-                <span class="faq-question__q" aria-hidden="true">Q</span>
-                <span class="faq-question__text">auから楽天モバイルに乗り換えて後悔しませんか？</span>
-                <span class="faq-question__icon" aria-hidden="true">+</span>
+              <button type="button" class="faq-question" aria-expanded="false" id="faq-btn-1" aria-controls="faq-panel-1">
+                <span class="faq-question__text">auから楽天モバイルに乗り換えて後悔しませんか？<span class="fc-faq-short">電波・通話アプリ・サポートの3つを先に確かめると、後悔を減らせます。</span></span>
+                <span class="faq-question__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-answer" role="region" id="faq-panel-1" aria-labelledby="faq-btn-1">
                 <div class="faq-answer__inner">
-                  <div class="faq-answer__body">私自身がauから乗り換えて5年以上になります。通信状況は場所・建物・端末・時間帯で変わるため一律には判断できません。自宅・職場・通勤路など、よく行く場所を公式エリアマップで確認する、Rakuten Linkを使いこなす、この2点を押さえれば後悔リスクは大きく下がります。</div>
+                  <div class="faq-answer__body"><p>後悔につながりやすいのは、自宅や職場のエリアを確認しなかった、Rakuten Linkを知らずに標準の電話アプリで話していた、店頭で頼れると思っていた、という場合です。通信状況は場所・建物・端末・時間帯で変わるため、よく行く場所を公式エリアマップで確認してから判断してください。</p><p class="fc-faq-link"><a href="/articles/regret-reasons/">後悔した理由と対策を見る</a></p></div>
                 </div>
               </div>
             </div>
-
             <div class="faq-item">
-              <button class="faq-question" aria-expanded="false" id="faq-btn-2" aria-controls="faq-panel-2">
-                <span class="faq-question__q" aria-hidden="true">Q</span>
-                <span class="faq-question__text">楽天モバイルはどんな人に最もメリットが大きいですか？</span>
-                <span class="faq-question__icon" aria-hidden="true">+</span>
+              <button type="button" class="faq-question" aria-expanded="false" id="faq-btn-2" aria-controls="faq-panel-2">
+                <span class="faq-question__text">楽天モバイルはどんな人に向いていますか？<span class="fc-faq-short">いつもの場所がエリア内で、データをよく使う方や、楽天市場で買い物をする方です。</span></span>
+                <span class="faq-question__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-answer" role="region" id="faq-panel-2" aria-labelledby="faq-btn-2">
                 <div class="faq-answer__inner">
-                  <div class="faq-answer__body">自宅・職場・通勤路を公式エリアマップで確認済みで、楽天市場・楽天カードを使っていて、データ通信量が多い方が最もメリットを受けやすいです。月額コストの削減に加え、楽天経済圏でのポイント還元も増えるため、複合的な恩恵があります。</div>
+                  <div class="faq-answer__body"><p>公式マップは目安で、屋内や地下ではつながりにくい場合があります。そのことを分かったうえで使え、オンラインの手続きに抵抗がない方に向いています。国内のデータは<span class="num">20GB</span>を超えても月<span class="num">3,278円</span>（税込）です。混雑時などは速度が制御される場合があります。</p></div>
                 </div>
               </div>
             </div>
-
             <div class="faq-item">
-              <button class="faq-question" aria-expanded="false" id="faq-btn-3" aria-controls="faq-panel-3">
-                <span class="faq-question__q" aria-hidden="true">Q</span>
-                <span class="faq-question__text">乗り換えて合わなかった場合、解約はできますか？</span>
-                <span class="faq-question__icon" aria-hidden="true">+</span>
+              <button type="button" class="faq-question" aria-expanded="false" id="faq-btn-3" aria-controls="faq-panel-3">
+                <span class="faq-question__text">乗り換えて合わなかった場合、解約はできますか？<span class="fc-faq-short">できます。ただし、使い始めてから1年以内は解約事務手数料がかかります。</span></span>
+                <span class="faq-question__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-answer" role="region" id="faq-panel-3" aria-labelledby="faq-btn-3">
                 <div class="faq-answer__inner">
-                  <div class="faq-answer__body">my楽天モバイルアプリからいつでも解約できます。なお、2025年4月1日以降に回線利用を開始した場合、1年以内の解約には解約事務手数料（最大1,078円税込）が発生します。詳細は申し込み時に公式サイトでご確認ください。</div>
+                  <div class="faq-answer__body"><p>2025年4月1日以降に利用を始めた回線が対象です。Rakuten最強プランの手数料は最大<span class="num">1,078円</span>、Rakuten最強U-NEXTは<span class="num">1,100円</span>です（税込）。手続きは「my 楽天モバイル」（Web版、またはRakuten Linkアプリ内）からできます。月の途中で解約しても、料金は日割りになりません。</p></div>
                 </div>
               </div>
             </div>
-
             <div class="faq-item">
-              <button class="faq-question" aria-expanded="false" id="faq-btn-4" aria-controls="faq-panel-4">
-                <span class="faq-question__q" aria-hidden="true">Q</span>
-                <span class="faq-question__text">楽天モバイルはデメリットが多いと聞きますが本当ですか？</span>
-                <span class="faq-question__icon" aria-hidden="true">+</span>
+              <button type="button" class="faq-question" aria-expanded="false" id="faq-btn-4" aria-controls="faq-panel-4">
+                <span class="faq-question__text">楽天モバイルはデメリットが多いと聞きますが本当ですか？<span class="fc-faq-short">場所による電波の差、オンライン中心の手続き、無料対象外の番号があります。</span></span>
+                <span class="faq-question__icon" aria-hidden="true"></span>
               </button>
               <div class="faq-answer" role="region" id="faq-panel-4" aria-labelledby="faq-btn-4">
                 <div class="faq-answer__inner">
-                  <div class="faq-answer__body">デメリットは確かにあります。ただ、「致命的な欠点」ではなく「事前に知っておけば対処できること」がほとんどです。デメリットの詳細と対処法は、こちらの記事で詳しく解説しています。</div>
+                  <div class="faq-answer__body"><p>自宅や職場がエリア外、または通信が足りず、予備の回線も用意できない方には向いていません。店頭のサポートが必要な方、0570や188などに毎日のようにかける方も、先に対処法を確認してください。</p><p class="fc-faq-link"><a href="/articles/demerits/">デメリット4つと対策を見る</a></p></div>
                 </div>
               </div>
             </div>
-
           </div>
+          <p class="fc-note">料金・エリア・サポートの条件は、2027年1月1日に公式の<a href="https://network.mobile.rakuten.co.jp/fee/saikyo-plan/" target="_blank" rel="noopener noreferrer">料金プラン</a>・<a href="https://network.mobile.rakuten.co.jp/area/" target="_blank" rel="noopener noreferrer">エリア</a>・<a href="https://network.mobile.rakuten.co.jp/support/inquiry/" target="_blank" rel="noopener noreferrer">問い合わせ窓口</a>で確認しました。</p>
         </section>
 
-        <!-- 補完記事への誘導 -->
-        <section class="article-section" aria-labelledby="section-related">
+        <section class="fc-more" aria-labelledby="section-related">
           <h2 id="section-related">あわせて読みたい</h2>
-          <div class="article-list" role="list">
-            <a href="/articles/demerits/" class="article-card" role="listitem">
-              <span class="article-card__text">楽天モバイルのデメリット4つ｜おすすめしない人と対策を元担当者が解説</span>
-              <span class="article-card__arrow" aria-hidden="true">›</span>
-            </a>
-            <a href="/articles/regret-reasons/" class="article-card" role="listitem">
-              <span class="article-card__text">楽天モバイルで後悔した理由ランキング｜社員が原因と対策を解説</span>
-              <span class="article-card__arrow" aria-hidden="true">›</span>
-            </a>
-            <a href="/articles/coverage-area/" class="article-card" role="listitem">
-              <span class="article-card__text">楽天モバイルのエリア確認方法と注意点</span>
-              <span class="article-card__arrow" aria-hidden="true">›</span>
-            </a>
-          </div>
+          <ul class="fc-links">
+            <li><a href="/articles/demerits/">楽天モバイルのデメリット4つ</a></li>
+            <li><a href="/articles/regret-reasons/">後悔した理由ランキング</a></li>
+            <li><a href="/articles/coverage-area/">エリアの確認方法と注意点</a></li>
+          </ul>
         </section>
 
         <!-- LINEバナー -->
@@ -680,12 +436,12 @@
 
         <!-- 末尾CTA -->
         <div class="article-cta">
-          <p class="article-cta__title">診断の次は、紹介特典の条件確認へ</p>
-          <p class="article-cta__sub">対象条件・付与時期・申し込み手順を確認してから、従業員紹介ページへ進めます。</p>
+          <p class="article-cta__title"><span class="fc-keep">向いていると感じた方は、</span><wbr><span class="fc-keep">紹介特典の条件へ</span></p>
+          <p class="article-cta__sub"><span class="fc-keep">対象条件・付与時期・手順を</span><wbr><span class="fc-keep">申し込む前に確認できます。</span></p>
           <a href="/articles/campaign-guide/" class="btn-primary"
              data-cta-id="fit-check-bottom-campaign-guide" data-cta-kind="internal" data-cta-page-type="fit-check" data-cta-position="bottom" data-cta-destination="campaign-guide"
              onclick="trackCta('journey_click', {'page_type': 'fit-check', 'cta_position': 'bottom', 'reader_stage': 'consider', 'destination': 'campaign-guide', cta_id:'fit-check-bottom-campaign-guide', cta_kind:'internal'})">従業員紹介特典の<wbr>条件を見る</a>
-          <p class="article-cta__note">まだ迷っている方は <a href="/articles/demerits/">デメリット記事でさらに詳しく確認する</a></p>
+          <p class="article-cta__note"><span class="fc-keep">迷っている方は、先に</span><wbr><a href="/articles/demerits/">デメリットを確認する</a></p>
         </div>
 
       </article>
@@ -712,6 +468,15 @@
         fit: document.getElementById('result-cta-fit'),
         maybe: document.getElementById('result-cta-maybe'),
         unfit: document.getElementById('result-cta-unfit')
+      };
+      // 表示だけに使う要素。判定名は結果の区分ごとに固定（文節ごとに折り返す）
+      var resultPanel = document.getElementById('fc-result');
+      var verdict = document.getElementById('diagnosis-verdict');
+      var jump = document.getElementById('fc-jump');
+      var verdicts = {
+        fit: ['診断結果：', '向いている', '可能性が高いです'],
+        maybe: ['診断結果：', '判断が分かれます'],
+        unfit: ['診断結果：', '現時点では', '向いていない', '可能性があります']
       };
       var diagnosisStarted = false;
       var lastResultKey = 'initial';
@@ -753,6 +518,8 @@
         var coverageStop = document.querySelector('.diagnosis-input--coverage-stop:checked') !== null;
         fitScore.textContent = String(fit);
         unfitScore.textContent = String(unfit);
+        document.getElementById('fit-pips').style.setProperty('--n', fit);
+        document.getElementById('unfit-pips').style.setProperty('--n', unfit);
 
         // 判定ロジック本体（分岐・しきい値）は components/fit-check-diagnosis.js に切り出し済み。値・優先順位は変更していない。
         var diagnosis = window.FitCheckDiagnosis.diagnoseFitCheck({
@@ -778,6 +545,13 @@
             activeEl.classList.add('referral-offer--active');
           }
           lastResultKey = diagnosis.resultKey;
+          resultPanel.dataset.result = diagnosis.resultKey;
+          verdict.replaceChildren.apply(verdict, (verdicts[diagnosis.resultKey] || []).map(function (phrase) {
+            var span = document.createElement('span');
+            span.textContent = phrase;
+            return span;
+          }));
+          jump.classList.toggle('is-on', diagnosis.resultKey !== 'initial');
         }
 
         if (resultViewWatches) {

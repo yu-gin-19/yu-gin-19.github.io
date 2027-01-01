@@ -51,3 +51,24 @@ ahamoの2026年12月1日料金改定に合わせた訂正（G057・G058）で使
 - 120GB超：ahamoは最大1Mbps（上記#2）。冒頭の結論・料金表・FAQ1を「40GB超〜120GBは楽天モバイルが安い／120GB超は単純比較できない」に統一。上限設定オプション利用時は料金がステップで止まる代わりに最大1Mbpsになる旨を明記し、表の40GB超は上限なしで高速通信を使う場合の比較と注記
 - 海外ローミング：楽天の通常2GBとキャンペーン増量8GBを区別し、「追加料金なし」と「国内の料金段階を決めるデータ利用量への加算」を分けて記載（上記#15）
 - FAQ4：楽天経済圏の有無だけでahamoが優位と断定せず、データ使用量・生活圏の電波・通話頻度で判断する説明に変更
+
+## 全面改修（G120）時の再確認（2027-01-01）
+
+公式ページとPDFを直接取得して本文を確認した。原稿値（ahamo 3,135円、楽天 1,078円・2,178円・3,278円）との差はない。
+
+| 主張・数値 | 公式URL | 本文の該当箇所 |
+|---|---|---|
+| 楽天：3GBまで1,078円、20GBまで2,178円、20GB超過後3,278円。混雑時などは速度制御の場合あり | https://network.mobile.rakuten.co.jp/fee/saikyo-plan/ 、https://network.mobile.rakuten.co.jp/terms/pdf/rakuten_mobile_voice_sim_pricelist.pdf | 早見表、月別の例、40GB超、FAQ1 |
+| ahamo：40GB以下3,135円、40GB超60GB以下4,125円、60GB超120GB以下5,115円。120GB超は通信制限 | https://ahamo.com/plan/ 、https://www.docomo.ne.jp/info/news_release/2026/09/25_00.html | 早見表、40GB超、FAQ1 |
+| 120GB超、または上限設定のデータ量を超えると国内・海外とも最大1Mbps | https://ahamo.com/services/roaming-data/index.html 、https://www.docomo.ne.jp/charge/upper_limit_option/ | 早見表、40GB超、FAQ1 |
+| 上限設定は無料で40GB・60GBを選べ、料金は設定したステップで止まる。2026年11月1日時点の契約者（大盛りオプション契約中を除く）は12月1日から40GBに設定 | https://ahamo.com/plan/ | 40GB超の注意 |
+| 大盛りオプションは2026年11月30日に終了 | https://www.docomo.ne.jp/info/news_release/2026/09/25_00.html | 40GB超の注意（対象外の説明のみ） |
+| ahamoの通話：5分以内無料、超過後30秒22円。かけ放題は月1,100円。0570・188などは対象外 | https://ahamo.com/plan/ | 通話 |
+| 楽天の通話：Rakuten Linkは国内通話無料（0570・188などは対象外）、標準の電話アプリは30秒22円 | https://network.mobile.rakuten.co.jp/service/rakuten-link/ | 通話 |
+| 楽天の15分（標準）通話かけ放題：月1,100円。1回15分まで無料、超過分は30秒22円 | https://network.mobile.rakuten.co.jp/service/standard-free-call/ 、料金表PDF | 通話。以前の「月1,100円（通常電話アプリ用）」に15分の上限を追記 |
+| 最強家族割：グループに参加した家族1人につき月110円引き | https://network.mobile.rakuten.co.jp/fee/family/ | 家族割 |
+| SPU：契約中にエントリーで楽天市場+4倍、月2,000ptまで、期間限定ポイント | https://network.mobile.rakuten.co.jp/campaign/spu/ | ポイント |
+| ポイ活オプション：月2,200円、基本料は5,115円に固定、合計7,315円、還元3〜10%、月4,000ptまで | https://ahamo.com/special/poikatsu/ 、https://ahamo.com/plan/ | ポイント |
+| 海外：楽天は107の国・地域で月10GB（通常2GB＋増量8GB）、ahamoは91の国・地域で最大40GB、15日経過後は最大128kbps、追加は1日980円 | https://network.mobile.rakuten.co.jp/service/global/overseas/ 、https://ahamo.com/services/roaming-data/index.html | FAQ5 |
+
+月別の例（税込の基本料のみ）：21/21/21GBは楽天3,278円×3＝9,834円、ahamo 3,135円×3＝9,405円で、ahamoが429円安い。19/21/23GBは楽天2,178円＋3,278円×2＝8,734円で、楽天が671円安い。

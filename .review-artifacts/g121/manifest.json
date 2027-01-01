@@ -2,9 +2,9 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g121-renew-fit-check",
   "base_main": "b41586821e1d1ed1d72f606617d1383cc1c34caf",
-  "source_sha": "423a4b3ae53eab274564e19849c5d5fb09ba22e1",
+  "source_sha": "f5c85fd7134d37ef38cc32b425269262637506f6",
   "page": "/articles/fit-check/",
-  "captured_at": "2027-01-01T08:15:27+00:00",
+  "captured_at": "2027-01-01T08:31:38+00:00",
   "viewports": [
     "320x700",
     "375x812",
@@ -21,15 +21,16 @@
     "PNGは容量を抑えるため128色に減色"
   ],
   "verified": [
-    "全512通りで判定・結果文・点数・表示リンクが変更前と一致（Chromium・WebKitGTK）",
-    "320/375/390/393/414/430/768/1200pxと文字200%の320/375/393pxで、6つの選択状態とFAQを開いた状態を確認：横あふれ・ナビの重なり・金額の分断・中心ずれ・移動先の見切れなし（両エンジン）",
+    "全512通りで判定・動的メッセージ・点数・表示リンクが変更前と一致（Chromium・WebKitGTK）。結果の補足文は「判断が分かれる」の1文だけを意図して変更",
+    "320/375/390/393/414/430/768/1200pxと文字200%の320/375/393pxで、8つの選択状態（エリア確認済み・注意0個の2通りを含む）とFAQを開いた状態を確認：横あふれ・ナビの重なり・金額の分断・中心ずれ・移動先の見切れなし（両エンジン）",
     "計測リンク7個の行き先・属性・クリック時の引数が変更前と一致し、1クリック1回",
     "fit→unfit→maybeを0.5秒ごとに切り替えても、旧結果のcta_viewとdiagnosis_result_viewは送られない",
     "Tab・Spaceの操作で、フォーカスとスクロール位置が動かない"
   ],
   "notes": [
     "結果・CTAなど部分画像は要素の範囲で切り抜いているため、左右の余白は写らない。余白はfullとfirstで確認",
-    "iPhone実機・VoiceOverでの読み上げは未確認"
+    "iPhone実機・VoiceOverでの読み上げは未確認",
+    "「判断が分かれる」の補足文の修正後に、全画像を撮り直した"
   ],
   "images": [
     {
@@ -66,6 +67,20 @@
       "engine": "Chromium",
       "text": "200%",
       "state": "結果：向いている"
+    },
+    {
+      "path": ".review-artifacts/g121/after-text200_320_result-maybe-area-ok-1-0.png",
+      "width": 320,
+      "engine": "Chromium",
+      "text": "200%",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after-text200_320_result-maybe-area-ok-2-0.png",
+      "width": 320,
+      "engine": "Chromium",
+      "text": "200%",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
     },
     {
       "path": ".review-artifacts/g121/after-text200_320_result-maybe.png",
@@ -117,6 +132,20 @@
       "state": "結果：向いている"
     },
     {
+      "path": ".review-artifacts/g121/after-text200_375_result-maybe-area-ok-1-0.png",
+      "width": 375,
+      "engine": "Chromium",
+      "text": "200%",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after-text200_375_result-maybe-area-ok-2-0.png",
+      "width": 375,
+      "engine": "Chromium",
+      "text": "200%",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
+    },
+    {
       "path": ".review-artifacts/g121/after-text200_375_result-maybe.png",
       "width": 375,
       "engine": "Chromium",
@@ -164,6 +193,20 @@
       "engine": "Chromium",
       "text": "200%",
       "state": "結果：向いている"
+    },
+    {
+      "path": ".review-artifacts/g121/after-text200_393_result-maybe-area-ok-1-0.png",
+      "width": 393,
+      "engine": "Chromium",
+      "text": "200%",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after-text200_393_result-maybe-area-ok-2-0.png",
+      "width": 393,
+      "engine": "Chromium",
+      "text": "200%",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
     },
     {
       "path": ".review-artifacts/g121/after-text200_393_result-maybe.png",
@@ -234,6 +277,20 @@
       "engine": "Chromium",
       "text": "通常",
       "state": "結果欄・未選択"
+    },
+    {
+      "path": ".review-artifacts/g121/after_1200_result-maybe-area-ok-1-0.png",
+      "width": 1200,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after_1200_result-maybe-area-ok-2-0.png",
+      "width": 1200,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
     },
     {
       "path": ".review-artifacts/g121/after_1200_result-maybe.png",
@@ -311,6 +368,20 @@
       "engine": "Chromium",
       "text": "通常",
       "state": "結果欄・未選択"
+    },
+    {
+      "path": ".review-artifacts/g121/after_320_result-maybe-area-ok-1-0.png",
+      "width": 320,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after_320_result-maybe-area-ok-2-0.png",
+      "width": 320,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
     },
     {
       "path": ".review-artifacts/g121/after_320_result-maybe.png",
@@ -397,6 +468,20 @@
       "state": "結果欄・未選択"
     },
     {
+      "path": ".review-artifacts/g121/after_375_result-maybe-area-ok-1-0.png",
+      "width": 375,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after_375_result-maybe-area-ok-2-0.png",
+      "width": 375,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
+    },
+    {
       "path": ".review-artifacts/g121/after_375_result-maybe.png",
       "width": 375,
       "engine": "Chromium",
@@ -481,6 +566,20 @@
       "state": "結果欄・未選択"
     },
     {
+      "path": ".review-artifacts/g121/after_393_result-maybe-area-ok-1-0.png",
+      "width": 393,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after_393_result-maybe-area-ok-2-0.png",
+      "width": 393,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
+    },
+    {
       "path": ".review-artifacts/g121/after_393_result-maybe.png",
       "width": 393,
       "engine": "Chromium",
@@ -563,6 +662,20 @@
       "engine": "Chromium",
       "text": "通常",
       "state": "結果欄・未選択"
+    },
+    {
+      "path": ".review-artifacts/g121/after_768_result-maybe-area-ok-1-0.png",
+      "width": 768,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
+      "path": ".review-artifacts/g121/after_768_result-maybe-area-ok-2-0.png",
+      "width": 768,
+      "engine": "Chromium",
+      "text": "通常",
+      "state": "結果：判断が分かれる（エリア確認済み・向いてる条件2・注意0）"
     },
     {
       "path": ".review-artifacts/g121/after_768_result-maybe.png",
@@ -670,6 +783,13 @@
       "state": "変更後 結果：向いている"
     },
     {
+      "path": ".review-artifacts/g121/webkit-text200_320_result-maybe-area-ok-1-0.png",
+      "width": 320,
+      "engine": "WebKitGTK 2.52.6",
+      "text": "200%",
+      "state": "変更後 結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
       "path": ".review-artifacts/g121/webkit-text200_375_first.png",
       "width": 375,
       "engine": "WebKitGTK 2.52.6",
@@ -682,6 +802,13 @@
       "engine": "WebKitGTK 2.52.6",
       "text": "200%",
       "state": "変更後 結果：向いている"
+    },
+    {
+      "path": ".review-artifacts/g121/webkit-text200_375_result-maybe-area-ok-1-0.png",
+      "width": 375,
+      "engine": "WebKitGTK 2.52.6",
+      "text": "200%",
+      "state": "変更後 結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
     },
     {
       "path": ".review-artifacts/g121/webkit-text200_393_first.png",
@@ -698,6 +825,13 @@
       "state": "変更後 結果：向いている"
     },
     {
+      "path": ".review-artifacts/g121/webkit-text200_393_result-maybe-area-ok-1-0.png",
+      "width": 393,
+      "engine": "WebKitGTK 2.52.6",
+      "text": "200%",
+      "state": "変更後 結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
       "path": ".review-artifacts/g121/webkit_375_first.png",
       "width": 375,
       "engine": "WebKitGTK 2.52.6",
@@ -712,6 +846,13 @@
       "state": "変更後 結果：向いている"
     },
     {
+      "path": ".review-artifacts/g121/webkit_375_result-maybe-area-ok-1-0.png",
+      "width": 375,
+      "engine": "WebKitGTK 2.52.6",
+      "text": "通常",
+      "state": "変更後 結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
+    },
+    {
       "path": ".review-artifacts/g121/webkit_393_first.png",
       "width": 393,
       "engine": "WebKitGTK 2.52.6",
@@ -724,6 +865,13 @@
       "engine": "WebKitGTK 2.52.6",
       "text": "通常",
       "state": "変更後 結果：向いている"
+    },
+    {
+      "path": ".review-artifacts/g121/webkit_393_result-maybe-area-ok-1-0.png",
+      "width": 393,
+      "engine": "WebKitGTK 2.52.6",
+      "text": "通常",
+      "state": "変更後 結果：判断が分かれる（エリア確認済み・向いてる条件1・注意0）"
     }
   ]
 }

@@ -15,6 +15,11 @@
 .av .breadcrumb a:hover { color: var(--av-r); }
 .av .site-logo { display: flex; align-items: center; gap: 8px; }
 .av-logo-face { width: 28px; height: 28px; margin: -4px 0; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px #ead3df; }
+/* 文字を拡大して3つが1行に収まらないとき：重ねずに次の行へ送る。通常の大きさでは1行のまま */
+.av .site-nav { flex-wrap: wrap; }
+.av .site-nav a { min-width: max-content; }
+/* 行が増えたヘッダーに移動先の見出しが隠れないよう、文字が16pxより大きい分だけ余白を足す（通常は0） */
+.av article :is(section, span)[id] { scroll-margin-top: max(0px, calc((1em - 16px) * 7)); }
 .av .disclosure-banner { padding: 6px 0; font-size: 13px; }
 .av article a:not(.btn-primary):not(.btn-line):not(.sns-links__btn) { color: var(--av-r); text-decoration: underline; text-underline-offset: 3px; }
 /* 短い語句が1〜2文字だけ次の行に残るのを防ぐ */
@@ -115,7 +120,9 @@
 
 /* 40GB超：ahamoの階段と、動かない楽天の線。高さは金額に比例（100円＝0.2em） */
 .av-steps { margin: 18px 0 6px; }
-.av-steps figcaption { font-size: 14px; color: #333; }
+.av-steps figcaption { margin-bottom: 14px; font-size: 14px; line-height: 1.7; color: #333; }
+.av-steps figcaption b { display: block; font-size: 16px; line-height: 1.5; color: #1a1a1a; }
+.av-steps__key { font-size: 14px; color: #333; }
 .av-steps__plot { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; height: 10.6em; font-size: 16px; border-bottom: 3px solid #1a1a1a; }
 .av-steps__bar { display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 2.6em; text-align: center; background: var(--av-a); color: #fff; }
 .av-steps__bar + .av-steps__bar { border-left: 1px solid #fff; }
@@ -127,10 +134,12 @@
 .av-steps__bar .av-yen { font-size: clamp(17px, 5.2vw, 25px); }
 .av-steps__x { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; text-align: center; font-size: 14px; font-weight: 800; line-height: 1.5; padding-top: 6px; }
 .av-steps__x small { display: block; font-size: 13px; font-weight: 400; }
-/* 文字を拡大して金額が棒に収まらないとき：図を省き、下の一覧だけで伝える */
+.av-steps__x .av-steps__fee { display: none; }
+/* 文字を拡大して金額が棒に収まらないとき：図を省き、金額を加えた一覧で伝える */
 .av-steps { container-type: inline-size; }
 @container (max-width: 15em) {
-  .av-steps__plot, .av-steps figcaption { display: none; }
+  .av-steps__plot, .av-steps__key { display: none; }
+  .av-steps__x .av-steps__fee { display: block; }
   .av-steps__x { grid-template-columns: 1fr; gap: 10px; }
 }
 .av-alert { margin: 18px 0; padding: 12px 14px; background: #fff; border-left: 5px solid #b27a00; font-size: 15px; line-height: 1.75; }

@@ -50,9 +50,33 @@ const tests = {
     has(rows[0], '3GB以下', yen(rakuten(3)), `${yen(ahamo(3).fee - rakuten(3))}安い`);
     has(rows[1], '3GB超〜20GB以下', yen(rakuten(20)), `${yen(ahamo(20).fee - rakuten(20))}安い`);
     has(rows[2], '20GB超〜40GB以下', yen(rakuten(40)), yen(ahamo(40).fee), `${yen(rakuten(40) - ahamo(40).fee)}安い`);
-    has(rows[4], '高速のまま', yen(ahamo(60).fee), yen(ahamo(120).fee), `${yen(ahamo(60).fee - rakuten(60))}以上安い`);
+    has(rows[4], '高速のまま', '40GB超〜120GB以下', yen(ahamo(60).fee), yen(ahamo(120).fee), `${yen(ahamo(60).fee - rakuten(60))}以上安い`);
     has(rows[5], '上限設定', yen(ahamo(50, 40).fee), '最大1Mbps');
     assert.doesNotMatch(rows[5], /安い/); // 速度が違うため優劣を示さない
+  },
+  '料金グラフの範囲・条件・金額が、図と一覧のどちらでも正しい'() {
+    const fig = body.match(/<figure class="av-steps">[\s\S]*?<\/figure>/)[0];
+    const caption = text(fig.match(/<figcaption>[\s\S]*?<\/figcaption>/)[0]);
+    ['ahamoの上限を設定せず、高速のまま使う場合', '20GBを超えた月'].forEach((w) => assert.ok(caption.includes(w), w));
+    const bars = [...fig.matchAll(/<div class="av-steps__bar">([\s\S]*?)<\/div>/g)].map((m) => text(m[1]));
+    const items = [...fig.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => text(m[1]));
+    assert.deepEqual(bars, [40, 60, 120].map((gb) => yen(ahamo(gb).fee)));
+    assert.deepEqual(items, [[20, 40], [40, 60], [60, 120]].map(([over, max]) => {
+      const [r, a] = [rakuten(max), ahamo(max).fee];
+      assert.deepEqual([rakuten(over + 0.01), ahamo(over + 0.01).fee], [r, a]); // 範囲内で料金が変わらない
+      return `${over}GB超〜${max}GB以下ahamo${yen(a)}楽天モバイル${yen(r)}${a < r ? 'ahamo' : '楽天'}が${yen(Math.abs(a - r))}安い`;
+    }));
+    // 文字の拡大で一覧に切り替わっても、条件の説明は隠さず、両社の金額を出す
+    const css = fs.readFileSync(path.join(DIR, 'article.css'), 'utf8');
+    assert.doesNotMatch(css, /figcaption[^{}]*\{[^}]*display:\s*none/);
+    assert.match(css, /@container[^{]*\{[^@]*\.av-steps__fee \{ display: block; \}/);
+  },
+  '家族割の比較と、下限のない料金範囲の表記がない'() {
+    const family = part('<section id="family">', '</section>');
+    assert.equal(rakuten(40) - 110 - ahamo(40).fee, 33);
+    assert.ok(family.includes('20GB超〜40GB以下なら、ahamoの方が33円安くなります'));
+    const all = text(body) + JSON.stringify(ld);
+    assert.doesNotMatch(all, /(?<!超〜)40GB以下なら|(?:40|60|120)GBまで(?:ahamoが|楽天が)/);
   },
   '平均21GBの2例の合計と差額が計算と一致する'() {
     const cases = body.split('<figure class="av-case">').slice(1).map((c) => text(c.split('</figure>')[0]));

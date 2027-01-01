@@ -57,10 +57,10 @@
 .dm-pick a::after { content: ""; flex: none; width: 10px; height: 10px; margin-top: -5px; border: solid var(--dm-r); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 @media (hover: hover) { .dm-pick a:hover { background: var(--dm-r-pale); } }
 
-/* 各項目の見出し */
-.dm-head { display: flex; align-items: flex-start; gap: 12px; padding-top: 18px; border-top: 3px solid #1a1a1a; margin-bottom: 10px; }
+/* 各項目の見出し。文字を拡大して幅が足りないときは、アイコンの下に見出しを送る */
+.dm-head { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px; padding-top: 18px; border-top: 3px solid #1a1a1a; margin-bottom: 10px; }
 .dm-head .dm-ico { width: 52px; height: 52px; }
-.dm .dm-head h2 { flex: 1; min-width: 0; margin: 0; }
+.dm .dm-head h2 { flex: 1 1 8em; min-width: 0; margin: 0; }
 .dm-tag { display: block; font-size: 15px; line-height: 1.5; color: var(--dm-r); }
 
 /* 困りやすい人→契約前の確認→対策 */

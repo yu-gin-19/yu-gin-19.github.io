@@ -61,10 +61,12 @@ const tests = {
   'iPhoneとAndroidの着信・SMSの違いを分けている'() {
     const [, iphone, android] = section('call-os').match(/<dt>iPhone<\/dt>([\s\S]*?)<dt>Android<\/dt>([\s\S]*?)<\/dl>/);
     assert.match(text(iphone), /標準の電話アプリに着信.*標準のメッセージアプリで送ります.*3\.3円から/);
+    assert.ok(text(iphone).includes('国内は全角70文字まで3.3円からです。15分（標準）通話かけ放題に加入している場合は、国内SMSも追加料金なしで送信できます。1日の送信上限があります。'));
     assert.match(text(android), /RakutenLinkで受けられます.*RakutenLinkから送れば、国内は無料/);
   },
   '解約手数料は対象・上限・例外をそろえて示し、一律請求と書かない'() {
     const t = text(section('demerit4'));
+    assert.ok(t.includes('1年以内の解約最強プランは最大1,078円。かからない場合もある'), '見出しはプラン名を示す');
     ['2025年4月1日以降に申し込んで使い始め、1年以内に解約した回線', '最大1,078円', '1年を過ぎて解約0円', '初期契約解除や、譲渡・承継', '1,100円'].forEach((w) => assert.ok(t.includes(w), w));
     assert.doesNotMatch(text(body) + text(faqText), /必ず手数料|一律1,078円|必ず1,078円/);
     // 解約と無関係な文脈も含め、1,078円には必ず「最大」が付く

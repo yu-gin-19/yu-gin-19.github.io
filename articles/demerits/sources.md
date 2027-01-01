@@ -12,6 +12,7 @@
 | Rakuten Linkからの国内通話は無料。0570などの他社接続サービス、188など一部特番は対象外。標準の電話アプリは30秒22円。相手がLinkを使っていない場合、iPhoneの着信は標準の電話アプリ、SMSは標準のメッセージアプリ。AndroidはLinkで着信・国内SMS送信（無料） | /service/rakuten-link/ 、/faq/detail/10000412/ | 通話の表、iPhoneとAndroidの違い |
 | 国内SMSはLinkを使わない場合、全角70文字まで3.3円から | /service/rakuten-link/ 、/fee/saikyo-plan/ | iPhoneの説明 |
 | 15分（標準）通話かけ放題：月1,100円、1回15分まで、超過分は30秒22円。0570・188などは対象外 | /service/standard-free-call/ 、/terms/pdf/rakuten_mobile_voice_sim_pricelist.pdf | 通話の表・対策、FAQ2 |
+| 同オプションに加入すると、標準のメッセージアプリからの国内SMS送信（日本から日本の番号）も月額1,100円に含まれる。SMSの送信上限は国際SMSを含めて1日200通 | /terms/pdf/rakuten_mobile_voice_sim_pricelist.pdf 、/service/standard-free-call/ | iPhoneの説明（本文は「1日の送信上限があります」） |
 | 同オプションの対象外番号：0570、188、0067の一部、010、衛星携帯（2026年10月19日現在の一覧） | /terms/pdf/rakuten_mobile_exception_number_list.pdf | 通話の確認 |
 | 店舗の手続き：新規・乗り換え、オプション、住所・支払い方法の変更、解約など。my 楽天モバイルへのログインが必要。製品の操作は利用者自身が行う。故障受付は楽天オリジナル製品だけ | /shop/shop-support/ | 店頭サポートの図・注記・確認 |
 | あんしん操作サポート月550円、データ移行サポート1回1,100〜2,200円（税込）。家電量販店・郵便局内の店舗では対応しないサービスがある。一部サービスは無料の場合がある | /shop/shop-support/ 、/service/shop-support-for-device-operation/ | 店頭サポートの図（「原則有料」と記載） |

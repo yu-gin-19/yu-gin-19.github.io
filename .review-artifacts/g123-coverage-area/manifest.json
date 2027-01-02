@@ -2,7 +2,7 @@
   "repository": "yu-gin-19/yu-gin-19.github.io",
   "branch": "claude/g123-renew-coverage-area",
   "base_main_sha": "19af8ae043d5764123f7d101ddb16f63a9e61df0",
-  "SOURCE_SHA": "e9c97778a146bba9f9951b0bd0648533a2e15f17",
+  "SOURCE_SHA": "9d3246c203826ed3ea1fe0fad23bf69497895662",
   "page": "/articles/coverage-area/",
   "viewports": [
     "320x812",
@@ -14,7 +14,7 @@
     "768x1024",
     "1200x900"
   ],
-  "captured_at": "2027-01-02T02:12:31+00:00",
+  "captured_at": "2027-01-02T02:45:15+00:00",
   "images": [
     "after-1200-faq-open.jpg",
     "after-1200-full.jpg",
@@ -74,8 +74,9 @@
     "文字200%：320/375/393/768px、字幅差（字間0.06em）：320/393px（Chromiumは375pxも）で同じ検査",
     "375x812・393x812で主ボタンと2つの近道がスクロール前に見える（近道の下端は約625px・618px）",
     "紹介ボタンの左右余白：393pxで42px/42px、1200pxで390px/390px",
-    "計測13件：1クリック1回、表示計測は各1回（ローカルの代替関数。GA4への送信なし）",
-    "FAQ：Enter・Spaceで開閉、表示とJSON-LD 6件が一致"
+    "計測15件：1クリック1回、表示計測は各1回（ローカルの代替関数。GA4への送信なし）",
+    "FAQ：Enter・Spaceで開閉、表示とJSON-LD 6件が一致",
+    "計測属性の追加前（57ec3e4）と追加後の全体画面を8幅・FAQ開閉の両方で比較。15通りは完全一致。320px・FAQ閉は初回だけ差が出たが、撮り直した11回はすべて完全一致"
   ],
   "notes": [
     "撮影はLinuxのChromium・Noto Sans CJK。iPhone実機は未確認",
@@ -83,5 +84,6 @@
     "文字200%はスクリプトで全要素の文字を2倍にして再現。画面幅に対して文字が大きい320〜393pxでは、見出しやボタンの語句の途中でも折り返す（はみ出しはなし）",
     "after-393-text200-full.jpg は全体撮影のため固定ヘッダーの位置がずれて写る場合がある",
     "768・1200pxの全体画像は等倍、それ以外は2倍"
-  ]
+  ],
+  "pull_request": 63
 }

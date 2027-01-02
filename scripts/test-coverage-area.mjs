@@ -26,7 +26,9 @@ const CTAS = [
   ['steps-official-map', MAP, 'coverage_map_click', 'official_map', 'steps-1', 'coverage_map', {}],
   ['mid-fit-check', '/articles/fit-check/', 'journey_click', 'internal', 'mid', 'fit-check', { reader_stage: 'explore' }],
   ['fit-check-link', '/articles/fit-check/', 'journey_click', 'internal', 'area-check-next-b', 'fit-check', {}],
+  ['povo-link', '/articles/povo-rakuten-dual-sim/', 'journey_click', 'internal', 'area-check-next-b-povo', 'povo-rakuten-dual-sim', {}],
   ['map-recheck', MAP, 'coverage_map_click', 'official_map', 'area-check-next-b-map', 'coverage_map', {}],
+  ['second-line-link', '/articles/second-line/', 'journey_click', 'internal', 'area-check-next-d', 'second-line', {}],
   ['solutions-link', '#solutions', 'journey_click', 'internal', 'area-check-next-c', 'solutions', {}],
   ['referral-a', 'https://r10.to/h5zkrv', 'referral_cta_click', 'referral', 'area-check-next-a', 'employee_referral', { offer_type: 'employee_referral', reader_stage: 'apply' }],
   ['condition-link', '/articles/campaign-guide/', 'journey_click', 'internal', 'area-check-next-a-sub', 'campaign-guide', {}],
@@ -56,6 +58,7 @@ const tests = {
       [[ev, { cta_id: `${P}-${id}`, cta_kind: kind, page_type: P, cta_position: pos, destination: dest, ...extra }]],
       [`${P}-${id}`, kind, P, pos, dest],
     ]));
+    assert.equal(CTAS.length, 15);
     assert.equal(body.match(/onclick=/g).length, CTAS.length);
     assert.equal(body.match(/data-cta-id=/g).length, CTAS.length);
     assert.equal(body.match(/r10\.to/g).length, 1);
